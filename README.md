@@ -1,72 +1,70 @@
 # military-sciences-skills
 
-軍事科学の研究成果を、セキュリティの実務で使える手順に組み直した Claude 用のスキル集です。
+English | [日本語](README.ja.md)
 
-もとにしたのは Springer から 2026 年にオープンアクセスで出た *Handbook of Military Sciences*（Anders McD Sookermany 編、全50章、CC BY 4.0）です。作戦論、インテリジェンス、軍事史、政軍関係、軍事心理学、リーダーシップ、軍事経済学、兵站、ミリタリーデザインと幅広い分野を扱っています。SOC や CSIRT の運用、脅威分析、セキュリティ組織の設計といった仕事には、軍が長年かけて研究してきた問題とよく似たものが多くあります。限られた人員と道具をどこに振り向けるか、強い権限を持つ部門をどう統制するか、ストレスの高い現場で人をどう支えるか、といった問題です。そこで、各章の知見を問いと手順に置き換え、9つのスキルにまとめました。全50章がいずれかのスキルから参照されています（[docs/coverage.md](docs/coverage.md)）。
+A set of Claude skills that turns research from the military sciences into working procedures for security teams.
 
-## スキル一覧
+The source is the *Handbook of Military Sciences* (edited by Anders McD Sookermany, Springer, 2026), a 50-chapter open-access reference released under CC BY 4.0. It covers operations, intelligence, military history, civil-military relations, military psychology, leadership, defense economics, logistics, and military design. Many of the problems that SOC and CSIRT teams, threat analysts, and security leaders deal with have long been studied by militaries: how to spread a small team and a limited toolset across too many demands, how to oversee units that hold a lot of power, how to keep people working well under sustained stress. These skills turn the book's findings into questions and steps for that kind of work. Every chapter is cited by at least one skill; see [docs/coverage.md](docs/coverage.md).
 
-| スキル | 使う場面 |
+> **The skill text is written in Japanese.** Claude reads it without trouble and can answer in English, but if you want to read or edit the skills yourself, expect Japanese.
+
+## Skills
+
+| Skill | Use it when you need to |
 |---|---|
-| [military-sciences-lens](skills/military-sciences-lens/SKILL.md) | CTI、脅威分析、アトリビューション、作戦や対策の設計、意思決定のレビューに、軍事科学の枠組みを分析のレンズとして当てる |
-| [wicked-problem-design](skills/wicked-problem-design/SKILL.md) | 防御態勢の見直しや技術戦略のように、問題の定義そのものが定まらない問題を、ミリタリーデザインの方法で枠組みから組み直す |
-| [scarce-capability-operations](skills/scarce-capability-operations/SKILL.md) | 人員と道具が限られた SOC や CSIRT で、能力の配分、集中と分散の指揮、計画的対応と即応の両立、提携先との連携、アラートや画面を設計する |
-| [high-stress-team-ops](skills/high-stress-team-ops/SKILL.md) | 高ストレス下のチームについて、訓練や演習を設計し、燃え尽きと離脱を防ぎ、倫理的な逸脱のリスクを点検する |
-| [security-team-leadership](skills/security-team-leadership/SKILL.md) | リーダーシップ、凝集性、非公式なリーダー、多様性と包摂、兼務・待機要員による増員、家族との両立、机上演習を考える |
-| [people-and-hybrid-org](skills/people-and-hybrid-org/SKILL.md) | 意識向上のナッジ、離職・採用・人員計画のデータ分析、正社員・委託・外部ベンダーが混ざる組織を設計する |
-| [security-function-governance](skills/security-function-governance/SKILL.md) | 特権管理者、レッドチーム、SOC、社内調査部門など強い権限を持つ機能を、経営や監督側がどう統制し、どう助言を受けるかを設計する |
-| [security-resource-economics](skills/security-resource-economics/SKILL.md) | 予算の説明と比較、成果指標の設計、共同防衛での費用負担とただ乗り、委託先を含む資源と説明責任を管理する |
-| [evidence-and-case-inquiry](skills/evidence-and-case-inquiry/SKILL.md) | 過去のインシデントや歴史事例から教訓を引き出し、攻撃主体の語りや戦略文化を読み、調査を設計し、自分の分析の前提を点検する |
+| [military-sciences-lens](skills/military-sciences-lens/SKILL.md) | Apply concepts from the military sciences as an analytical lens to CTI, threat analysis, attribution, operation and countermeasure design, or a decision review |
+| [wicked-problem-design](skills/wicked-problem-design/SKILL.md) | Reframe a problem whose definition itself is unsettled, such as a defensive posture review or a technology strategy, using military design methods |
+| [scarce-capability-operations](skills/scarce-capability-operations/SKILL.md) | Design operations for a SOC or CSIRT with limited people and tools: allocating scarce capability, centralized versus decentralized command, planned versus dynamic response, working with partners, alert and screen design |
+| [high-stress-team-ops](skills/high-stress-team-ops/SKILL.md) | Design training and exercises for teams under high stress, prevent burnout and attrition, and check for ethical drift |
+| [security-team-leadership](skills/security-team-leadership/SKILL.md) | Think through leadership, cohesion, informal leaders and subcultures, diversity and inclusion, surge staffing with part-time or on-call responders, work and family, and tabletop exercises |
+| [people-and-hybrid-org](skills/people-and-hybrid-org/SKILL.md) | Design nudges for awareness and compliance, analyze attrition, hiring, and workforce data, and design organizations that mix employees, contractors, and outside vendors |
+| [security-function-governance](skills/security-function-governance/SKILL.md) | Decide how executives and oversight bodies control, and take advice from, powerful security functions such as privileged administrators, red teams, SOCs, and internal investigators |
+| [security-resource-economics](skills/security-resource-economics/SKILL.md) | Explain and compare security budgets, design outcome metrics, analyze cost sharing and free riding in shared defense, and keep resources and accountability in check, including at vendors |
+| [evidence-and-case-inquiry](skills/evidence-and-case-inquiry/SKILL.md) | Draw lessons from past incidents and historical cases, read an adversary's narratives and strategic culture, design studies of people and organizations, and check the assumptions behind your own analysis |
 
-スキルの本文は日本語です。
+## How the skills are written
 
-## 書き方の約束
+Each skill keeps two things apart: what the book says, and how that applies to security work. Claims and figures from the book carry their chapter number. Applications to security practice are marked 「（推測です）」, meaning "this is an inference." Findings from military research do not automatically hold for a corporate security team, so the skills also tell Claude to keep this distinction in its answers.
 
-どのスキルも、原著が述べていることと、それをセキュリティに当てはめた部分を分けて書いています。原著の主張や数値には章番号を添え、当てはめは「（推測です）」と明記しました。軍の研究で確かめられたことが、そのまま企業のセキュリティチームにも当てはまるとは限らないからです。スキルを使った応答も同じ区別を保つように指示してあります。
+Figures and research results were checked against the book's text before they were included. If you find an error, please open an issue.
 
-数値や研究結果は、原著の本文と照合してから載せています。誤りを見つけたら Issue で知らせてください。
-
-## 使い方
+## Installation
 
 ### claude.ai
 
-[Releases](../../releases) から使いたいスキルの zip をダウンロードし、Claude の設定画面にあるスキルの追加からアップロードします。手元で zip を作る場合は次のコマンドを使います。
+Download the zip for the skill you want from [Releases](../../releases) and upload it from the skills section of Claude's settings. To build the zips yourself:
 
 ```sh
-python3 scripts/package.py   # dist/<スキル名>.zip ができる
+python3 scripts/package.py   # writes dist/<skill-name>.zip
 ```
 
 ### Claude Code
 
-`skills/` の下のフォルダを、そのままスキルの置き場所にコピーします。
+Copy the folders under `skills/` into a skills directory:
 
 ```sh
-cp -r skills/* ~/.claude/skills/           # 自分のすべてのプロジェクトで使う場合
-cp -r skills/* <プロジェクト>/.claude/skills/  # 特定のプロジェクトだけで使う場合
+cp -r skills/* ~/.claude/skills/                # available in all your projects
+cp -r skills/* <your-project>/.claude/skills/   # available in one project only
 ```
 
-## 構成
+## Repository layout
 
 ```
-skills/<スキル名>/SKILL.md   スキル本体
-docs/chapters.json           原著の章題と章ごとの著作権者
-docs/coverage.md             章とスキルの対応表（自動生成）
-scripts/check.py             frontmatter の検証と対応表の生成
-scripts/package.py           スキルごとの zip 作成
+skills/<skill-name>/SKILL.md   the skills
+docs/chapters.json             chapter titles and per-chapter copyright holders
+docs/coverage.md               chapter-to-skill table (generated)
+scripts/check.py               validates frontmatter and regenerates the table
+scripts/package.py             builds one zip per skill
 ```
 
-スキルを追加・修正したら `python3 scripts/check.py --write` を実行して対応表を更新してください。プルリクエストでは GitHub Actions が同じ検証を行い、`v` で始まるタグを打つと zip を添付したリリースが作られます。
+After adding or changing a skill, run `python3 scripts/check.py --write` to refresh the table. GitHub Actions runs the same check on every pull request, and pushing a tag that starts with `v` publishes a release with the zips attached.
 
-## 注意
+## Caveats
 
-このスキル集は、組織の運営や分析の考え方を整理するためのものです。軍事作戦や攻撃の手順を教えるものではありません。また、原著は軍を対象とした研究であり、ここでの当てはめは作成者の解釈です。重要な判断に使うときは、原著の該当章にあたって確かめてください。
+These skills are meant to help think through how security work is organized and analyzed. They do not teach military operations or attack techniques. The book studies armed forces, and applying it to security teams is the author's interpretation. Before relying on a skill for an important decision, check the cited chapter.
 
-## 出典とライセンス
+## Source and license
 
-Sookermany, A. M. (ed.) *Handbook of Military Sciences*. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 （CC BY 4.0）
+Sookermany, A. M. (ed.) *Handbook of Military Sciences*. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 (CC BY 4.0)
 
-このリポジトリは原著を要約・再構成した翻案物で、同じく [CC BY 4.0](LICENSE) で提供します。章ごとの著作権者と、原著に加えた変更は [NOTICE.md](NOTICE.md) にまとめています。原著の著者、編者、出版社とは関係のない個人のプロジェクトです。
-
-## English summary
-
-Nine Claude skills that turn findings from the open-access *Handbook of Military Sciences* (Springer, 2026, CC BY 4.0) into working procedures for security teams: SOC and CSIRT operations, threat intelligence, oversight of privileged security functions, budgeting, leadership, and post-incident learning. The skill text is in Japanese. Each skill keeps the book's claims (with chapter numbers) separate from the author's own analogies to security practice. Licensed under CC BY 4.0; see NOTICE.md for attribution and changes.
+This repository is an adaptation that summarizes and reorganizes the book, and it is also released under [CC BY 4.0](LICENSE). [NOTICE.md](NOTICE.md) lists the copyright holder of each chapter and the changes made to the original. This is a personal project with no affiliation with the book's authors, editor, or publisher.

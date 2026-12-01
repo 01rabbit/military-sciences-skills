@@ -8,13 +8,13 @@ A set of Claude skills that turns research from the military sciences into worki
 
 The source is the *Handbook of Military Sciences* (edited by Anders McD Sookermany, Springer, 2026), a 50-chapter open-access reference released under CC BY 4.0. It covers operations, intelligence, military history, civil-military relations, military psychology, leadership, defense economics, logistics, and military design. Many of the problems that SOC and CSIRT teams, threat analysts, and security leaders deal with have long been studied by militaries: how to spread a small team and a limited toolset across too many demands, how to oversee units that hold a lot of power, how to keep people working well under sustained stress. These skills turn the book's findings into questions and steps for that kind of work. Every chapter is cited by at least one skill; see [docs/coverage.md](docs/coverage.md).
 
-> **The skill text is written in Japanese.** Claude reads it without trouble and can answer in English, but if you want to read or edit the skills yourself, expect Japanese.
+Each skill comes in two languages. The English version in `skills/` is the primary text, written from the book's original wording. The Japanese version in `skills-ja/` follows it, and `scripts/check.py` checks that both versions of a skill cite the same chapters.
 
 ## Skills
 
 | Skill | Use it when you need to |
 |---|---|
-| [military-sciences-lens](skills/military-sciences-lens/SKILL.md) | Apply concepts from the military sciences as an analytical lens to CTI, threat analysis, attribution, operation and countermeasure design, or a decision review |
+| [military-sciences-lens](skills/military-sciences-lens/SKILL.md) | Apply concepts from the military sciences, including operational art, as an analytical lens to CTI, threat analysis, attribution, operation and countermeasure design, or a decision review |
 | [wicked-problem-design](skills/wicked-problem-design/SKILL.md) | Reframe a problem whose definition itself is unsettled, such as a defensive posture review or a technology strategy, using military design methods |
 | [scarce-capability-operations](skills/scarce-capability-operations/SKILL.md) | Design operations for a SOC or CSIRT with limited people and tools: allocating scarce capability, centralized versus decentralized command, planned versus dynamic response, working with partners, alert and screen design |
 | [high-stress-team-ops](skills/high-stress-team-ops/SKILL.md) | Design training and exercises for teams under high stress, prevent burnout and attrition, and check for ethical drift |
@@ -26,7 +26,7 @@ The source is the *Handbook of Military Sciences* (edited by Anders McD Sookerma
 
 ## How the skills are written
 
-Each skill keeps two things apart: what the book says, and how that applies to security work. Claims and figures from the book carry their chapter number. Applications to security practice are marked 「（類推）」, meaning "by analogy." Findings from military research do not automatically hold for a corporate security team, so the skills also tell Claude to keep this distinction in its answers.
+Each skill keeps two things apart: what the book says, and how that applies to security work. Claims and figures from the book carry their chapter number. Applications to security practice are marked "Application (by analogy)" in English and 「（類推）」 in Japanese. Findings from military research do not automatically hold for a corporate security team, so the skills also tell Claude to keep this distinction in its answers.
 
 Figures and research results were checked against the book's text before they were included. If you find an error, please open an issue.
 
@@ -34,15 +34,15 @@ Figures and research results were checked against the book's text before they we
 
 ### claude.ai
 
-Download the zip for the skill you want from [Releases](../../releases) and upload it from the skills section of Claude's settings. To build the zips yourself:
+Download the zip for the skill you want from [Releases](../../releases) and upload it from the skills section of Claude's settings. `<skill-name>.zip` is the English version and `<skill-name>-ja.zip` the Japanese one. Both install under the same skill name, so pick one language per skill. To build the zips yourself:
 
 ```sh
-python3 scripts/package.py   # writes dist/<skill-name>.zip
+python3 scripts/package.py   # writes dist/<skill-name>.zip and dist/<skill-name>-ja.zip
 ```
 
 ### Claude Code
 
-Copy the folders under `skills/` into a skills directory:
+Copy the folders under `skills/` (English) or `skills-ja/` (Japanese) into a skills directory:
 
 ```sh
 cp -r skills/* ~/.claude/skills/                # available in all your projects
@@ -52,14 +52,17 @@ cp -r skills/* <your-project>/.claude/skills/   # available in one project only
 ## Repository layout
 
 ```
-skills/<skill-name>/SKILL.md   the skills
-docs/chapters.json             chapter titles and per-chapter copyright holders
-docs/coverage.md               chapter-to-skill table (generated)
-scripts/check.py               validates frontmatter and regenerates the table
-scripts/package.py             builds one zip per skill
+skills/<skill-name>/SKILL.md      the skills, in English
+skills-ja/<skill-name>/SKILL.md   the same skills, in Japanese
+docs/chapters.json                chapter titles and per-chapter copyright holders
+docs/coverage.md                  chapter-to-skill table (generated)
+docs/banner.png                   banner shown at the top of the README
+docs/social-preview.png           GitHub social preview image (1280x640)
+scripts/check.py                  validates both languages and regenerates the table
+scripts/package.py                builds one zip per skill and language
 ```
 
-After adding or changing a skill, run `python3 scripts/check.py --write` to refresh the table. GitHub Actions runs the same check on every pull request, and pushing a tag that starts with `v` publishes a release with the zips attached.
+After adding or changing a skill in either language, run `python3 scripts/check.py --write` to refresh the table. GitHub Actions runs the same check on every pull request, and pushing a tag that starts with `v` publishes a release with the zips attached.
 
 ## Caveats
 

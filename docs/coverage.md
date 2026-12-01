@@ -13,7 +13,7 @@
 | 7 | Intelligence in Military Missions: Between Theory and Practice | military-sciences-lens |
 | 8 | Evolution of Joint Warfare | scarce-capability-operations |
 | 9 | Operations in Irregular Warfare | military-sciences-lens |
-| 10 | Small Militaries and Operational Art: A Strange but Beneficial Pairing | scarce-capability-operations |
+| 10 | Small Militaries and Operational Art: A Strange but Beneficial Pairing | military-sciences-lens, scarce-capability-operations |
 | 11 | Military History: An Introduction | evidence-and-case-inquiry |
 | 12 | “New” Military History | evidence-and-case-inquiry |
 | 13 | Military History and Military Theory | military-sciences-lens |
@@ -26,7 +26,7 @@
 | 20 | Military Families: Topography of a Field | security-team-leadership |
 | 21 | Military and Religion | evidence-and-case-inquiry, security-team-leadership |
 | 22 | The Roles of Military and Civilian Forces in Domestic Security | security-function-governance |
-| 23 | International Relations and Military Sciences | evidence-and-case-inquiry |
+| 23 | International Relations and Military Sciences | evidence-and-case-inquiry, military-sciences-lens |
 | 24 | Realist International Theory and the Military | military-sciences-lens |
 | 25 | Liberal International Relations Theory and the Military | military-sciences-lens, security-resource-economics |
 | 26 | Social Constructivist International Relations and the Military | military-sciences-lens |

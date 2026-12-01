@@ -1,126 +1,126 @@
 ---
 name: evidence-and-case-inquiry
-description: 過去のインシデントや歴史事例から教訓を引き出すとき、攻撃主体の語りや戦略文化を読むとき、組織や人を対象に調査・研究を設計するとき、自分の分析枠組みの前提を点検するときに、軍事史・科学哲学・軍事行動科学の方法論に基づいて使う。
+description: Use when drawing lessons from past incidents or historical cases, reading an attacker's narratives and strategic culture, designing research on organizations or people, or checking the assumptions behind your own analytical framework, based on the methods of military history, philosophy of science, and military behavioral science.
 ---
 
-# 事例と証拠から知る方法
+# Learning from cases and evidence
 
-Handbook of Military Sciences（A. M. Sookermany 編、Springer、2026年、CC BY 4.0）の第1章（軍事科学という分野）、第2章（軍事科学の哲学）、第11章（軍事史入門）、第12章（新しい軍事史）、第14章（軍事史と集合的アイデンティティ）、第23章（国際関係論と軍事科学）、第28章（軍事行動科学入門）を全文で読み、第15章、第18章、第19章、第21章、第30章の方法論の部分を加えて、手順にまとめたものである。
+This skill draws on Chapters 1 (the field of military sciences), 2 (philosophy of military sciences), 11 (introduction to military history), 12 ("new" military history), 14 (military history and collective identity), 23 (international relations and military sciences), and 28 (introduction to military behavioral sciences) of the *Handbook of Military Sciences* (A. M. Sookermany, ed., Springer, 2026, CC BY 4.0), read in full, plus the methodological parts of Chapters 15, 18, 19, 21, and 30. It turns them into a procedure.
 
-セキュリティの文脈への当てはめは類推であり、応答ではそう明記する。
+Applications to security work are analogies, and responses must say so.
 
-## 使う場面
+## When to use it
 
-- インシデントの事後レビューや過去事例の比較から教訓をまとめる
-- 有名な攻撃事例や歴史上の戦いを、自分たちの判断の類推として使う
-- 国家の攻撃主体の動機や行動様式を、その国の歴史の語りから読む
-- 社内や業界を対象に、アンケート、インタビュー、データ分析を設計する
-- 自分や他人の分析が、どんな前提の上に立っているかを点検する
+- Writing up lessons from a post-incident review or a comparison of past cases
+- Using well-known attacks or historical battles as analogies for your own decisions
+- Reading a state-linked attacker's motives and patterns of behavior through that state's historical narratives
+- Designing surveys, interviews, or data analysis of your own company or industry
+- Checking what assumptions your own or someone else's analysis rests on
 
-## 1. 教訓は「既製品」ではない
+## 1. Lessons do not come ready-made
 
-軍の内部では、戦争から使える教訓を引き出し、自軍を正当化し称える歴史が書かれてきた。文脈をあまり問わない「ロマン的で英雄的な歴史」になりがちだった（第11章）。19世紀末、歴史家デルブリュックは、戦争はその歴史的文脈の中でしか研究できず、永続する教訓は与えないと主張し、ドイツ参謀本部と対立した（第11章）。原則の確立を信じなかったモルトケも、戦争の複雑さを示す経験の蓄えとして軍事史を教育に使った（第11章）。
+Inside the military, history has been written to extract usable lessons from war and to justify and glorify one's own forces. The result tended to be "a romantic-heroic history" that paid little attention to context (Ch. 11). In the late nineteenth century, the historian Hans Delbrück argued that wars can be studied only in their historical context and offer no enduring lessons, and clashed with the German General Staff in the so-called Strategiestreit (strategy controversy) (Ch. 11). Even Moltke the Elder, who did not believe in fixed principles, valued military history in officer education as a pool of experience showing the complexity of war (Ch. 11).
 
-第11章は、軍事史は軍人に既製の教訓を与えるわけではないが、戦争とは何か、人は戦時にどう反応するかについての視野を広げると結論する。ハワードの言葉を借りて、幅、深さ、文脈で学ぶよう勧める（第11章）。
+Chapter 11 concludes that military history does not offer ready-made lessons to practitioners, but can broaden their perspective on what war is and how people react in war. Following Michael Howard, it should be studied in breadth, depth, and context (Ch. 11).
 
-軍事史には三つの顔がある。娯楽と教育のための大衆の顔、批判的な研究のための学術の顔、組織の記憶としての公式の顔である（第11章、Callahan）。軍の内部の研究機関は価値ある仕事をしてきたが、自己検閲、秘密指定、政治的配慮に縛られることが多い（第11章）。商業的な軍事史は、劇的な決戦、超兵器、名将を好み、敗れた側の将軍の回想録を無批判に使うことがある（第11章）。
+Military history has three faces, in Raymond Callahan's typology: a popular face for entertainment and instruction, an academic face for critical study, and an official face as the institutional memory of the armed forces (Ch. 11). Research institutions inside the military have done valuable work, but their efforts have typically been limited by self-censorship, document classification, and political considerations (Ch. 11). Commercial military history tends to favor dramatic decisive battles, wonder weapons, and great commanders, and sometimes uses the memoirs of defeated generals uncritically (Ch. 11).
 
-当てはめ（類推）: インシデント報告書にも三つの顔がある。対外発表（大衆）、事後レビュー（学術に近い批判的検討）、社内の公式記録（組織の記憶）。公式記録は、関係部署の体面や法的配慮で書けないことを抱える。有名な事例の講演やブログは、劇的な場面と「天才的な防御者」の話に偏る。どの顔の資料かを確かめてから使う。
+Application (by analogy): incident reports have three faces too: public statements (popular), post-incident reviews (close to academic critical study), and internal official records (institutional memory). Official records carry things that cannot be written because of departmental standing or legal concerns. Talks and blog posts about famous cases lean toward dramatic scenes and stories of "brilliant defenders." Check which face a source has before using it.
 
-## 2. 事例を多方向から分析する
+## 2. Analyze a case from several directions
 
-第12章は、過去の軍事行動を理解する「包括的アプローチ」として、複数の攻め口を示す。
+Chapter 12 offers a "comprehensive approach" to understanding past military action, with several "axes of attack":
 
-1. 歴史の軸: 前史、原因、引き金、行動、効果、帰結の順に並べ、歴史的文脈で説明する
-2. 行動の階層の軸: 政治戦略、軍事戦略、作戦、戦術、技術の各階層は目的と手段の関係にある。どの階層の成否で結果を説明できるかを見る
-3. 分析単位の軸: 個人、集団、軍（軍種間の対立はあったか）、国家、国際（国家と非国家）。どの位置から見るかで、見えるものが変わる（Singer）
-4. クラウゼヴィッツの三位一体: 原初的な暴力と敵意、偶然と蓋然性、政策の道具という三つの傾向を、人民、指揮官と軍、政府に対応させる。選択による戦争に人々の支持があったか
-5・6. 敵と同盟国についても同じ道をたどる（互いの意図と能力をどう認識していたか）。比較によって、一般性と固有性、連続と断絶を見る
+1. The historical axis: lay out prehistory, causes, trigger, action, effects, and outcome, and explain them in historical context
+2. The axis of levels of action: political strategy, military strategy, operations, tactics, and technology stand in ends-means relationships. Ask at which level success or failure explains the outcome
+3. The axis of units of analysis: the individual, the group, the armed forces (was there rivalry between services?), the state, and the international system (states and non-state actors). What you see depends on the level from which you observe (Singer)
+4. Clausewitz's trinity: the three tendencies of "primordial violence, hatred and enmity," "chance and probability," and "instrument of policy," linked to the people, the commander and army, and the government. Did a war of choice have popular support?
+5 and 6. Follow the same paths for the enemy and for allies (how each perceived the other's intentions and capabilities). Comparison shows the general and the particular, continuity and discontinuity
 
-この多次元のやり方は、非合理な行動、誤認、偶然、摩擦を説明に入れる余地を作り、単一要因の決定論や結果から逆算する説明に陥る危険を減らす（第12章）。
+This multidimensional approach makes room for irrational action, misperception, chance, and friction in the explanation, and reduces the risk of single-cause determinism and of explanations reverse-engineered from the outcome (Ch. 12).
 
-当てはめ（類推）: 事後レビューでは、技術的な原因だけで閉じず、方針（経営）、計画（セキュリティ戦略）、運用、個々の操作の各階層、個人とチームと組織と取引先の各単位、攻撃者側の意図と能力の認識まで広げる。偶然と誤認を「説明できない残り」でなく、説明の一部として書く。
+Application (by analogy): in a post-incident review, do not stop at the technical cause. Widen the view to each level (business policy, security strategy, operations, individual actions), to each unit (individual, team, organization, suppliers), and to how the attacker perceived intentions and capabilities. Write chance and misperception as part of the explanation, not as an "unexplained remainder."
 
-第12章が挙げる落とし穴（第12章）:
-- 説明できないものを何でも「文化のせい」にする文化還元主義
-- 技術が変化を決めたとする技術決定論（軍事革命やRMAの議論）
-- 少ない事例や一側面から一般化する
-- 学術の流行や研究資金の獲得に合わせて問いを選ぶ
+Pitfalls Chapter 12 names:
+- Cultural reductionism: classifying anything that cannot be explained as "culturally determined"
+- Technological determinism: the view that technology decided the change (as in debates over military revolutions and the revolution in military affairs, RMA)
+- Generalizing from a few cases or a single aspect
+- Choosing questions to fit academic fashion or research funding
 
-## 3. 事実は解釈と切り離せない
+## 3. Facts cannot be separated from interpretation
 
-カーは「歴史的事実とは何か」と問うた。何百万人もがルビコン川を渡ったが、歴史が記すのはカエサルの渡河だけである。それがローマ帝国の興りにつながったからである。歴史家は、事実を解釈に、解釈を事実に合わせることを続けている（第23章が引くCarr）。
+E. H. Carr asked, "What is a historical fact?" Millions have crossed the Rubicon, yet history records only Caesar's crossing, because of what followed from it (Ch. 23). Historians keep fitting facts to interpretations and interpretations to facts (Ch. 23, citing Carr).
 
-ブルは、自然科学の方法を国際関係論に持ち込む流れを批判した。変数が多すぎ、対象は目の前で変わり続け、研究される人々は過去の理論に影響される。カプランのモデルは新しい知見をほとんど生まず、選んだ変数が重要だという根拠もなく、論理や数学の証明を志しながら、結論は伝統的な方法よりも恣意的な推測に頼っていた。モデルは、研究対象そのものから注意をそらす（第23章）。カプランの側は、伝統的な方法は反証できない緩い一般化を広い時空に当てはめるだけだと批判した（第23章）。
+Hedley Bull criticized bringing natural-science methods into international relations: there are too many variables, the subject changes before our eyes, and the people studied are influenced by earlier theories. Bull argued that Kaplan's models produced few new insights, offered no reason to think the chosen variables mattered, and, while aiming at logical or mathematical proof, rested their conclusions on more arbitrary guesswork than traditional methods. Models distract attention from the subject itself (Ch. 23). Kaplan's side, in turn, criticized traditional methods for applying loose, unfalsifiable generalizations across broad stretches of time and space (Ch. 23).
 
-当てはめ（類推）: 攻撃の分類やスコアリングのモデルを作るときは、どの変数を選んだか、なぜそれが重要かを説明できるようにする。数値化した結論が、実は選び方の恣意に支えられていないかを疑う。逆に、経験談だけの一般化は反証できる形に書き直す。
+Application (by analogy): when building attack classification or scoring models, be able to explain which variables you chose and why they matter. Suspect conclusions that look precise because they are numerical but actually rest on arbitrary choices. Conversely, rewrite generalizations drawn only from experience into a form that can be falsified.
 
-## 4. パラダイムは交わらない線路
+## 4. Paradigms are tracks that never cross
 
-国際関係論の三つのパラダイム（現実主義、自由主義、構造主義）は、別々の出発点から別々の線路を走り、決して交わらない三台のおもちゃの列車にたとえられた。互いに違う現実を描くので、どれが正しいかを検証できない（第23章が引くStrange）。バンクスは、事実だけで国際関係を論じるのは素朴だとした。事実は概念に、概念は理論に、理論はその背後の世界観に合うように選ばれている（第23章）。
+The three paradigms of international relations (realism, liberalism, structuralism) have been compared to "three toy trains on separate tracks" that start from different points, arrive at different, predetermined destinations, and never cross. Because they describe different realities, there is no way to test which is valid (Ch. 23, citing Strange). Michael Banks framed this as an inter-paradigm debate, and argued that discussing international relations with facts alone is naive: facts are selected to fit concepts, concepts to fit theories, and theories to fit the worldview behind them (Ch. 23).
 
-コックスは「理論は常に誰かのために、何かの目的のためにある」と書いた（第23章）。
+Robert Cox wrote that "theory is always for some one, and for some purpose" (Ch. 23).
 
-当てはめ（類推）: 同じインシデントを、技術の失敗と見るか、組織の失敗と見るか、業界構造の問題と見るかで、集める事実も結論も変わる。どの枠組みで見ているかを明記し、少なくとももう一つの枠組みで見直す。報告書が誰の目的に資するかも確かめる。
+Application (by analogy): the same incident yields different facts and conclusions depending on whether you see it as a technical failure, an organizational failure, or a problem of industry structure. State which framework you are using, and look again through at least one other. Also check whose purposes a report serves.
 
-## 5. 自分の前提を四つの問いで点検する
+## 5. Check your own assumptions with four questions
 
-第2章は、科学哲学の四つの問いを使って前提を点検するよう勧める。
+Chapter 2 recommends checking assumptions with four questions from the philosophy of science:
 
-- 存在論: 対象はそもそも何か。分析哲学的な見方（明晰、論理、構造。ジョミニ、マハン、ハンチントン）と、大陸哲学的な見方（解釈、経験、文脈。クラウゼヴィッツ、コルベット、ジャノウィッツ）で、同じ対象が違って見える。理論家の学問的な背景や国籍と経験も、見方を形作る
-- 認識論: 何を知識とみなすか（命題としての知識か、暗黙の技能か）
-- 目的論: 何のためにあるか。目的を一つに絞ると、多様で相反する動機を単純化しすぎる
-- 方法論: なぜこの方法であってあの方法でないのか。方法は最後に行き着いた道具で、方法論はそこに至る議論と選択と正当化である
+- Ontology: what is the subject in the first place? An analytic-philosophy view (clarity, logic, structure: Jomini, Mahan, Huntington) and a continental-philosophy view (interpretation, experience, context: Clausewitz, Corbett, Janowitz) see the same subject differently. A theorist's academic background, nationality, and experience also shape the view
+- Epistemology: what counts as knowledge (propositional knowledge, or tacit skill)?
+- Teleology: what is it for? Narrowing purpose to one thing oversimplifies diverse and conflicting motives
+- Methodology: why this method and not that one? Methods are the tools you end up with; methodology is the argument, choices, and justification that lead to them
 
-四つは連動していて、一つの見方が変われば他も変わる。前提を意識しないと、選択が状況任せになり、自分の貢献を間違った議論や場に置いてしまう（第2章）。
+The four are linked: change one view and the others change. Without awareness of your assumptions, choices are left to circumstance, and your contribution can end up in the wrong debate or the wrong place (Ch. 2).
 
-第1章は、軍事を理解するには、隣接分野（戦争研究、防衛研究、戦略研究、安全保障研究、平和研究）との違いを見る外向きの境界画定と、軍そのものの性質を見る内向きの記述の両方が要るとする。境界は固定的でなく流動的である（第1章）。
+Chapter 1 holds that understanding the military requires both an outward demarcation, distinguishing it from neighboring fields (war, defense, strategy, security, and peace), and an inward description of what makes something "military." The boundaries are fluid, not fixed (Ch. 1).
 
-## 6. 攻撃主体の語りと戦略文化を読む
+## 6. Read an attacker's narratives and strategic culture
 
-アイデンティティは社会的に作られ、語りによって形作られる。誰が語りを作るのかが重要で、エリートは記念碑や博物館や祝日を通じて、何を記憶し何を忘れるかを選ぶ。政治体制は、どんなイデオロギーであれ、選択的な戦争の記憶を採る傾向がある（第14章）。
+Identity is socially constructed and shaped by narratives. Who builds the narrative matters: elites choose what to remember and what to forget through memorials, museums, and holidays. Political regimes of every ideology tend to adopt selective memories of war (Ch. 14).
 
-戦略文化とは、武力の行使、戦争の目的、それを達成する有効な手段についての、戦略的意思決定者の信念、態度、選好の集まりである（第14章が引くSnyderなど）。第14章は例として、中国の「屈辱の世紀」の記憶、ロシアの侵略への恐れと領土を緩衝とみる考え、ポーランドとバルト諸国の被害の記憶と同盟への希求、戦略的な衝撃を経て武力行使を避けるようになったドイツ、規範と例外主義に基づく米国を挙げる。
+Strategic culture is the set of beliefs, attitudes, and preferences of strategic decision makers about the use of force, the object of war, and the most effective means of achieving it (Ch. 14, citing Snyder and others). Chapter 14 gives examples: China's memory of the "century of humiliation"; Russia's culture of insecurity, which turned into a quest for territory as a buffer against invaders ("The more territory you have the safer you are"); the memories of victimhood and the wish for alliance in Poland and the Baltic states; Germany, which after strategic shock came to avoid the use of force; and the United States, grounded in norms and exceptionalism.
 
-ただし、記憶を独立した歴史の主体のように扱うと、批判的な分析が弱まるという批判もある（第14章）。
+There is also a critique: treating memory as a freewheeling historical agent in its own right weakens critical thinking and historical analysis (Ch. 14).
 
-当てはめ（類推）: 国家に結びつく攻撃主体の目標や自制の範囲を推定するときは、その国の公式の語りが何を強調し何を沈黙させているかを手がかりの一つにする。ただし、語りから行動を直接に予測しない。語りは、技術的な痕跡や過去の行動と突き合わせて使う。政治的に敏感な主題なので、分析では特定の国を評価する言い方を避け、語りの内容と出典を示すにとどめる。
+Application (by analogy): when estimating the goals and the limits of restraint of a state-linked attacker, one clue is what the state's official narrative emphasizes and what it leaves out. But do not predict behavior directly from narratives; use them alongside technical traces and past behavior. Because this is politically sensitive, avoid language that passes judgment on a particular country, and limit the analysis to the content of the narrative and its sources.
 
-## 7. 組織や人を調べる研究を設計する
+## 7. Design research on organizations and people
 
-研究の目的は三つに分けられる（第15章）。
-- 説明: なぜそうなるか。仮説を立て、統計、実験、複数事例の比較で検証する
-- 記述: 何がどうなっているか。調査や内容分析でベースラインを作る。説明の前に記述が要る
-- 探索: 新しい対象に偵察のように入る。インタビュー、観察、フォーカスグループで、帰納的にテーマや仮説を生む
+Research has three purposes (Ch. 15):
+- Explanatory: why does this happen? Form hypotheses and test them with statistics, experiments, or comparison of several cases
+- Descriptive: what is going on? Build a baseline with surveys or content analysis. Description comes before explanation
+- Exploratory: like reconnaissance, enter a new subject. Use interviews, observation, and focus groups to generate themes and hypotheses inductively
 
-順位の高い学術誌は一般化できる説明研究を好むが、特定の組織の指導部に向けた研究は、その実務上の必要を満たすかで評価すべきである（第15章）。
+High-ranking journals favor explanatory research that can be generalized, but research written for the leadership of a particular organization should be judged by whether it meets that organization's practical needs (Ch. 15).
 
-内部の研究者と外部の研究者には、それぞれ強みと弱みがある（第28章）。内部の研究者は組織の関心のある主題に縛られ、成果は内部の報告にとどまりやすく、理論より実利に寄る。一方で、上級の意思決定者に届き、方針と実務を変えやすい。外部の研究者は主題を自由に選び、批判でき、成果を公表して知識の蓄積に貢献するが、意思決定者にとっては周辺的になりやすい（第28章）。軍の顧客にとって、適用できない知識は任務の文脈では役に立たない（第28章が引くMcFate et al.）。
+Insider and outsider researchers each have strengths and weaknesses (Ch. 28). Insiders are tied to the topics their organization cares about, their results tend to stay in internal reports, and they lean toward practical use over theory; on the other hand, their work reaches senior decision makers and changes policy and practice more easily. Outsiders choose topics freely, can criticize, and publish their results, adding to accumulated knowledge, but tend to be peripheral to decision makers (Ch. 28). As one source puts it, the military, as a customer of social science, "wants to apply whatever they learn to solve problems" (Ch. 28, citing McFate et al.).
 
-調査の実務上の注意（第18章）:
-- 意思決定者は、標本が小さく代表性が示されていない研究を疑う。標本と母集団の属性を比べる、階級などで重み付けする
-- 回答者は年長、男性、上位の階級に偏りやすい
-- 英国防省の年次調査の回答率は、正規の隊員で約40%、予備役で約30%だった
-- 質的研究は、新しいテーマが出なくなる「飽和」まで目的に沿って対象を選ぶ。統計的な代表性は求めない
-- インターネットで広く募ると、自分の主張を研究者に代弁させたい人が集まる。支援団体経由だと困っている人に偏る
+Practical cautions for surveys (Ch. 18):
+- Decision makers distrust studies with small samples and no demonstrated representativeness. Compare sample and population attributes, and weight by rank or similar
+- Respondents skew older, male, and senior
+- The UK Ministry of Defence annual attitude survey achieves about 40% completion among full-time personnel and 30% among reservists
+- Qualitative research selects subjects purposively until "saturation," the point where no new themes appear. It does not aim at statistical representativeness
+- Recruiting widely online draws people who want the researcher to speak for their cause; recruiting through support organizations skews toward people in difficulty
 
-フィールドワークの注意（第30章）: 秘密のためにアクセスが限られる。高い地位の情報提供者が、自分と組織の良い印象を作るために研究者と話す「誘惑」に注意する。批判と共感を混ぜた、適切な批判的距離を探る。
+Cautions for fieldwork (Ch. 30): access is limited by secrecy. Watch out for being "seduced" by high-ranking informants who talk to researchers to create positive views of themselves and the organization. Look for the right critical distance, a mix of critique and empathy.
 
-軍事文化の研究には、軍の内部に根ざし、調査や実験といった実証主義的な方法を使う統合型の流れと、軍への根ざしが弱く、エスノグラフィや解釈的な方法を使う断片型の流れがある（第19章）。生み出す知識の形にも、経験的分析、文化的な解釈、権力の構造を暴く批判理論の三つがある（第21章）。
+Research on military culture divides into an integrated strand, rooted inside the military and using positivist methods such as surveys and experiments, and a fragmented strand, less rooted in the military and using ethnography and interpretive methods (Ch. 19). The knowledge produced also takes three forms: empirical-analytic, cultural-hermeneutic interpretation, and critical theory that exposes constraining structures of power (Ch. 21).
 
-当てはめ（類推）: 社内のセキュリティ意識調査や業界のアンケートでは、回答の偏り（関心の高い人、立場の高い人）を前提に読み、母集団との比較を添える。セキュリティ部門が自ら調べる研究は、経営に届きやすい反面、自部門に不都合な結果を書きにくい。外部の評価を併用する。
+Application (by analogy): when reading internal security awareness surveys or industry questionnaires, assume response bias (highly interested and senior people answer more) and add a comparison with the population. Research done by the security function itself reaches executives easily but finds it hard to report results unflattering to the function. Use outside assessment as well.
 
-## 出力の形
+## Output
 
-事実、分析、結論、推奨アクションの順で書き、次を含める。
-- 使う資料の「顔」（対外発表、事後レビュー、公式記録、大衆向けの語り）と、その偏り
-- 事例を見た軸（時間、階層、分析単位、相手側、比較）
-- どの枠組み（パラダイム）で見ているか、別の枠組みで見るとどう変わるか
-- 研究の目的（説明、記述、探索）と、標本と回答の偏り
-- 本書の記述（章番号）と、実務への当てはめ（類推）の区別
+Write in the order facts, analysis, conclusion, recommended actions, and include:
+- the "face" of each source used (public statement, post-incident review, official record, popular narrative) and its biases
+- the axes along which the case was examined (time, level, unit of analysis, the other side, comparison)
+- which framework (paradigm) the analysis uses, and how it changes under another
+- the purpose of the research (explanatory, descriptive, exploratory), and the biases of the sample and responses
+- a clear separation between what the book says (with chapter numbers) and applications to practice (by analogy)
 
-## 出典
+## Source
 
-Sookermany, A. M. (ed.) Handbook of Military Sciences. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 （CC BY 4.0）
+Sookermany, A. M. (ed.) *Handbook of Military Sciences*. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 (CC BY 4.0)
 
-作成時に全文を読んだ章: 第1章（Military Sciences: The Field）、第2章（Philosophy of Military Sciences）、第11章（Military History: An Introduction）、第12章（"New" Military History）、第14章（Military History and Collective Identity）、第15章（Dynamic Intersection of Military and Society）、第18章（Reservists and Veterans）、第19章（Popular Culture and the Military）、第21章（Military and Religion）、第23章（International Relations and Military Sciences）、第28章（Military Behavioral Sciences: An Introduction）、第30章（Anthropology of the Military）。
+Chapters read in full for this skill: Ch. 1 (Military Sciences: The Field), Ch. 2 (Philosophy of Military Sciences), Ch. 11 (Military History: An Introduction), Ch. 12 ("New" Military History), Ch. 14 (Military History and Collective Identity), Ch. 15 (Dynamic Intersection of Military and Society), Ch. 18 (Reservists and Veterans: Viewed from Within and Without), Ch. 19 (Popular Culture and the Military), Ch. 21 (Military and Religion), Ch. 23 (International Relations and Military Sciences), Ch. 28 (Military Behavioral Sciences: An Introduction), Ch. 30 (Anthropology of the Military).

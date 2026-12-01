@@ -1,141 +1,141 @@
 ---
 name: people-and-hybrid-org
-description: セキュリティ意識向上や手続き完了率を上げるナッジの設計、離職・採用・人員計画のデータ分析、正社員・委託・兼業・外部ベンダーが混ざる組織の設計とレビューを、軍の人事・組織研究に基づいて行うときに使う。
+description: Use when designing nudges that raise security awareness or completion rates for procedures, analyzing attrition, hiring, and workforce data, or designing and reviewing organizations that mix employees, contractors, part-timers, and outside vendors, based on military personnel and organization research.
 ---
 
-# 人への働きかけと混成組織の設計
+# Influencing behavior and designing hybrid organizations
 
-Handbook of Military Sciences（A. M. Sookermany 編、Springer、2026年、CC BY 4.0）の第31章（行動経済学）、第32章（人員アナリティクス）、第44章（ハイブリッド組織）、第46章（人的資源管理）を読み、手順としてまとめたものである。第46章は理論、実践、課題の節を読み、冒頭の HRM の発展史と定義の節は読んでいない。
+This skill draws on Chapters 31 (behavioral economics), 32 (workforce analytics), 44 (hybrid organizing), and 46 (human resource management) of the *Handbook of Military Sciences* (A. M. Sookermany, ed., Springer, 2026, CC BY 4.0). For Chapter 46, the sections on theory, practice, and challenges were read; the opening sections on the history and definition of HRM were not.
 
-本書の研究は軍を対象としている。企業やセキュリティ組織への当てはめは類推であり、応答ではそう明記する。
+The research in these chapters concerns the military. Applying it to companies and security organizations is an analogy, and responses must say so.
 
-## 使う場面
+## When to use it
 
-- フィッシング報告、パッチ適用、MFA 登録、研修受講、調査回答などの実施率を上げたい
-- 離職、欠員、採用、育成の状況をデータで把握し、計画を立てたい
-- 正社員、業務委託、兼業や副業の人、外部ベンダーが混ざるチームや、専門チームと通常運用チームの関係を設計またはレビューしたい
-- 組織間の協働（ベンダー、業界団体、官民連携）がうまくいかない原因を探したい
+- Raising rates of phishing reports, patching, MFA enrollment, training completion, or survey response
+- Understanding attrition, vacancies, hiring, and development through data, and planning from it
+- Designing or reviewing teams that mix employees, contractors, part-timers, and outside vendors, or the relationship between specialist teams and regular operations
+- Finding why collaboration across organizations (vendors, industry groups, public-private partnerships) is not working
 
-## A. 行動を変える介入（第31章）
+## A. Interventions that change behavior (Ch. 31)
 
-### 前提
+### Premise
 
-人の判断には、速く直観的なシステム1と、遅く熟慮するシステム2がある。人は合理的に選ぶとは限らず、その非合理は予測できる。選択肢の示し方（選択アーキテクチャ）を変えると、判断が変わる（第31章）。
+Human judgment runs on a fast, intuitive System 1 and a slow, deliberate System 2. People do not always choose rationally, and their irrationality is predictable. Changing how options are presented (choice architecture) changes decisions (Ch. 31).
 
-### よく働くヒューリスティクスを特定する
+### Identify which heuristics are at work
 
-対象の行動に、どのヒューリスティクスが効いているかを先に見る（第31章）。
-- アンカリングと調整: 無関係でも目立つ数字に引きずられる
-- 利用可能性: 報道などでよく目にするものを、実際より多いと思う
-- 代表性: 典型像に当てはめて判断する
-- 損失回避: 得るより失う痛みを大きく感じる
-- 現状維持バイアス: 慣れた選択肢にとどまる
-- フレーミングとプライミング: 同じ情報も示し方で受け取り方が変わる
-- スポットライト効果: 自分の行動が他人に見られていると思い込む
-- 群れに従う: 周囲に合わせる
-- 楽観: 費用、期間、複雑さを小さく見積もる
+First look at which heuristics drive the target behavior (Ch. 31):
+- Anchoring and adjustment: being pulled toward a salient number, even an irrelevant one
+- Availability: judging things you see often, for example in the news, to be more common than they are
+- Representativeness: defaulting to stereotypes and judging by similarity to a prototype
+- Loss aversion: feeling losses more strongly than equivalent gains
+- Status quo bias: sticking with the familiar option
+- Framing and priming: the same information lands differently depending on how it is presented
+- The spotlight effect: believing your actions are more visible to others than they are
+- Following the herd: conforming to a perceived norm
+- Optimism: underestimating cost, time, and complexity
 
-### 介入の型
+### Types of intervention
 
-第31章は、介入の型を次のように挙げている（例の多くは未検証の想定とされている）。
-- 情報を示す: カナダ軍の SNS 募集試験では「女性の10人中9人が基礎訓練に合格する」という、思い込みを崩す数字が、政府の SNS 広告の平均（約1%）を大きく上回る3%超のクリックを得た
-- 注意を引く
-- 説得する
-- 互恵性に訴える
-- 社会規範を示す: 他の人がしていることを示す
-- 個人的な一言を添える
-- デフォルトを変える: オプトインをオプトアウトにする
+Chapter 31 lists the following types of intervention (many of its examples are untested proposals):
+- Provide information: in a Canadian Armed Forces social media recruiting trial, a myth-busting message that 9 out of 10 women pass basic training drew clicks from over 3% of visitors, well above the Canadian government's typical social media average of about 1%
+- Attract attention
+- Persuade
+- Appeal to reciprocity
+- Show social norms: show what others are doing
+- Add a personal touch
+- Change the default: turn opt-in into opt-out
 
-選び方の指針として、飲酒と喫煙のナッジの文献レビューでは、デフォルトのように人を自動的に巻き込むものが効き、広告や資料の一部のように外部の情報に注意を払う必要がある間接的なものは効きにくかった（第31章）。調査の回答では、締切の設定と上級リーダーによる推奨が効いた（第31章）。送り手の権威と、受け手と似た送り手であることも効果に関わる（第31章、MINDSPACE の枠組みと関連研究）。
+As a guide to choosing: a review of nudges targeting alcohol and tobacco use found that effective nudges used defaults to engage people automatically, while ineffective ones tried to change behavior indirectly, for example through advertisements or materials people had to pay attention to (Ch. 31). For survey response, email reminders that set a deadline and carried endorsement from senior leadership appeared to be effective (Ch. 31). The perceived authority of the messenger, and a messenger similar to the recipient, also affect the result (Ch. 31, citing the MINDSPACE framework and related research).
 
-### 効果の規模感を持つ
+### Have a sense of scale
 
-カナダ軍は、90日以上連絡のない応募者3336人に、送り手の性別だけを変えた3種類のメールを送るランダム化比較試験を行った。サイトへの訪問は1786回、応募の再開は152人で、どの試験でも再開は約5%だった（第31章）。カナダ歳入庁の書簡の試験では、ウェブページの訪問は少し増えたが、申告額や修正申請の数は変わらなかった（第31章）。ナッジの効果は小さく、狙った行動まで届かないこともある。英陸軍予備役では、顧客管理システムとメールを改善して、応募完了の割合をほぼ倍にした例もある（第31章）。
+The Canadian Armed Forces ran a randomized controlled trial on 3,336 applicants whose files had been flagged as inactive, sending three versions of an email that differed only in the sender's gender. The emails led to 1,786 visits to the CAF website and 152 applicants reopening their applications; across all the messaging trials, about 5% reopened (Ch. 31). In a Canada Revenue Agency trial of letters, web page visits rose slightly, but the amounts declared and the number of amended returns did not change (Ch. 31). Nudge effects are small and sometimes do not reach the target behavior. In the British Army Reserve, improving the customer relationship management system and emails nearly doubled the proportion of candidates who completed the process (Ch. 31).
 
-当てはめ（類推）: セキュリティ意識の施策では、研修の受講率より、報告や設定変更といった狙う行動そのものを指標にし、比較群を置いて効果を測る。
+Application (by analogy): for security awareness programs, measure the target behavior itself (reports, setting changes) rather than training completion, and use a comparison group to measure the effect.
 
-### 守るべき条件
+### Conditions to respect
 
-ナッジは押しつけがましくなく、低コストで、選択の自由を制限しないものである。人は、目的が正統で社会の利益と価値に沿うと考えるときにナッジを支持する（第31章）。ナッジは、熟慮に訴える従来の施策や規則を置き換えるものではなく、補うものである（第31章）。
+Nudges are unintrusive, low-cost interventions that do not restrict freedom of choice. People support nudges when they see the purpose as legitimate and in line with the public's interests and values (Ch. 31). Nudges do not replace conventional policies and rules that appeal to deliberate thinking; they complement them (Ch. 31).
 
-## B. 人員のデータ分析（第32章）
+## B. Workforce data analysis (Ch. 32)
 
-### 進め方
+### How to proceed
 
-第32章は、データ分析の標準的な過程（CRISP-DM）とデザイン科学研究の枠組みを組み合わせ、次の段階を示す。段階は並行したり行き来したりする。
-1. 業務理解: 問いを定義し、最終的な利用者の視点と、結果がどう使われるかを理解する
-2. データ理解: 完全性、品質、限界を確かめる
-3. データ準備: 工数の50〜70%を占めることが多い
-4. 設計、開発、実演: 準備したデータに照らして計画を見直し、期限内に届けられるかを確かめる
-5. 評価: 結果が「正しく見えるか」を確かめ、予想外の挙動の原因を突き止める。精度を上げる価値が手間に見合うかを考える
-6. 展開: 依頼者向けの報告と、他の分析者向けの技術的な報告を分ける。予測は事後に実績と比べて検証する
+Chapter 32 combines the standard data-mining process (CRISP-DM) with a design science research framework into the following phases. Phases can run in parallel and loop back.
+1. Business understanding: define the question, and understand the end user's perspective and how the results will be used
+2. Data understanding: check completeness, quality, and limitations
+3. Data preparation: often 50%–70% of a project's time and effort
+4. Design, development, and demonstration: revisit the plan against the prepared data and check that it can be delivered on time
+5. Evaluation: check that the results "look right," and find the cause of any unexpected behavior. Weigh whether more accuracy is worth the effort
+6. Deployment: separate the report for the client from the technical report for other analysts. Validate forecasts afterward against what actually happened
 
-### 落とし穴
+### Pitfalls
 
-- システムが分断されていて統合が難しい、アクセス権限が得られない、システム更新のたびにデータが失われる（第32章）
-- 制度や運用の変化を知らずに過去のデータを読むこと。ニュージーランド国防軍では2010年の文民化施策で離職が想定以上に増え、2012年の改善策で減った。こうした変化を考慮せずに過去の離職率をモデルに使うと誤る。コードの意味の変更や、手続き上の理由による欠損もある（第32章）
-- 定義の違う数字の比較。離職率の計算方法は国ごとに違い、直接比べられない（第32章）
-- 過剰な精緻化。詳細すぎるモデルは問いに寄与せず、計算も重くなる。多くの場合、図や表計算のモデルで足りる（第32章）
-- 新しい道具を「銀の弾丸」とみなすこと。意思決定者、計画者、現場の専門家との協働が最良の助言を生む（第32章）
+- Fragmented systems that are hard to integrate, access permissions that cannot be obtained, data lost with each system upgrade (Ch. 32)
+- Reading historical data without knowing about policy or operational changes. In 2010, a civilianization program in the New Zealand Defence Force led to a larger-than-expected increase in attrition, and in 2012 attrition fell after changes to improve retention. Using past attrition rates in a model without accounting for such changes leads to error. Codes also change meaning, and data can be missing for procedural reasons (Ch. 32)
+- Comparing numbers with different definitions. Countries calculate attrition rates differently, so they cannot be compared directly (Ch. 32)
+- Over-elaboration. Overly detailed models do not help answer the question and are computationally heavy. Charts or spreadsheet models are often enough (Ch. 32)
+- Treating new tools as a "silver bullet." The best advice comes from working with decision makers, planners, and subject matter experts (Ch. 32)
 
-### 手法の選び方
+### Choosing methods
 
-- 離職の状況把握: 勤続年数別の離職率、生存分析、ロジスティック回帰（第32章）
-- 将来の離職予測: 予測期間の長さ、使える過去データの量、結果の使われ方で手法を選ぶ（第32章）
-- 採用計画: 職種ごとの入口、訓練の成功率と期間と定員、予算や定員の制約を入れた、what-if を即座に返す簡単な対話型ツールが役に立つ（第32章）
-- 組織構造と育成の流れ: 全体の動きとフィードバックを見るならシステムダイナミクス、個人の属性を追う運用レベルの問いなら離散事象シミュレーション、確率的な流れならマルコフ連鎖（第32章）
+- Describing attrition: attrition rates by years of service, survival analysis, logistic regression (Ch. 32)
+- Forecasting attrition: choose by forecast horizon, how much historical data is available, and how the results will be used (Ch. 32)
+- Intake planning: simple interactive tools that give instantly updated "what-if" results, covering entry points by occupation, training success rates, durations, and capacities, and budget or ceiling constraints, are useful (Ch. 32)
+- Organization structure and development flows: system dynamics to see aggregate flows and feedback, discrete event simulation for operational questions that track individual attributes, Markov chains for probabilistic flows (Ch. 32)
 
-人事データを扱うときは、プライバシーに配慮し、分析、保存、保護を透明に行う（第46章、GDPR に言及）。
+When handling personnel data, respect privacy and be transparent about analysis, storage, and protection (Ch. 46, which cites the GDPR).
 
-## C. 人材の確保と定着（第46章）
+## C. Attracting and keeping people (Ch. 46)
 
-- 文脈に合わせる: 人事施策の効き目は、規模、技術、労使関係などの文脈で変わる（コンティンジェンシー理論）。既存の人事制度は、実行できる戦略の幅を決める（第46章）
-- 内部労働市場の限界: 入口で採用して上位は内部昇進で埋める形は、忠誠と献身を生むが、安定した環境向きである。変化の速い環境では、外部の労働市場との行き来を前提にした制度が要る（第46章）
-- 若い人の動機: 給与や福利厚生より、仕事と生活の両立、訓練と成長の機会、良い職場の雰囲気、人を助けること、多様な人と働くことが重視される（第46章）
-- 技術人材の奪い合い: ドローン、サイバー、AI などの技術職は、民間と同じ人材を奪い合っている。獲得、育成、配置、定着を一体で考える（第46章）
-- 多様性: 採用を増やすだけでは足りず、組織の文化と、勤務する人の寛容さや態度が変わる必要がある（第46章）
-- 組織学習: 内外からデータを集め、開かれた対話で異なる見方を交わし、新しい知識を問題解決に使う（第46章）
+- Fit the context: how well HR practices work depends on context such as size, technology, and labor relations (contingency theory). Existing HR systems set the range of strategies that can be carried out (Ch. 46)
+- Limits of the internal labor market: hiring at entry level and filling senior positions by internal promotion builds loyalty and commitment but suits stable environments. Fast-changing environments need systems that assume movement to and from the external labor market (Ch. 46)
+- What motivates younger people: work-life balance, training and development opportunities, a good working atmosphere, helping others, and working with diverse people matter more than pay and benefits (Ch. 46)
+- Competition for technical talent: technical roles in drones, cyber, and AI compete with the private sector for the same people. Treat acquisition, development, deployment, and retention as one system (Ch. 46)
+- Diversity: hiring more people from diverse groups is not enough; the organization's culture, including the tolerance and attitudes of serving staff, must also change (Ch. 46)
+- Organizational learning: gather data from inside and outside, exchange different views in open dialogue, and use new knowledge to solve problems (Ch. 46)
 
-## D. 混成組織の設計（第44章）
+## D. Designing hybrid organizations (Ch. 44)
 
-### 混成とは何か
+### What hybridity is
 
-組織のハイブリッド性とは、通常は一緒にならない中核的な要素、つまりアイデンティティ、組織の形、制度的な論理が混ざることである（第44章）。利点は資源、革新、創造性で、欠点は内部の対立、利益相反、競争、外部からの正統性の喪失である（第44章）。
+Organizational hybridity is the mixing of core elements that would not normally go together: identities, organizational forms, and institutional logics (Ch. 44). The benefits are resources, innovation, and creativity; the drawbacks are internal conflict, conflicts of interest, competition, and loss of external legitimacy (Ch. 44).
 
-### 軍の五つの混成とセキュリティへの対応
+### Five military hybrids and their security counterparts
 
-第44章は、軍の新しい混成を五つ挙げる。右の列は当てはめ（類推）。
+Chapter 44 names five new forms of hybridity in the military. The right-hand column is an application (by analogy).
 
-| 軍の混成（第44章） | 本書が挙げる問題 | セキュリティ組織での対応例 |
+| Military hybrid (Ch. 44) | Problems the book names | Security counterpart |
 |---|---|---|
-| 通常部隊と特殊部隊 | 時間軸と秘密性が違い、特殊部隊は自分たちしか信用しない。隣接した司令部でも情報が流れず、同じ地域で何をしているか互いに知らない。秘密が多いほど文民統制が効かない。予算の取り合いと文化の摩擦 | レッドチームや脅威ハンティングチームと通常の SOC 運用 |
-| 多国籍の部隊 | 安全保障観の違い（脅威を排除する「絶対主義」と、軍を手段の一つとみる「実用主義」）による目標、能力、威信の争いと、意思決定の曖昧さ | 多拠点、多国籍のセキュリティチーム |
-| 民軍協力 | 担当領域の線引き、目標、武力の見せ方、直し方の見解をめぐる対立 | 官民連携、ISAC、顧客企業との共同対応 |
-| 職業軍人、予備役、文民 | 予備役は革新に強く安定に弱い。条件の違う人々の間の公平感 | 正社員、業務委託、兼業や副業の人 |
-| 公と私（民間軍事会社） | 柔軟性と予算外の調達の一方で、協力拒否の危険や利益相反 | 外部ベンダー、MSSP、クラウド事業者への依存 |
+| Regular and special forces | Different time horizons and secrecy; special forces trust only their own. Information does not flow even between adjacent headquarters, and units do not know what the others are doing in the same area. The more secrecy, the weaker civilian control. Competition for budgets and cultural friction | Red teams or threat hunting teams and regular SOC operations |
+| Multinational forces | Different views of security (an "absolutist" view that stresses eliminating threats, and a "pragmatist" view that sees the military as one instrument among several) lead to disputes over goals, capabilities, and prestige, and ambiguous decision making | Multi-site, multinational security teams |
+| Civil-military cooperation | Conflicts over the division of domains, goals, how force is shown, and how things should be fixed | Public-private partnerships, ISACs, joint response with client companies |
+| Professionals, reservists, and civilians | Reservists are strong on innovation and weak on stability; perceived fairness among people on different terms | Employees, contractors, and part-timers |
+| Public and private (private military companies) | Flexibility and off-budget procurement, against the risk of refusal to cooperate and conflicts of interest | Dependence on outside vendors, MSSPs, and cloud providers |
 
-利益相反の実例として、オランダの予備役将校の事件がある。民間の IT 企業に勤める予備役将校が、アフガニスタンで IT システムの改善を提言したところ、勤務先に有利な提言だとテレビで報じられた。国防大臣は勤務先との契約を即座に止め、他の IT 企業も国防省との仕事を敬遠し、本人は除隊になった。しかし本人も勤務先も不正とは認定されなかった。結果として、官民の IT 協力が崩れた（第44章）。兼業者や委託先の利害関係を、事前に開示し管理する仕組みが要る（類推）。
+A Dutch case shows a conflict of interest playing out. A reserve officer who worked as an IT expert for a commercial company was deployed to Afghanistan and asked to inventory the IT systems in the area of operations and suggest improvements. His recommendations were well received by the military and the Ministry of Defence, until a TV documentary presented the case as unwanted intermingling of commercial and public interests, saying his recommendations favored his employer. Almost in panic, the minister of defense ordered a legal investigation and immediately stopped working with his company. Other IT companies became reluctant to work with the defense organization. The officer was discharged, though neither he nor his company was found guilty of fraud. The crisis ruined public-private cooperation in defense IT (Ch. 44). You need a mechanism to disclose and manage the interests of part-timers and contractors in advance (by analogy).
 
-協働の障壁として、情報共有を嫌うこと、信頼の不足、相互性と対称性の欠如、便益、費用、リスクの分担の公平さへの疑いが挙げられている（第44章、拡大企業の研究）。民軍協力は「利益は分かれても、行動はそろえる」ものであり、信頼と統制は正反対に見えて補い合う（第44章）。
+The barriers to collaboration include reluctance to share information, lack of trust, lack of mutuality and symmetry, and doubts about whether benefits, costs, and risks are fairly shared (Ch. 44, citing research on extended enterprises). Civil-military cooperation means separate interests but aligned action; trust and control look like opposites but can work as complements that reinforce each other (Ch. 44).
 
-### 対処の三つの道
+### Three ways to cope
 
-第44章は次の三つを挙げる。
-1. 複数のガバナンス: 一方の論理を選ぶ、異なる要素を統合して新しい形を作る（緊張を伴う）、部署ごとに別の論理で動くことを認めて分化させる（安定した活用と革新的な探索を両立する「両利き」に近い）。分化だけでは、部署をまたいで動く場面に対応できない
-2. 組織の人の構成を変える: 人を変えるより、誰がいるかを変える方が組織は変わる（Pfeffer）。英軍はヘルマンド州で、平和維持と民間の経験を持つ新設の旅団が来たことで、戦い方の転換に成功した（第44章、King）。部門間の人の行き来も効く
-3. 逆説とともに生きる: 学習（過去の理解を壊して新しい知識を作る）、組織化（対立する力の均衡）、集団（多様性を重んじることで凝集する）といった逆説を、自分たちの慣行や防衛反応（そしてパニック）を見直す手がかりにし、緊張を機会に変える
+Chapter 44 names three:
+1. Multiple governance: choose one logic; integrate the different elements into a new form (which brings tension); or differentiate, letting units run on different logics (close to ambidexterity, being good at stable exploitation and innovative exploration at the same time). Differentiation alone cannot handle situations where people move across units
+2. Changing who is in the organization: organizations change more by changing who is in them than by changing the people in them (Pfeffer). In Helmand, British forces made a successful shift in approach when a newly arrived brigade with experience in peacekeeping, stabilization, and civilian domains took over (Ch. 44, citing King). Movement of people between units also helps
+3. Living with paradox: treat paradoxes of learning (breaking past understanding to create new knowledge), organizing (balancing opposing forces), and belonging (cohering by valuing diversity) as prompts to examine your own routines and defensive reactions (including panic), and turn tension into opportunity
 
-## 出力の形
+## Output
 
-事実、分析、結論、推奨アクションの順で書き、次を含める。
-- 変えたい行動、または答えたい人事上の問い
-- 介入の型と、効果の測り方（比較群、指標）
-- データ分析の段階ごとの計画と、データの限界
-- 混成の種類と、そこから生じる問題、選ぶ対処の道
-- 本書の記述（章番号）と、実務への当てはめ（類推）の区別
+Write in the order facts, analysis, conclusion, recommended actions, and include:
+- the behavior to change, or the HR question to answer
+- the type of intervention and how its effect will be measured (comparison group, metric)
+- a plan for each phase of the data analysis, and the limits of the data
+- the type of hybridity, the problems it produces, and the way of coping chosen
+- a clear separation between what the book says (with chapter numbers) and applications to practice (by analogy)
 
-## 出典
+## Source
 
-Sookermany, A. M. (ed.) Handbook of Military Sciences. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 （CC BY 4.0）
+Sookermany, A. M. (ed.) *Handbook of Military Sciences*. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 (CC BY 4.0)
 
-作成時に読んだ章: 第31章（Behavioral Economics in Military Personnel Research and Policy）、第32章（Military Workforce Analytics）、第44章（Hybrid Organizing in the Military Domain）は全文。第46章（Human Resource Management for Military Organizations）は理論、実践、課題の節。
+Chapters read for this skill: Ch. 31 (Behavioral Economics in Military Personnel Research and Policy), Ch. 32 (Military Workforce Analytics), and Ch. 44 (Hybrid Organizing in the Military Domain) in full; Ch. 46 (Human Resource Management for Military Organizations: Challenges and Trends), sections on theory, practice, and challenges.

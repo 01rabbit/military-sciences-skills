@@ -1,142 +1,142 @@
 ---
 name: security-team-leadership
-description: セキュリティチームのリーダーシップ、凝集性、非公式なリーダーとサブカルチャー、多様性と包摂、兼務・待機要員による増員体制、家族との両立、机上演習による学習を、軍のリーダーシップ研究と軍事社会学に基づいて考えるときに使う。
+description: Use when thinking about leadership in a security team, cohesion, informal leaders and subcultures, diversity and inclusion, surge staffing with part-time or on-call responders, balancing work and family, or learning through tabletop exercises, based on military leadership research and military sociology.
 ---
 
-# セキュリティチームを率いる
+# Leading a security team
 
-Handbook of Military Sciences（A. M. Sookermany 編、Springer、2026年、CC BY 4.0）の第17章（軍の女性）、第18章（予備役と退役軍人）、第19章（大衆文化と軍）、第20章（軍人家族）、第21章（軍と宗教）、第30章（軍事人類学）、第33章（軍事社会学）、第37章（軍事リーダーシップの概念と理論）、第40章（人格的強み）を全文で読み、チーム運営の手順にまとめたものである。
+This skill draws on Chapters 17 (military women), 18 (reservists and veterans), 19 (popular culture and the military), 20 (military families), 21 (military and religion), 30 (anthropology of the military), 33 (military sociology), 37 (concepts and theories of military leadership), and 40 (character strengths) of the *Handbook of Military Sciences* (A. M. Sookermany, ed., Springer, 2026, CC BY 4.0). All were read in full and turned into a procedure for running a team.
 
-本書の研究は軍を対象としている。セキュリティチームへの当てはめは類推であり、応答ではそう明記する。個人の性格で人を選別する判断や、個人の健康に関わる判断は扱わない。
+The research in these chapters concerns the military. Applying it to security teams is an analogy, and responses must say so. This skill does not support screening people by personality or making decisions about an individual's health.
 
-## 使う場面
+## When to use it
 
-- チームリーダーやマネージャーの振る舞いを見直す
-- チームのまとまりが弱い、または内輪の文化が強すぎて外と摩擦がある
-- 女性や少数派が定着しない、昇進しない
-- 繁忙期や大規模インシデントに、兼務者や外部の待機要員で増員する体制を作る
-- オンコールや長期の対応が家庭生活を圧迫している
-- 机上演習やゲームを使った教育を設計する
+- Reviewing how a team lead or manager behaves
+- A team with weak cohesion, or an insider culture so strong that it causes friction with the outside
+- Women or minorities not staying, or not being promoted
+- Building surge capacity for busy periods or major incidents with staff on secondary assignment or outside standby responders
+- On-call duty or long incidents putting pressure on family life
+- Designing training that uses tabletop exercises or games
 
-## 1. 唯一正しいリーダーシップ型はない
+## 1. There is no single right leadership style
 
-リーダーシップの型が成果を自動的に保証するという実証的な根拠はなく、どの型が適切かは状況による（第37章）。それでも、いくつかの知見は使える。
+There is no empirical evidence that any leadership style automatically guarantees results; which style fits depends on the situation (Ch. 37). Some findings are still useful:
 
-- ルウィンの実験では、民主的な雰囲気が最も快適とされ、専制的な集団では攻撃性と敵意が多かった。特に専制的な雰囲気から自由な雰囲気に移るときに敵意が出た。集団内の対立を促したのは、敵対的な外部者の存在、リーダーの不在、活動の欠如だった（第37章）
-- 変革型リーダーシップは、理想化された影響（模範と信頼）、鼓舞による動機付け、知的刺激、個別の配慮の四つからなる（第37章）
-- NATO欧州連合軍最高司令部の調査では、部下を意思決定に関わらせる参加型が、国籍や文民・軍人の別を問わず好まれた。ただし、型そのものは組織へのコミットメントや任務の明確さに有意な影響を与えなかった（第37章）
-- 指揮統制の研究では、指揮官の人格と能力、柔軟性、変化を管理する力といった人の要素が、技術や手続きより成功を左右した（第37章）
-- 米空軍の研究では、指導部への信頼が高いほど、若手将校は義務年限の後も残った（第37章）
+- In Lewin's experiments, a democratic climate was experienced as the most pleasant, and authoritarian groups showed more aggression and hostility. Hostility appeared especially in the move from an authoritarian to a laissez-faire climate. Conflict within groups was encouraged by a hostile outsider, the absence of the leader, and a lack of activity (Ch. 37)
+- Transformational leadership consists of four factors: idealized influence (good practice, charisma, credibility), inspirational motivation, intellectual stimulation, and individualized consideration (Ch. 37)
+- A study at NATO's Supreme Headquarters Allied Powers Europe found a participative style, which involves subordinates in decisions, preferred regardless of nationality or of civilian or military status. Style itself, however, had no significant effect on commitment to the organization or clarity of tasks (Ch. 37)
+- Research on command and control found that human factors, such as the commander's personality and competence, flexibility, and ability to manage change, decided success more than technology or procedures (Ch. 37)
+- In US Air Force research, the more junior officers trusted their senior leadership, the more likely they were to stay beyond their service obligation (Ch. 37)
 
-ドイツ軍の調査では、多くの兵士が直属の上司に満足していたが、上司にはより批判的な自己評価、部下への模範、信頼の表明、批判と称賛を含むフィードバックが求められた。組織レベルのリーダーシップ文化が、上司への満足を育てる（第37章）。
+In German armed forces surveys, most soldiers were satisfied with their direct superiors but wanted superiors to be more self-critical, to set an example, to show trust, and to give feedback that includes both criticism and praise. Leadership culture at the organizational level builds satisfaction with superiors (Ch. 37).
 
-当てはめ（類推）: 型を決めるより、模範を見せる、信頼を示す、具体的に褒めて具体的に指摘する、を習慣にする。メンバーの定着を見たいなら、リーダーへの信頼を定期的に聞く。
+Application (by analogy): rather than settling on a style, make a habit of setting an example, showing trust, and praising and correcting specifically. If you want to see whether people will stay, ask regularly about their trust in leadership.
 
-## 2. カリスマを頼りにしすぎない
+## 2. Do not rely too much on charisma
 
-ウェーバーのカリスマ的支配は、善にも悪にも、導き手にも誘惑者にもなりうる。カリスマに基づく上意下達は、盲目的で無条件の服従にまで至り、社会の倫理基準から外れうる（第37章）。そのため軍には二重の課題がある。カリスマ的・教条的なリーダーシップを制限して倫理的責任と合理的な設計を保証しつつ、部下の忠誠を生む鼓舞するリーダーも必要とする（第37章）。
+Weber's charismatic command can serve good or evil and produce guides or seducers. Command based on charisma can go as far as blind and unconditional obedience to the commander, detached from society's established ethical criteria (Ch. 37). The military therefore faces a double task: limiting charismatic and dogmatic leadership to secure ethical responsibility and rational design, while also needing inspiring leaders who generate loyalty (Ch. 37).
 
-当てはめ（類推）: 腕の立つ一人のエースにチームの判断を預けない。エースの判断も手順とレビューを通す。
+Application (by analogy): do not hand the team's judgment to one star performer. Put the star's decisions through procedures and review too.
 
-## 3. 凝集性の種類と、非公式なリーダーを見る
+## 3. Look at the kind of cohesion, and at informal leaders
 
-凝集性には、友情や親しさによる社会的凝集性と、集団の努力を要する目標への共通のコミットメントによる任務凝集性がある。また、仲間同士の水平の凝集性と、リーダーとの間の垂直の凝集性がある（第33章）。
+Social cohesion rests on emotional bonds of friendship, liking, caring, and closeness among members; task cohesion is a shared commitment to a goal that requires the group's collective effort. Cohesion can also be horizontal, among peers, or vertical, between members and leaders (Ch. 33).
 
-第二次大戦の研究では、分隊や小隊の第一次集団が保たれ基本的な必要が満たされる限り、部隊は機能した。現在のプロの部隊では、構成が多様でローテーションが短くても、ドリルと集中的な訓練に基づくプロ意識によって凝集性を生み出せる（第33章のKingの研究）。
+Research from the Second World War found that as long as primary groups in sections and platoons were maintained and basic needs met, units functioned. Today's professional forces, with diverse makeup and short rotations, can generate cohesion through professionalism built on drills and intensive training (Ch. 33, on King's research).
 
-凝集性は良い面だけではない。集団圧力や閉鎖性を生み、独自の儀礼を持つサブカルチャーを育てうる。こうした事態は「実際に誰が率いているのか」という非公式なリーダーシップの問題を浮かび上がらせる（第37章）。オーストラリア軍の特殊部隊をめぐる報告書は、巡回の指揮官が新人に拘束者の殺害を指示していた事例を記している（第37章）。
+Cohesion is not only positive. It can produce group pressure and closure, and grow subcultures with their own rituals. Such situations raise the question of informal leadership: who is actually leading (Ch. 37)? The Australian Brereton Report describes patrol commanders directing junior members to kill people under their control (Ch. 37).
 
-当てはめ（類推）:
-- メンバーの入れ替わりが多いチームでは、仲の良さより、手順の訓練と共通の目標で凝集性を作る
-- 内輪の儀式や「洗礼」、外部を見下す言い回しがあれば、非公式なリーダーが誰かを確かめる
-- 新人に不適切な作業を押しつける慣行がないかを見る
+Application (by analogy):
+- In teams with high turnover, build cohesion through procedural training and shared goals rather than friendship
+- If there are insider rituals, "initiations," or language that looks down on outsiders, find out who the informal leaders are
+- Check for practices of pushing inappropriate work onto newcomers
 
-ドイツ軍の中隊長の研究では、実際のリーダーシップ活動に使う時間は少なく、交流時間の90%以上で直接の接触がなかった。将校は、下士官の仲介に頼ることになる（第37章）。マネージャーが現場と直接話していないなら、チームリードの伝え方がチームの実態を決めている（類推）。
+A study of German company commanders found that little time went to actual leadership activity, and in over 90% of the interaction time in everyday military life there was no direct contact. Officers depend on the mediation of non-commissioned officers (Ch. 37). If managers are not talking directly with the front line, the way team leads relay things decides what the team actually is (by analogy).
 
-## 4. 現代のリーダーの役割
+## 4. The role of the modern leader
 
-第一次大戦までの軍人像は英雄的な戦士だった。その後、技術者としての兵士、管理者としての兵士が加わり、さらに学者としての兵士、政治家としての兵士が求められるようになった（第33章）。20世紀には将軍が決定を独占していたが、今は分散した意思決定を表す「集合的な指揮」が現れている。冷戦後、リーダーシップの役割は戦闘の動機付けから、持続する目的意識を与え人を組織に留めることへ移った（第33章）。最も成功している軍のリーダーは参加型で、部下に権限を与え、外国の相手や現地の住民とも関係を築ける（第33章）。
+Through the nineteenth and twentieth centuries, the image of the military professional was the heroic fighter. After the Second World War two new models appeared, the soldier-technician and the soldier-manager; postmodern missions add the soldier-scholar and the soldier-statesman (Ch. 33). In the last century generals monopolized decision making; now the concept of collective command has emerged to capture increasingly distributed decision making. After the Cold War, the leader's role shifted from motivating soldiers for combat toward giving a lasting sense of purpose and keeping people in the organization (Ch. 33). The most successful military leaders are participative, empower subordinates, and can build relationships with foreign counterparts and local populations (Ch. 33).
 
-ゼータースは軍を「ヤヌスの組織」と呼ぶ。平時には普通の組織の顔をし、危機と作戦にはもう一つの顔を持つ（第33章）。カブール空港の事例研究では、軍の管理者は計画や熟考にあまり時間を使わず、直感で動いていた（第33章）。
+Soeters calls the military a "Janusian organization": one face deals with peacetime and resembles an ordinary organization, the other deals with crises and operations (Ch. 33). In case studies at Kabul airport, military managers spent little time planning and reflecting and acted predominantly on intuition, their "gut feeling" (Ch. 33).
 
-当てはめ（類推）: セキュリティチームも平時と有事で別の顔を持つ。平時の評価制度と有事の指揮の仕組みを分けて設計し、両方を訓練する。
+Application (by analogy): security teams also have a peacetime face and an incident face. Design the peacetime evaluation system and the incident command structure separately, and train both.
 
-## 5. 人格的強みは測れるが、使い方に注意する
+## 5. Character strengths can be measured, but use them with care
 
-ピーターソンとセリグマンのVIA分類は、六つの徳（知恵と知識、勇気、人間性、正義、節制、超越）と24の人格的強みからなる。暫定的なもので、改訂されうる（第40章）。強みは安定しているが変化しうるもので、環境が発揮を促しも妨げもする（第40章）。ノルウェー陸軍士官学校の専門家は、職務に関わる強みとして、リーダーシップ、誠実さ、粘り強さ、勇気、チームワーク、開かれた心、社会的知性、自己制御、創造性の九つを挙げた（第40章）。
+Peterson and Seligman's Values in Action (VIA) classification consists of six virtues (wisdom and knowledge, courage, humanity, justice, temperance, transcendence) and 24 character strengths. It is provisional and open to revision (Ch. 40). Strengths are stable but can change, and the environment can encourage or hinder their expression (Ch. 40). Experts and military members of the Norwegian Military Academy named nine strengths that apply to professional performance: leadership, integrity, persistence, courage, teamwork, open-mindedness, social intelligence, self-regulation, and creativity (Ch. 40).
 
-士官候補生の研究では、在学中に低下する強みもあった。米沿岸警備隊士官学校では、最終学年は1年生より市民性、霊性、希望、愛、粘り強さ、活力などが低かった（第40章）。強みと成績の関係は、学年や家庭の背景（親が軍人かどうか）で違っていた（第40章）。
+In studies of cadets, some strengths declined during their time at the academy. At the US Coast Guard Academy, final-year students were lower than first-year students in citizenship, spirituality, hope, love, perseverance, vitality, and other strengths (Ch. 40). The relationship between strengths and performance differed by year and by family background, such as whether a parent was in the military (Ch. 40).
 
-当てはめ（類推）: 強みの枠組みは、育成の対話や振り返りに使う。採用や配置の選別には使わない。組織での経験が、入ったときにあった強みを削っていないかを見る。
+Application (by analogy): use the strengths framework in development conversations and reflection, not for screening in hiring or assignment. Check whether experience in the organization is wearing down strengths people had when they joined.
 
-## 6. 多様性は採用だけでは進まない
+## 6. Diversity does not advance through hiring alone
 
-女性の受け入れで、法と組織の制度は変わっても、男性支配は慣行、偏見、ステレオタイプ、「当然そうするもの」と期待される態度の中に残る（第33章）。研究で目立った課題は、入職を志望する人の少なさ、昇進につながる職種からの女性の偏り、士官候補生のリーダー層の否定的な態度、セクハラ、男性的な文化である（第17章）。
+When women were admitted, laws and organizational rules changed, but male dominance persisted in practices, prejudices, stereotypes, and attitudes expected as "the way things are done" (Ch. 33). Research highlighted few women wanting to enlist, women's underrepresentation in occupations that lead to promotion, negative attitudes among cadet leaders, sexual harassment, and masculine culture (Ch. 17).
 
-いくつかの知見（第17章）:
-- 男性兵の不満の中心は性差そのものより、体力基準などのダブルスタンダードと構造的な不平等だった。士気に影響するとして挙がったのは、ジェンダーよりリーダーシップの問題の方が多かった
-- 実力主義の昇進も、決定者が全員男性なら、その価値観と偏見を反映し、上位ほど同質になる（オーストラリア陸軍）
-- 南アフリカ軍の研究者は、ジェンダー中立の方針は平等をもたらさないと論じた。現実の差があるのに同じ遂行を求めるのは不公平になる
-- 組織の公正の風土をうまく管理する組織では、セクハラが抑えられる
-- オーストラリア国防大学のSkypeスキャンダルでは、加害者への処分が軽いと知った被害者が公表し、隠されていた数百件の虐待が明らかになった。対立には早く適時に対処しないと、全関係者の代償が大きくなる
+Some findings (Ch. 17):
+- An early RAND study found male soldiers less concerned about gender differences as such and more concerned about double standards, such as in physical standards, and structural inequality. Leadership problems were cited more often than gender as affecting morale
+- Even merit-based promotion reflects the values and biases of decision makers when they are all male, so the more senior the level, the more homogeneous it becomes (Australian Army)
+- A researcher on the South African military argued that a gender-neutral policy does not produce equality: requiring the same performance despite real differences becomes unfair
+- Organizations that manage a climate of organizational justice well see less sexual harassment
+- In the 2011 Australian Defence Force Academy Skype scandal, a female cadet went to the media, and the investigations that followed uncovered hundreds of other concealed cases of sexual abuse in the Australian Defence Force. Unless conflicts are dealt with early and in a timely way, the cost to everyone involved grows
 
-人類学の研究は、女性兵士の主体性が制度の規範に正面から抵抗するより、日々の実践や考え方を通じて個性を持ち込み、多くは意図せずに長期の組織変化を起こすと指摘する（第30章）。
+Anthropological research finds that women soldiers' agency works less by confronting institutional norms head-on than by bringing their individuality into everyday practices and ideas, instigating, largely unintentionally, long-term organizational change (Ch. 30).
 
-宗教の多様性の事例からは別の注意点も得られる。米軍では多様性を尊重する方針の下で特定の宗派の従軍聖職者が増え、2012年には職の60%超を占めたが、その宗派を自認する隊員は約17%だった。イスラエル軍では人員不足から特定の集団の統合を進めた結果、その集団が軍の文化と方針の変更を求め、指揮部が受け入れた。指揮部がある集団の提供する資源に頼るほど、その集団の影響が強まった（第21章）。
+The case of religious diversity offers another caution. In the US military, under a policy of respecting diversity, evangelicals had taken over 60% of chaplaincy posts by 2012, while only about 17% of service members identified as evangelical. In the Israeli military, a shortage of personnel led to integrating a particular community, which then pressed for changes to military culture and policy that the command accepted. The more the command depended on resources a group provided, the more influence that group gained (Ch. 21).
 
-当てはめ（類推）:
-- 採用数だけでなく、昇進の決定者の構成と、評価基準が実際の職務に合っているかを見る
-- 基準を一律にするか職務に即して設計するかを、職務分析から決める
-- 苦情への対応の速さと公正さを、チームの信頼の指標として扱う
-- 特定の採用元やコミュニティに人材を頼りすぎると、その集団の慣習がチームの方針を左右するようになる
+Application (by analogy):
+- Look not only at hiring numbers but at who makes promotion decisions, and whether evaluation criteria match the actual work
+- Decide from job analysis whether standards should be uniform or designed around the job
+- Treat the speed and fairness of complaint handling as a measure of the team's trust
+- Leaning too heavily on one recruiting source or community lets that group's habits steer the team's policies
 
-## 7. 兼務者や待機要員で増員するとき
+## 7. When surging with part-time or standby staff
 
-予備役は、平時は抑止のための静的な戦略予備から、頻繁に派遣される作戦予備へ変わった（第18章）。その結果、次の問題が出た（第18章）。
+Reserves changed from a static strategic reserve held for deterrence in peacetime into an operational reserve deployed frequently (Ch. 18). This raised several problems (Ch. 18):
 
-- 即応性: 湾岸戦争で米国は約23万人の州兵・予備役を動員した。名簿にいるが訓練に来ていない者、未訓練の者、体力や医療の基準を満たさない者がいた。個人技能、リーダーシップ、集団訓練も不足していた。月に一度の週末と年2週間の訓練で即応性を保つのは難しく、費用を抑える圧力と競合する
-- 一方で、予備役は正規軍にない民間の専門技能を持ち込む
-- 金銭や教育などの有形の便益で入った者は、動員に応じにくく、続けにくい
-- 長期の訓練や派遣は、家族と雇用主の否定的な態度を生み、継続意思を下げた。派遣中の家族への支援が乏しいと離れていく
-- 派遣後、予備役は正規兵より心理的な症状が多く、帰還の3〜6か月後以降に出ることがある
+- Readiness: in the Gulf War, the United States mobilized about 230,000 Guard and Reserve personnel. Some were on the rolls but had not attended training, some were untrained, and some failed physical or medical standards. Individual skills, leadership, and collective training were also lacking. Keeping readiness with one weekend a month and up to two weeks of training a year is hard, and competes with pressure to hold down costs
+- On the other hand, reservists bring civilian expertise that regular forces lack
+- Recruits who join mainly for tangible benefits, such as bonus money or education, are less willing to report for mobilization and to stay
+- Long training periods and deployments created negative attitudes among families and employers and lowered intentions to stay. When families get little support during deployment, reservists leave
+- After deployment, reservists show more psychological symptoms than regular soldiers, and these can appear 3 to 6 months after returning
 
-当てはめ（類推）:
-- 兼務のインシデント対応要員や外部の待機契約は、名簿上の人数でなく、実際に呼べて動ける人数で数える
-- 定期の短い訓練と、呼ばれたときの役割を事前に決める
-- 兼務者の本業の上司（雇用主に当たる）の理解を取り付ける
-- 謝礼だけで集めた要員は、本番で来ない前提で余裕を持つ
-- 大きな対応の後、数か月たってからの様子も見る
+Application (by analogy):
+- Count part-time incident responders and outside standby contracts by how many people can actually be called and can act, not by the number on the roster
+- Set short, regular training and decide in advance what role each person plays when called
+- Get the understanding of the part-timer's line manager in their main job (the counterpart of the employer)
+- Assume that people recruited only with payments may not show up when it counts, and keep slack
+- After a major response, check on people again months later
 
-## 8. 仕事と家族は「貪欲な制度」同士の取り合い
+## 8. Work and family are two "greedy institutions" competing
 
-軍と家族は、どちらもメンバーの忠誠、時間、エネルギーを独占しようとする「貪欲な制度」である（第15章、第20章）。セーガルは、軍の側で家庭と摩擦を起こす要素として、負傷や死亡の危険、頻繁な転居、周期的な別離、外国での居住を挙げた（第20章）。
+The military and the family are both "greedy institutions" that seek exclusive and undivided loyalty, time, and energy from their members (Ch. 15, Ch. 20). Mady Segal named the military features that create friction with family life: the risk of injury or death, frequent relocation, periodic separation, and living abroad (Ch. 20).
 
-派遣の回数と配偶者のストレスの関係は単純ではない。派遣を経験していない配偶者が最も低く、最初の派遣の後に上がり、2回ほどで下がり（慣れ）、何度も重なると再び上がった（回復力の限界）。社会的な支援は、回数を超えてストレスの低さを予測した（第20章）。
+The relationship between the number of deployments and spouses' stress is not simple. Spouses who had not experienced deployment had the lowest stress; it rose after the first deployment, fell after about two (adaptation), and rose again when deployments piled up (the limits of resilience). Social support predicted lower stress beyond the number of deployments (Ch. 20).
 
-中堅の女性将校は男性の2倍の率で離職していた。満足度を考慮すると仕事の要因は有意でなくなり、既婚女性では家族の要因が有意だった。家族支援と満足度を狙った方針が定着を改善しうる（第20章）。帰還後の再統合と夫婦の和解は、次の派遣に行く意思に影響する。派遣中の家族の良い経験は、組織への態度と継続意思を高める（第20章）。
+Mid-career female officers leave at twice the rate of their male peers. When satisfaction was taken into account, work factors stopped being significant, while family factors were significant for married women. Policies aimed at family support and satisfaction could improve retention (Ch. 20). Reintegration after deployment and marital reconciliation affect willingness to deploy again; good experiences for the family during deployment improve attitudes toward the organization and intentions to stay (Ch. 20).
 
-当てはめ（類推）: 長期のインシデント対応やオンコールの頻度は、本人だけでなく家族への負担として扱う。対応の終了後に休養と家庭への復帰の期間を取る。定着の問題を仕事の満足度だけで説明せず、家庭の事情を聞ける関係を作る。
+Application (by analogy): treat the length of incident responses and the frequency of on-call duty as a burden on families, not only on the individual. Allow time for rest and return to family life after a response ends. Do not explain retention problems by job satisfaction alone; build relationships in which family circumstances can be discussed.
 
-## 9. 机上演習とゲームで学ぶ
+## 9. Learning through tabletop exercises and games
 
-米陸軍の指揮幕僚大学では、19世紀プロイセンのクリーグシュピールを基にした低コストのボードゲームで状況の把握と説明の技能を教えた。準実験で、ゲームをした32人は従来の戦術教育を受けた79人を4つの点で上回った。評価には、ゲームを知らない外部の観察者を加えた。著者らは、新たな脅威や機会のある環境でのリーダーとフォロワーにも応用できるとしている（第19章）。
+The US Army Command and General Staff College used a low-cost board game based on the nineteenth-century Prussian Kriegsspiel to teach skills in understanding and explaining situations. In a quasi-experiment, the 32 students who played the game outperformed the 79 students taught tactics traditionally on four measures. Outside observers who did not know the game were added to the evaluation. The authors suggest the approach also applies to leaders and followers in environments with new threats and opportunities (Ch. 19).
 
-モノポリーを改造し、プレイヤーに階級の違う軍人家族を割り当てて給与や規則を階級で変えたゲームは、社会的な不平等を体で感じる教材として、高校生や士官候補生に使われた（第19章）。
+A modified version of Monopoly, which assigns players to military families of different ranks and varies pay and rules by rank, has been used with high school students and cadets as a way to feel social inequality firsthand (Ch. 19).
 
-当てはめ（類推）: インシデント対応の机上演習は、手順の確認だけでなく、状況を言葉で説明させる練習として設計する。効果を見たいなら、比較群と外部の評価者を置く。
+Application (by analogy): design incident response tabletop exercises not only to check procedures but to practice explaining the situation in words. If you want to see the effect, use a comparison group and outside evaluators.
 
-## 出力の形
+## Output
 
-事実、分析、結論、推奨アクションの順で書き、次を含める。
-- リーダーの振る舞い（模範、信頼、フィードバック）の現状
-- 凝集性の種類と、非公式なリーダーやサブカルチャーの兆候
-- 多様性と包摂の課題（志望、配置、昇進、苦情対応）
-- 増員体制の実効人数と、家族への負担
-- 演習や教育の設計と効果の測り方
-- 本書の記述（章番号）と、実務への当てはめ（類推）の区別
+Write in the order facts, analysis, conclusion, recommended actions, and include:
+- the current state of leader behavior (example, trust, feedback)
+- the kind of cohesion, and signs of informal leaders or subcultures
+- diversity and inclusion issues (who applies, assignment, promotion, complaint handling)
+- the effective size of surge capacity, and the burden on families
+- the design of exercises and training, and how their effect will be measured
+- a clear separation between what the book says (with chapter numbers) and applications to practice (by analogy)
 
-## 出典
+## Source
 
-Sookermany, A. M. (ed.) Handbook of Military Sciences. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 （CC BY 4.0）
+Sookermany, A. M. (ed.) *Handbook of Military Sciences*. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 (CC BY 4.0)
 
-作成時に全文を読んだ章: 第15章（Dynamic Intersection of Military and Society）、第17章（Military Women）、第18章（Reservists and Veterans）、第19章（Popular Culture and the Military）、第20章（Military Families）、第21章（Military and Religion）、第30章（Anthropology of the Military）、第33章（Sociology of the Military）、第37章（Military Leadership: Concepts and Theoretical Approaches）、第40章（Character Strengths and Its Utility for Military Leadership）。
+Chapters read in full for this skill: Ch. 15 (Dynamic Intersection of Military and Society), Ch. 17 (Military Women: Changes in Representation and Experiences), Ch. 18 (Reservists and Veterans: Viewed from Within and Without), Ch. 19 (Popular Culture and the Military), Ch. 20 (Military Families: Topography of a Field), Ch. 21 (Military and Religion), Ch. 30 (Anthropology of the Military), Ch. 33 (Sociology of the Military), Ch. 37 (Military Leadership: Concepts and Theoretical Approaches), Ch. 40 (Character Strengths and Its Utility for Military Leadership: A View from Positive Psychology).

@@ -1,147 +1,147 @@
 ---
 name: high-stress-team-ops
-description: SOC、CSIRT、レッドチームなど高ストレス下で働くチームの訓練や演習の設計、燃え尽きと離脱の予防、倫理的な逸脱のリスク点検を、軍事行動科学の知見に基づいて行うときに使う。
+description: Use when designing training and exercises for teams that work under high stress, such as SOCs, CSIRTs, and red teams, preventing burnout and attrition, or checking the risk of ethical drift, based on findings from the military behavioral sciences.
 ---
 
-# 高ストレス下のチーム運用
+# Running teams under high stress
 
-Handbook of Military Sciences（A. M. Sookermany 編、Springer、2026年、CC BY 4.0）の第34章（軍の倫理的行動の実証研究）、第35章（訓練に伴うストレスとパフォーマンス）、第38章（軍事リーダーシップと倫理）、第39章（軍事リーダーシップとレジリエンス）を全文で読み、チーム運用の手順としてまとめたものである。
+This skill draws on Chapters 34 (empirical research on military ethical behavior), 35 (training-related stress and performance), 38 (military leadership and ethics), and 39 (military leadership and resilience) of the *Handbook of Military Sciences* (A. M. Sookermany, ed., Springer, 2026, CC BY 4.0). All four were read in full and turned into a procedure for running teams.
 
-本書の研究は軍人を対象としている。セキュリティ組織への当てはめは類推であり、応答ではそう明記する。メンタルヘルスの診断や治療の判断は扱わない。個人の状態に関わる相談には、専門家につなぐことを勧める。
+The research in these chapters studies military personnel. Applying it to security organizations is an analogy, and responses must say so. This skill does not make mental health diagnoses or treatment decisions. For anything about an individual's condition, recommend involving a professional.
 
-## 使う場面
+## When to use it
 
-- サイバー演習、インシデント対応訓練、レッドチーム演習の設計とレビュー
-- 夜間対応や長時間のインシデント対応が続くチームの負荷管理
-- 離職や燃え尽きが目立つチームの立て直し
-- 逸脱（スコープ外の操作、証拠の扱いの乱れ、不適切な言動など）が起きやすい条件の点検
-- 事後レビューや振り返りの仕組みづくり
+- Designing and reviewing cyber exercises, incident response drills, and red team exercises
+- Managing load on teams that keep handling night work or long incidents
+- Rebuilding a team where attrition or burnout stands out
+- Checking the conditions that make misconduct likely (out-of-scope actions, careless evidence handling, inappropriate behavior)
+- Setting up after-action reviews and debriefs
 
-## 1. 訓練と演習を設計する
+## 1. Design training and exercises
 
-### ストレスの量は「最適点」を狙う
+### Aim for the right amount of stress
 
-ストレスと成績の関係は一つではない。第35章は三つの見方を紹介している。
-- ストレスは限られた認知資源を奪い、成績を下げる（発散的思考などで顕著）
-- ストレスは覚醒と動機を高め、注意を問題の要点に集める
-- 逆U字型: ある点までは成績を上げ、対処能力を超えた点から下げる
+There is no single relationship between stress and performance. Chapter 35 presents three views:
+- Stress takes up limited cognitive resources and lowers performance, notably on effortful tasks such as divergent thinking
+- Stress raises arousal and motivation and narrows attention onto what matters
+- An inverted U: stress improves performance up to a point, and once coping mechanisms are exceeded, further stress lowers it
 
-同じ刺激でも、特性不安の高い人は脅威として、低い人は挑戦として受け取る。最適点は個人によって違う（第35章）。
+The same stressor is perceived as a threat by people high in trait anxiety and as a challenge by those low in it. The optimal point differs from person to person (Ch. 35).
 
-ストレス接種の考え方では、対処の仕組みを働かせるのに十分で、しかし圧倒はしない水準のストレスに、制御された形でさらす（第35章）。第39章も、訓練は意味のある形で人に挑み、さまざまなやり方を試して振り返れるものであるべきで、能力を超えると学習が損なわれて関心が生き延びることに移り、ストレスへの回避や新たな問題、離脱につながると述べている。限界を超えさせて鍛えるやり方は、弱さを見せないことを求める文化を生み、問題を隠させる（第39章）。
+Stress inoculation exposes people, in a controlled way, to stress that is strong enough to engage coping mechanisms but not overwhelming (Ch. 35). Chapter 39 likewise says training should challenge a person in a meaningful manner while allowing different approaches and skills to be tried and reflected upon. If training is overwhelming or beyond a person's capacity, learning is impaired and the focus shifts from learning to survival, which can lead to avoidance of stress, new problems, and withdrawal. Toughening people by pushing them past their limits breeds a culture that demands never showing weakness and drives problems underground (Ch. 39).
 
-### 何をどの負荷で教えるかを分ける
+### Separate what to teach under which load
 
-急性ストレスの下では、脳は生存に関わる手がかりに注意を向け、計画や意思決定を担う実行制御の働きが落ちる。そのため、高次の判断を要する内容は学びにくいが、生き延びるための基本技能は記憶に刻まれる（第35章）。
+Under acute stress, the brain turns attention to survival-relevant cues, and activity drops in the executive control network that supports higher-order cognition such as planning and decision making. Content that requires higher-order judgment is therefore hard to learn under stress, while basic survival skills become strongly encoded (Ch. 35).
 
-当てはめ（類推）:
-- 封じ込めや証拠保全の基本手順のような、体が覚えるべき手順は、高い負荷の演習で反復する
-- 攻撃者の意図の評価や対外説明の判断のような高次の内容は、まず負荷の低い場で学んでから、負荷のある演習に組み込む
+Application (by analogy):
+- Drill procedures that must become automatic, such as basic containment and evidence preservation, repeatedly in high-load exercises
+- Teach higher-order content, such as judging attacker intent or deciding on external communication, first in low-load settings, then build it into exercises with load
 
-### 現実に近づけ、訓練と評価をそろえる
+### Make it realistic, and keep training and assessment consistent
 
-可能な限り忠実度を高め、模擬できるものは名目上の扱いにしない（train-as-you-fight、第35章）。戦術的戦傷救護（TCCC）の研究では、生体組織を使う訓練とマネキンでの訓練は同じ程度の習熟とストレスをもたらしたが、訓練と評価で方式を入れ替えると成績が下がった（第35章）。演習で使う環境やツールは、本番と評価の環境にそろえる。
+Make training as realistic as possible and do not treat anything that can be simulated as merely notional ("train as you fight," Ch. 35). In research on tactical combat casualty care (TCCC), training with live tissue and training with manikins produced similar proficiency and stress, but switching modes between training and assessment lowered performance (Ch. 35). Keep the environments and tools used in exercises consistent with those used in real work and in assessment.
 
-### 振り返りを必ず組み込む
+### Always build in reflection
 
-フィードバックと指導のない経験は、良い習慣と同じくらい悪い習慣も作る（第39章）。ニュージーランド陸軍の野外リーダー育成プログラム（ELDA）は、毎日の挑戦の後に自己省察と討議の時間を置き、終了後も振り返りを促す仕掛けを入れると効果が高まった（第39章）。
+Experience without feedback and guidance builds bad habits as readily as good ones (Ch. 39). The New Zealand Army's field leader development program (ELDA) set aside time for self-reflection and discussion after each day's challenges, and became more effective when it added prompts that encouraged reflection after the program ended (Ch. 39).
 
-### 熟練者の勘を教材にする
+### Turn experts' intuition into teaching material
 
-アフガニスタン派遣経験者は、即席爆発装置（IED）が仕掛けられそうな映像を見るとき、未経験者と違う視線の動きを示し、心拍変動にもストレス反応が出た。この知見をもとに作った教材で、未経験者も熟練者に近い判断ができるようになった（第35章）。熟練アナリストが「怪しい」と感じる手がかりを言語化し、教材にする。
+In one study, personnel with deployment experience in Afghanistan, watching video of locations where an improvised explosive device (IED) might be hidden, showed different eye-movement patterns from those without deployment experience, and their heart rate variability showed stress responses. Material built on these findings helped inexperienced personnel make judgments closer to those of experienced ones (Ch. 35). Put into words the cues that make experienced analysts feel something is "off," and build them into training material.
 
-### 教官と運営側も守る
+### Protect instructors and exercise staff too
 
-捕虜生存訓練の教官は、連続した週に訓練を行うと気分、疲労、睡眠が悪化したが、3日の休息で回復した（第35章）。演習の攻撃役や運営役を連続で回すときは、回の間に休息を置く。
+Instructors of captivity survival training showed worse mood, fatigue, and sleep when they delivered courses in consecutive weeks, but a three-day break between courses was enough to restore psychological and physiological function (Ch. 35). When the same people play attacker or run exercises repeatedly, put rest between rounds.
 
-## 2. 日常の負荷を管理する
+## 2. Manage the everyday load
 
-### 仕事の要求と資源のバランスを見る
+### Watch the balance between job demands and resources
 
-仕事の要求-資源（JD-R）モデルでは、要求（持続的な努力を要する側面）が資源（リーダーシップの質、自律性、フィードバック、支援、適切な装備）を上回ると、燃え尽きと献身や成績の低下が起きる。回復の時間が足りないと、以前は対処できた要求も大きなストレス源になる（第39章）。
+In the job demands-resources (JD-R) model, when demands (the aspects of work that require sustained effort) exceed resources (quality of leadership, autonomy, feedback, support, adequate equipment), burnout follows, along with lower engagement and performance. Without enough recovery time, demands that were once manageable become major stressors (Ch. 39).
 
-ストレスは少なすぎても害になる。逆U字の原則どおり、刺激が低すぎると動機が落ち、不安や抑うつが増える（第39章）。待機と急な対応を繰り返す仕事は、本書が引く「長い退屈と瞬間的な極度の恐怖」に近い（類推）。
+Too little stress is also harmful. Following the inverted-U principle, too little stimulation lowers motivation and increases anxiety and depression (Ch. 39). Chapter 39 quotes the description of modern warfare as "months of boredom punctuated by moments of extreme terror." Work that alternates between standby and sudden response resembles this pattern (by analogy).
 
-### 定期的にチームの状態を測る
+### Measure the team's state regularly
 
-オーストラリアとカナダの軍が共同開発した部隊単位の調査 PULSE は、職務上のストレス要因、組織からの支援の感じ方、リーダーシップの有効性、職務満足、動機、コミュニケーションを測る（第39章）。繰り返しの調査で、マイクロマネジメントが有能感と自律性を損なう要求として浮かび上がった。マイクロマネジメントとダブルスタンダードは、リーダーに対する最大の批判の一つで、士気、動機、健康を損なう（第39章）。
+The Profile of Unit Leadership Satisfaction and Effectiveness (PULSE), a unit-level climate survey developed jointly by the Australian and Canadian forces, measures job stressors, perceived organizational support, leadership effectiveness, job satisfaction, motivation, and communication (Ch. 39). Successive surveys showed micromanagement to be a significant job demand that undermines feelings of competence and autonomy. Micromanagement and double standards are among the biggest criticisms leveled at leaders and damage morale, motivation, and wellbeing (Ch. 39).
 
-### 価値を認められていると感じられるようにする
+### Make people feel valued
 
-自分が組織から価値を認められ支えられていると感じる人は、組織のストレス要因によりよく対処し、長期的にレジリエントである（第39章）。
+People who feel valued and supported by their organization cope better with organizational stressors and are more resilient over time (Ch. 39).
 
-## 3. 支援を受けやすくする
+## 3. Make it easier to ask for help
 
-支援を求めるのをためらわせるものは、リーダーが忙しすぎること、秘密が守られるかへの不安、治療が任務への貢献にどう影響するかわからないことである（第39章）。リーダーが公正で、部下の健康と支援の利用に関心を示すと、偏見への懸念が減る。影響は上位の指揮官より直属の上司の方が強い（第39章）。
+What keeps people from seeking help includes leaders being too busy, worries about confidentiality, and uncertainty about how treatment will affect their contribution to the mission (Ch. 39). When leaders are fair and show concern for their people's health and use of support, concerns about stigma decrease. The direct supervisor has a stronger influence than more senior commanders (Ch. 39).
 
-具体策:
-- リーダー向けの短い研修。カナダの3時間の研修（MHAT）は、リーダーと部下の知識と態度を改善し、導入後9か月でメンタルヘルス関連の請求期間を平均27%短くした（第39章）
-- 専門家と、チームで尊敬されている経験者の共同進行。カナダ特殊作戦コマンドのプログラムは、これを受け入れられた鍵としている（第39章）
-- キャリアへの影響に配慮した支援。治療のために昇進課程から外すことが臨床的に最善でも、課程を続けながら支援を受ける選択肢も検討する。一人が不当に扱われたと見えると、多くの人が支援を求めるのをためらう（第39章）
-- 所属チームの近くで、早く、簡単に、復帰を前提に支える（米軍の原則は簡潔、即時、接触、期待、近接、単純の六つで、本書では BICPES と表記。豪軍は PIES）（第39章）
+Concrete measures:
+- Short training for leaders. Canada's Mental Health Awareness Training (MHAT), a brief intervention, improved leaders' and staff's knowledge and attitudes and reduced the average duration of mental health claims by 27% in the nine months after the program was introduced (Ch. 39)
+- Co-facilitation by professionals and respected experienced members of the team. A Canadian Special Operations Forces Command program cites this as key to its acceptance (Ch. 39)
+- Support that takes careers into account. Even when removing someone from a promotion course for treatment is clinically best, consider letting them continue the course while receiving support. When one person appears to be treated unfairly, many others hesitate to seek help (Ch. 39)
+- Support close to the person's team, early, simply, and with return to duty as the expectation. The US principles are brevity, immediacy, contact, expectancy, proximity, and simplicity (BICPES); the Australian military uses PIES (proximity, immediacy, expectations, simplicity) (Ch. 39)
 
-## 4. レジリエンスを育てる
+## 4. Build resilience
 
-レジリエンスは固定した性格特性ではなく、状況と時期で変わる動的な過程であり、誰にでもある（第39章）。「自分はもう強い」と考える人ほど訓練に乗りにくい、という性格論の弱点も指摘されている（第39章）。
+Resilience is not a fixed personality trait; it is a dynamic process that changes with situation and time, and everyone has it (Ch. 39). The personality-based view also has a practical weakness: military members commonly see themselves as resilient, so it is hard to motivate them to train for something they believe they already have (Ch. 39).
 
-効果が確かめられた方法の要点:
-- ストレスを脅威ではなく挑戦として捉え直すよう、リーダーが促す（第39章）
-- 既存の訓練に振り返りを組み込む。オーストラリアの Mental Fitness Training は、30分の導入と、2〜5週間に5回、各10分の自己省察だけで構成し、3か月後には従来型の心理スキル講習を受けた群より抑うつ、不安、ストレス頻度が20%以上低かった（第39章）。省察は五つの問いで行う。自分の感情、身体、行動、思考の反応、状況に関わる自分の価値と目標、使った対処法、その対処法の評価、次への改善
-- 一回きりや年1回の講習で済ませず、日常の訓練と業務に組み込む（第39章）
+Key points from methods with evidence behind them:
+- Leaders encourage people to reframe stress as a challenge rather than a threat (Ch. 39)
+- Build reflection into existing training. Australia's Mental Fitness Training consists only of a 30-minute introduction and five 10-minute self-reflections over two to five weeks. At the three-month follow-up, cadets in the program showed reductions of more than 20% in depression, anxiety, and perceived frequency of stressors compared with those who received conventional psychological skills training (Ch. 39). The reflection uses five questions: your emotional, physical, behavioral, and cognitive reactions; the values and goals of yours that the situation touched; the coping strategies you used; how well they worked; and what to improve next time
+- Do not settle for a one-off or annual course; build it into daily training and work (Ch. 39)
 
-## 5. 倫理的な逸脱のリスクを点検する
+## 5. Check the risk of ethical drift
 
-第34章は、非倫理的な行動の起こりやすさを高める要因を、個人、状況、組織の三層で整理している。
+Chapter 34 organizes the factors that make unethical behavior more likely into three levels: individual, situational, and organizational.
 
-### 状況の要因
+### Situational factors
 
-- 睡眠不足: 倫理的意思決定の四段階（道徳的な問題への気づき、判断、意図、行動）のすべてを損なう。本物そっくりの人形を撃つ訓練で、標的が実は実在の人だった場面でも、睡眠不足の軍の学生の59%が命令に従って発砲しようとした（第34章）。睡眠不足のリーダーは変革型のリーダーシップが減り、受動的で回避的になり、道徳的な問題を予見する力も落ちる（第34章）
-- 怒り: 戦闘経験は怒りを生み、怒りは非倫理的な行動と結びつく（第34章）
-- 長い派遣: 米軍の調査（MHAT V）では、非倫理的な行動は派遣の最初の10か月にかけて直線的に増え、その後減った（第34章）
-- 匿名性、ストレス、自分たちの危険を減らしたい欲求（第34章）
+- Sleep deprivation: it impairs all four components of ethical decision making (recognizing a moral issue, judgment, intention, and behavior). In a training exercise where students were told to fire at realistic-looking dummies, when the targets turned out to be real people, 59% of the sleep-deprived students tried to fire in response to an order, even though it violated the law of armed conflict (Ch. 34). Sleep-deprived leaders show less transformational leadership, become more passive and avoidant, and are less able to anticipate moral issues (Ch. 34)
+- Anger: combat experience produces anger, and anger is associated with unethical behavior (Ch. 34)
+- Long deployments: US surveys (MHAT V) found that unethical behavior increased linearly over the first 10 months of deployment and then decreased (Ch. 34)
+- Anonymity, stress, and the wish to reduce one's own risk (Ch. 34)
 
-当てはめ（類推）: 長時間のインシデント対応の終盤、夜間の単独作業、攻撃者への怒りが強い場面では、スコープ外の操作や手順の省略が起きやすいと想定し、交代と二人確認の仕組みを置く。
+Application (by analogy): late in a long incident, during solo night work, or when anger at an attacker runs high, assume out-of-scope actions and skipped steps become more likely, and put rotation and two-person checks in place.
 
-### 組織の要因
+### Organizational factors
 
-- 成果指標の設計: ベトナム戦争では死者数が成功の指標になり、殺された者がベトコンに分類されがちだった。状況そのものが非人道的な行動を誘った（第34章）。件数や速度だけを追う指標が、手順の省略や数字合わせを誘っていないかを見る
-- 倫理的風土: 規則を重んじる風土は、社会的支配志向と非倫理的行動の結びつきを弱めた（第34章）
-- 倫理的リーダーシップは上から下へ波及し、部下の「倫理的に振る舞える」という自信と倫理的行動を高める。虐待的なリーダーシップは道徳的勇気を下げ、違反を報告する意図を減らす（第34章）
-- 規則や指針がないと、判断の責任が現場に移り、道徳的ジレンマと心の傷のリスクが増える（第38章）
+- Metric design: in the Vietnam War, body count was a measure of success, and those killed were often categorized as Viet Cong. The situation itself invited inhumane behavior (Ch. 34). Check whether metrics that chase only counts or speed are inviting skipped steps or number-padding
+- Ethical climate: a climate that emphasizes rules weakened the link between social dominance orientation and unethical behavior (Ch. 34)
+- Ethical leadership cascades from the top down and raises subordinates' confidence that they can act ethically, as well as their ethical behavior. Abusive leadership lowers moral courage and reduces the intention to report violations (Ch. 34)
+- When there are no rules or guidance, responsibility for judgment shifts to the front line, and the risk of moral dilemmas and moral injury rises (Ch. 38)
 
-### 個人の要因
+### Individual factors
 
-- 道徳的アイデンティティは、活性化されたときに行動を導く。十戒を思い出させるだけで倫理的行動が増えたという研究がある（第34章）。作業前に行動規範やスコープを確認する儀式に意味がある（類推）
-- マキャベリアニズム、ナルシシズム、サイコパシー、右翼権威主義、社会的支配志向に共通する「核」が、倫理的態度や行動を予測した（第34章）。ただし個人の性格で人を選別する判断は、本スキルでは扱わない
+- Moral identity guides behavior when it is activated. In one study, simply recalling the Ten Commandments increased ethical behavior (Ch. 34). A ritual of reviewing the code of conduct and scope before starting work has a point (by analogy)
+- A common "core" shared by Machiavellianism, narcissism, psychopathy, right-wing authoritarianism, and social dominance orientation predicted ethical attitudes and behavior (Ch. 34). This skill does not, however, support screening people by personality
 
-### 道徳的離脱の手口を知っておく
+### Know the mechanisms of moral disengagement
 
-倫理基準の高い人でも、自分の行為を正当化して罪悪感を避けることで非倫理的に振る舞えてしまう。Bandura の挙げる手口（第38章）:
-- 大義を持ち出す（正しい目的のためだ）
-- 有利な比較（相手はもっとひどい）
-- 責任の転嫁と分散（多くの手が関わり誰の責任でもない）
-- 相手の非人間化
-- 婉曲表現（「付随的損害」「標的の処理」）
+Even people with high ethical standards can behave unethically by finding ways to justify their behavior and so avoid guilt. Mechanisms described by Bandura (Ch. 38):
+- Appealing to a higher cause (it is for a good end)
+- Advantageous comparison (they are doing worse)
+- Displacing and diffusing responsibility (many hands were involved, so no one is responsible)
+- Dehumanizing the other side
+- Euphemistic language ("collateral damage," "servicing the target")
 
-レビューでは、報告書や会話にこうした言い回しが出ていないかを見る。
+In reviews, look for this kind of language in reports and conversations.
 
-### 責任は上に向かう
+### Responsibility moves upward
 
-状況が行為を強く左右するなら、責任は状況を作る上位者へ移る。アブグレイブ事件について、Zimbardo は「数個の腐ったリンゴ」ではなく「樽が上から腐った」と批判した（第38章）。ハディーサ事件の報告書は、指揮系統の発言が海兵隊員を民間人の命に鈍感にした可能性を指摘している（第38章）。一方、オーストラリア特殊部隊の事件では、犯罪は伍長や軍曹といった現場の指揮官のレベルで始まり、続き、隠された（第38章）。倫理教育を管理職だけに限らず、現場のリーダーにも行う。
+If situations strongly shape behavior, responsibility shifts to those who create the situations. Of the claim that the Abu Ghraib scandal was the work of "a few bad apples," Zimbardo wrote that the "barrel of apples began rotting from the top down" (Ch. 38). Failing leadership also played an important role in the Haditha killings (Ch. 38). In the Australian case in Afghanistan, however, it was especially the leadership at the lowest level, corporal and sergeant, that was to blame (Ch. 38). Do not limit ethics education to managers; include front-line leaders.
 
-第38章は、軍事倫理教育には規則、徳、結果のすべてに目を配る混合型が必要で、さらに状況が自分と部下の行為をどう歪めうるかへの目配りが要ると結論している。一部の「ジレンマ」は実はジレンマではなく、何が正しいかは明らかなのに同僚などからの圧力が強い「誠実さの試験」である（Coleman、第38章）。
+Chapter 38 concludes that military ethics education needs a mixed approach that attends to rules, virtues, and consequences, plus attention to how situations can distort one's own and one's subordinates' actions. Military ethicist Stephen Coleman argues that some apparent moral dilemmas are not really dilemmas but tests of integrity: the right course of action is clear, yet there is considerable situational pressure, for instance from colleagues, to choose the wrong one (Ch. 38).
 
-## 出力の形
+## Output
 
-事実、分析、結論、推奨アクションの順で書き、次を含める。
-- 対象（演習、チーム、運用）の現状と、負荷の要求と資源の見立て
-- 訓練や演習の設計への具体的な提案（負荷の水準、何を高負荷で教えるか、振り返りの入れ方、運営側の休息）
-- 倫理的逸脱のリスク要因（個人、状況、組織）と対策
-- 本書の研究結果（章番号）と、セキュリティ組織への当てはめ（類推）の区別
-- 臨床的な判断が要る事柄は専門家につなぐこと
+Write in the order facts, analysis, conclusion, recommended actions, and include:
+- the current state of the subject (exercise, team, operation) and an assessment of its demands and resources
+- concrete proposals for training and exercise design (level of load, what to teach under high load, how to build in reflection, rest for exercise staff)
+- risk factors for ethical drift (individual, situational, organizational) and countermeasures
+- a clear separation between research findings (with chapter numbers) and applications to security organizations (by analogy)
+- referral to professionals for anything that needs clinical judgment
 
-## 出典
+## Source
 
-Sookermany, A. M. (ed.) Handbook of Military Sciences. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 （CC BY 4.0）
+Sookermany, A. M. (ed.) *Handbook of Military Sciences*. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 (CC BY 4.0)
 
-作成時に全文を読んだ章: 第34章（Empirical Research on Military Ethical Behavior）、第35章（Training-Related Stress and Performance in the Military）、第38章（Military Leadership and Ethics）、第39章（Military Leadership and Resilience）。
+Chapters read in full for this skill: Ch. 34 (Empirical Research on Military Ethical Behavior), Ch. 35 (Training-Related Stress and Performance in the Military), Ch. 38 (Military Leadership and Ethics), Ch. 39 (Military Leadership and Resilience).

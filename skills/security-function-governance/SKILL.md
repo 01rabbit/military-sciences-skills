@@ -1,129 +1,129 @@
 ---
 name: security-function-governance
-description: 特権管理者、レッドチーム、SOC、社内の調査部門など強い権限を持つセキュリティ機能を、経営や監督側がどう統制し、どう助言を受けるかを設計・点検するときに使う。軍の文民統制と政軍関係の研究に基づく。
+description: Use when designing or reviewing how executives and oversight bodies control, and take advice from, powerful security functions such as privileged administrators, red teams, SOCs, and internal investigators, based on research on civilian control of the military and civil-military relations.
 ---
 
-# 強い権限を持つセキュリティ機能の統制
+# Governing powerful security functions
 
-Handbook of Military Sciences（A. M. Sookermany 編、Springer、2026年、CC BY 4.0）の第15章（軍と社会の交差）、第16章（政軍関係）、第22章（国内治安における軍と文民組織）、第33章（軍事社会学）を全文で読み、第41章（経済・兵站・人事）の一部を加えて、統制と助言の設計手順にしたものである。
+This skill draws on Chapters 15 (the intersection of military and society), 16 (civil-military relations), 22 (military and civilian forces in domestic security), and 33 (military sociology) of the *Handbook of Military Sciences* (A. M. Sookermany, ed., Springer, 2026, CC BY 4.0), read in full, plus part of Chapter 41 (economics, logistics, and human resources). It turns them into a procedure for designing control and advice.
 
-軍の文民統制をセキュリティ組織の統制に当てはめた部分はすべて類推であり、応答ではそう明記する。
+Every application of civilian control of the military to the governance of security organizations is an analogy, and responses must say so.
 
-## 問題の核
+## The core problem
 
-軍は国を守る力を持つと同時に、政府を倒す力を持つ唯一の組織である（第16章）。ハンチントンは、国民を守れるほど強い軍はその力を政体に向けることもできる、という逆説を論じた（第15章）。
+Armed forces exist to protect society from outside threats, but militaries often overstep this role and become political actors, undermining the system they are meant to protect. The challenge is to build armed forces capable of protecting the state that refrain from using their power to decide its political affairs (Ch. 16). Huntington focused on the paradox that a military strong enough to protect the people could also use that power against the polity (Ch. 15).
 
-当てはめ（類推）: ドメイン管理者、EDRやSIEMの管理者、レッドチーム、内部不正の調査部門は、組織を守る権限と、組織を傷つけうる権限を同時に持つ。統制の目的は、その力を弱めることではなく、守る力を保ちながら誤った使い方を防ぐことにある。
+Application (by analogy): domain administrators, EDR and SIEM administrators, red teams, and insider-threat investigators hold authority that can protect the organization and authority that can harm it, at the same time. The purpose of control is not to weaken that power but to keep the protective capability while preventing misuse.
 
-介入は露骨な乗っ取りだけではない。命令への抵抗、決定への異議、公式・非公式の経路を使った過剰な影響でも、統制は損なわれる（第16章）。
+Intrusion is not limited to outright takeover. Armed forces can also undermine civilian authority in subtler ways: defying orders, challenging decisions, and using formal and informal channels to exert undue influence over policymakers (Ch. 16).
 
-## 使う場面
+## When to use it
 
-- 特権を持つチームの権限、監督、報告経路を設計する
-- CISOやセキュリティ部門と経営・取締役会の関係を見直す
-- セキュリティ部門の仕事が本来の範囲を超えて広がっていないかを点検する
-- 重大な判断の前に、セキュリティ側の評価が経営に正しく伝わる仕組みを作る
+- Designing the authority, oversight, and reporting lines of teams with privileged access
+- Reviewing the relationship between the CISO or security function and executives or the board
+- Checking whether the security function's work is spreading beyond its proper scope
+- Building a way for the security side's assessment to reach executives accurately before major decisions
 
-## 1. 統制の型を選ぶ
+## 1. Choose a form of control
 
-ハンチントンの「客観的統制」: 文民が政治目的と方針を決め、軍は実施についてほぼ完全な裁量を持つ。軍の中に強い職業倫理を育てることで統制が保たれる（第15章）。
+Huntington's "objective control": civilians are responsible for political and policy objectives, and the armed forces have near-complete discretion in implementation. Control is maintained by cultivating a strong professional ethic inside the military (Ch. 15).
 
-ジャノウィッツの対案: 軍は暴力の管理だけでなく、武力行使の政治的・経済的な含意も理解すべきで、社会を代表する構成にすべきだとする。軍事の専門性を軍に独占させるとかえって軍の力が増すので、統制を強めるには軍を「文民化」する（第33章）。
+Janowitz's alternative: the military should understand not only the management of violence but also the political and economic implications of using force, and should be representative of society. Allowing the military a monopoly on military competence, as Huntington suggests, would not minimize its power but increase it. To maximize civilian control, the military must be civilianized, not militarized (Ch. 33).
 
-フィーバーのプリンシパル・エージェント理論: 文民（依頼者）と軍（代理人）の選好が一致すれば軍は命令に従う。ずれると、怠ける（shirk）か骨抜きにする誘因が生まれる。文民は監視と制裁の仕組みで従わせる（第15章、第16章）。これはハンチントンの壁を越えて内側に入る統制である（第16章）。
+Feaver's principal-agent theory: when the preferences of civilians (principals) and the military (agent) align, the military complies. When they diverge, there is an incentive to shirk. Civilians reduce shirking with monitoring backed by sanctions (Ch. 15, Ch. 16). This is a more intrusive form of control that goes past Huntington's wall (Ch. 16).
 
-資源と機会による使い分け（第16章）:
-- 資源と機会が十分なら、監視と制裁による強い統制
-- 乏しければ、規範を変える正統化か、報酬で協力を得る補償
-- トリンクナスは宥和、監視、分割統治、制裁の四つを挙げる。軍が割れていて文民がまとまっているときほど選択肢が広い。ただし機会を活かすかどうかは当事者次第である
+Choosing by resources and opportunities (Ch. 16):
+- With ample resources and opportunities, strong control through monitoring and sanctions
+- With few, weaker forms: legitimization strategies that change military norms, or compensation strategies that buy compliance with rewards
+- Trinkunas identifies four strategies: appeasement, monitoring, divide and conquer, and sanctioning. The choice is conditioned, but not determined, by the breadth of the opportunities civilians have; whether they use them depends on the actors
 
-当てはめ（類推）: 権限の大きいチームには、目的と範囲は経営が決め、手段は任せる客観的統制を基本にしつつ、作業ログの監視と逸脱時の処分を明文化する。同時に、チームに事業への影響を理解させ、構成を多様にする。
+Application (by analogy): for teams with large authority, start from objective control, with executives setting purpose and scope and the team choosing the means, while writing down how work logs are monitored and how deviations are sanctioned. At the same time, make sure the team understands business impact, and make its makeup diverse.
 
-## 2. 「誰が番人を見張るか」に組織で答える
+## 2. Answer "who guards the guardians?" with organization
 
-文民統制の要は国防省である。「誰が番人を見張るか」という古典的な逆説への最良の解とされる。大統領と各軍種の間の緩衝となり、軍を政府の政策目標に仕えるよう準備させる。現役・退役の将校が上位職を占めすぎると、忠誠が割れ、過剰な影響力が生まれ、別の視点が締め出される。十分な数の文民が要る（第16章）。
+The defense ministry is the linchpin of civilian control, "widely viewed as the best solution to the classic paradox, 'Who guards the guardians?'" It prepares the armed forces to serve the government's policy goals and acts as a buffer between the president and the service branches. If active or retired officers occupy too many top positions in the defense sector, loyalties split, undue influence grows, and other perspectives are shut out. Enough civilians are needed (Ch. 16).
 
-制度の設計で影響の経路が変わる（第16章）:
-- 権限が分散していると、軍は文民の権力中枢を互いに競わせる。米国では連邦と州、行政と議会に統制が分かれたため、この余地が生まれた
-- 英国は統一された制度で文民がドクトリンに介入でき、脅威の変化に適応できた。米国は分割された制度のため、硬直した軍の計画者に自律を委ねた（Avant）
-- 意思決定の権限が集中し、決定者が圧力から守られているほど、軍がつけ込む分裂が減る
+Institutional design changes the channels of influence (Ch. 16):
+- When authority is divided, the military can play civilian power centers against each other. In the United States, control split between federal and state levels and between the executive and Congress created this room
+- Avant argued that unified political institutions in Britain let civilians intervene to shape doctrine and adapt to changing threats, while divided institutions in the United States left autonomy to rigid military planners
+- The more concentrated decision authority is, and the more insulated decision makers are from pressure, the fewer divisions the military can exploit
 
-当てはめ（類推）: セキュリティ部門を監督する役割を、セキュリティ出身者だけで固めない。監督が複数の部門に分かれていると、強い部門が監督者同士を競わせる。監督の窓口を一本にし、その窓口に技術を理解する人を置く。
+Application (by analogy): do not staff the role that oversees the security function only with people from security. When oversight is split across several departments, a strong function can play the overseers against each other. Make oversight a single point of contact, and put someone who understands the technology there.
 
-## 3. 監督する側の専門知識の欠如が最大の弱点になる
+## 3. The overseers' lack of expertise is the biggest weakness
 
-移行期の国家では、文民の防衛知識の不足が軍への依存を生み、軍が自らを国益の守護者と見なす意識を強める。確立した民主国家でも文民の専門知識不足に悩む国がある（第16章）。
+In transitional states, civilians' lack of defense knowledge creates dependence on the military and strengthens the military's sense of itself as guardian of the national interest. Even established democracies struggle with a shortage of civilian expertise (Ch. 16).
 
-米国の世論調査（2014年）では、退役軍人でない市民の半数が、武力行使は政治目標でなく軍事目標で決めるべきだと答え、83%が戦争の運営は軍に任せるべきだと答えた（第16章）。社会が軍を称賛しながら理解していないと、政治家は将軍に追随し、上級将校は世論や辞任の脅しで譲歩を引き出す倒錯した誘因を持つ（第16章）。
+In a 2014 US survey, half of nonveteran civilians said military rather than political goals should determine the use of force, and 83% said a civilian government should let the military take over running a war (Ch. 16). When society admires the military without understanding it, politicians defer to generals, and senior officers face perverse incentives to use the threat of public opposition or resignation to extract policy concessions (Ch. 16).
 
-当てはめ（類推）: 「セキュリティのことは専門家に任せる」が行き過ぎると、セキュリティ部門の判断がそのまま経営判断になる。経営側に技術を判断できる人を置くか、外部の第二意見を得る仕組みを作る。
+Application (by analogy): when "leave security to the experts" goes too far, the security function's judgment becomes the business decision. Put people on the executive side who can judge the technology, or set up a way to get an outside second opinion.
 
-## 4. 重大な判断の前の評価を設計する
+## 4. Design the assessment that comes before major decisions
 
-ブルックスは、戦争に踏み切る前の戦略評価がどう失敗するかを研究した。自国の軍事能力の過大評価や、軍事能力と政治目標の食い違いは、拙い交渉と不要な戦争を招く（第15章）。良い戦略評価の要素は四つある（第15章）。
+Risa Brooks studied how strategic assessment fails before states decide to go to war. Overestimating one's own military capability, or a mismatch between military capability and political goals, leads to inept deliberation and unnecessary war (Ch. 15). She identified four components of strategic assessment (Ch. 15):
 
-1. 情報共有: 採用されるかどうかにかかわらず、軍の指導者が率直に意見を言える
-2. 戦略的調整: 代替案を評価し、作戦計画を作り、政策目標と軍事行動を整合させる制度。前提とリスクを率直にやり取りする
-3. 承認: 戦略を行動に移す当面の問題を管理する
-4. 構造的な能力: 軍が自己を省みる能力。例えば昇進が政治でなく能力で決まる
+1. Information sharing: whether or not their views are accepted, military leaders can share their point of view candidly
+2. Strategic coordination: institutions for evaluating alternatives, developing operational plans, and aligning policy goals with military action, with candid exchange of assumptions and risks
+3. Authorization: managing the immediate problems of turning strategy into action
+4. Structural competence: the military's capacity for self-examination, for example promotion based on merit rather than politics
 
-ブルックスは、政軍の合意が高く、文民が権限の均衡を握っているときに戦略評価が最もうまくいくと結論した（第15章）。
+Brooks concluded that strategic assessment works best when civil-military agreement is high and civilians control the balance of authority (Ch. 15).
 
-当てはめ（類推）: 大きな投資や侵害対応方針の決定の前に、セキュリティ部門が「経営の意向に合わない評価」でも率直に出せる場を作る。代替案と前提とリスクを書面で並べる。部門内の評価や昇進が、経営への迎合でなく専門的な正しさで決まっているかを点検する。
+Application (by analogy): before a large investment or a decision on breach response policy, create a place where the security function can candidly present assessments that run against what executives want to hear. Lay out alternatives, assumptions, and risks in writing. Check whether evaluation and promotion inside the function rest on professional soundness rather than pleasing executives.
 
-辞任をめぐる論争もある。辞任は道徳的主体性を示す稀だが重要な手段だという主張と、指揮官が辞任すれば政策の領域に不当に入り込み文民統制を損なうという主張が対立している（第15章）。セキュリティ責任者が辞任をちらつかせて方針を通すことの是非は、この論争に重なる（類推）。
+There is also a debate about resignation. One side holds that resignation is a rare but important expression of moral agency; the other holds that commanders who resign improperly insert themselves into the policy arena and undermine civilian control (Ch. 15). Whether a security leader should use the threat of resignation to push a policy through overlaps with this debate (by analogy).
 
-## 5. 範囲の広がり（ミッションクリープ）を監視する
+## 5. Watch for mission creep
 
-軍が国内治安に関わる範囲が広がった背景には、三つの説明がある（第22章）。
-- リスク環境の変化: 越境的な脅威が警察と文民の能力を圧倒し、軍の特殊能力と即応人員が要る
-- 利益の政治: 冷戦後、軍や防衛産業が存在理由と予算を正当化する必要があり、問題を安全保障の脅威として枠付けた
-- 制度の模倣: 複雑で成功の指標がない環境では、組織は成功していそうな組織を真似て、その正統性を借りる。悪意の計画でなく、場当たり的な適応として起きる
+Chapter 22 offers three explanations for the military's growing role in domestic security:
+- Changes in the international threat and risk environment: transnational threats overwhelm police and civilian capabilities and call for the military's special capabilities and ready personnel
+- Domestic political, economic, and institutional interests: actors who gain from framing problems as security threats that call for a militarized response
+- Institutional imitation: in situations of high complexity and no agreed-upon measures of success, organizations mimic other organizations that look successful and legitimate. This happens as improvised adaptation, not as a deliberate plan
 
-第41章も、脅威は社会的に構築されうると指摘する。多くの相手を敵と描く「敵対化」は軍の必要性と予算を大きくし、軍が災害支援から無人機作戦、デジタル戦まで何でも行うようになる。予算要求は終わらず、軍の活動は社会や指揮する政治家の目から外れていく（第41章）。
+Chapter 41 also notes how threat perceptions are constructed. In the US worldview, the planet is full of potential enemies and foes, and the defense budget is correspondingly enormous. The military ends up doing almost everything, from disaster relief to lethal drone operations and digital warfare, often outside the general public's view (Ch. 41).
 
-範囲が広がるときの危険（第22章）:
-- 文化の違い: 警察は奉仕し、守り、証拠を集め、逮捕する。最小限の力を使い、対話、判断、説得、交渉の能力を求められる。軍は最大限の力で圧倒する
-- 1997年、米国境の麻薬対策パトロール中の海兵隊員が高校生を射殺した。要請した司法省は、法執行の訓練も現地の状況説明も確保していなかった
-- 2015年のバタクラン襲撃では、兵士が権限がないとして警察の突入支援要請を断り、特殊部隊の到着まで30分かかった。明確な法的枠組み、交戦規定、訓練に加え、例外的な状況で警察と緊密に連携して柔軟に動く力が要る
-- 目に見える警備は縮小しにくく、出口がない。文民側の能力への投資を奪う
+Dangers as the scope expands (Ch. 22):
+- Cultural difference: the core premise of police is to apply minimum force; the military, at its core, is about winning wars by applying maximum force
+- On May 20, 1997, US Marines on an anti-drug patrol along the US-Mexican border accidentally shot and killed an American high school student
+- On November 13, 2015, during the attack on the Bataclan concert hall in Paris, soldiers refused police requests to help move into the hall, saying they were not authorized to do so. It took another 30 minutes for special police units to arrive. A clear legal framework, rules of engagement, and training are needed, along with the ability to work flexibly and closely with police in exceptional situations
+- Visible protective security can be politically difficult to scale down, with no clear exit option, and deploying soldiers risks diverting investment from civilian capabilities and agencies
 
-当てはめ（類推）:
-- セキュリティ部門が監視や調査の範囲を広げるときは、それが外部環境の変化によるのか、部門の存在感を示す必要からか、他社の真似かを区別する
-- 本来は人事、法務、内部監査が担う領域（従業員の行動調査など）にセキュリティの手法を持ち込むと、求められる文化と技能が違う
-- 新しい任務には、権限の範囲、使える手段、訓練、連携先との調整を事前に決める。権限が曖昧なまま現場に出すと、過剰対応か、必要なときに動かないかのどちらかになる
-- 範囲を広げる前に、縮小や撤退の条件を決めておく
+Application (by analogy):
+- When the security function widens the scope of monitoring or investigation, distinguish whether it is driven by changes in the external environment, by the function's need to show its relevance, or by copying other companies
+- Bringing security methods into areas that HR, legal, or internal audit normally own (such as investigating employee behavior) requires a different culture and skill set
+- For any new mission, decide in advance the scope of authority, the means allowed, the training, and coordination with partners. Sending people out with unclear authority leads either to overreaction or to failing to act when it matters
+- Before widening scope, decide the conditions for scaling back or withdrawing
 
-ビゴは、内外の安全保障の境界をメビウスの帯にたとえた。帯の上を歩く者は、境界を越えたと気づかないまま両方の領域を行き来する（第22章）。
+Didier Bigo described the unclear boundary between internal and external security as a "Möbius ribbon," a band twisted so that it has only one surface: someone walking along it moves between both domains without noticing they have crossed a boundary (Ch. 22).
 
-## 6. 監視しすぎの副作用も見る
+## 6. Watch the side effects of excessive oversight
 
-クーデタを恐れる体制は、家族や宗教の忠誠を利用し、並行する軍を作り、互いを監視する複数の治安機関を置き、忠誠に報酬を払う。これでクーデタは減ったが、資金が分散し近代化が遅れ、正規軍の即応性と専門性が損なわれた（第16章）。
+Regimes that fear coups exploit family, ethnic, and religious loyalties, create parallel military forces loyal to the leadership, set up security agencies that watch each other, and reward loyalty. These strategies reduced coups in Saudi Arabia, Iraq, and Syria, but spread resources thin and hurt the readiness and professionalism of the regular forces (Ch. 16).
 
-当てはめ（類推）: 権限の大きいチームを過度に分割し、相互に監視させ、忠誠で人を選ぶと、乗っ取りは防げても防御の実力が落ちる。統制の強さと防御能力のトレードオフを明示して選ぶ。
+Application (by analogy): splitting high-authority teams too finely, having them watch each other, and selecting people for loyalty may prevent a takeover but weaken the actual defense. Make the trade-off between strength of control and defensive capability explicit when choosing.
 
-## 7. 部門と組織の関係を点検する
+## 7. Check the relationship between the function and the organization
 
-シフの一致理論は、政治・軍のエリートと市民の間で、将校団の社会構成、政治的な意思決定の過程、募集の方法、軍のスタイルの四つについて一致が高いと、軍の介入が起きにくいとする（第15章）。
+Schiff's concordance theory holds that military intervention is less likely when political and military elites and the citizenry agree along four dimensions: the social composition of the officer corps, the political decision-making process, the method of recruitment, and military style (Ch. 15).
 
-ギャップがあっても危機になるとは限らない。軍が社会の慣習を軽んじていても、専門職として国を守る義務を果たしている限り害はないこともある。最も有害なのは、称賛と理解のギャップである（第16章）。
+A gap does not always mean a crisis. The military may hold a certain contempt for societal mores, but so long as it abides by its professional duty to defend the nation, the gap may do no harm. The one potentially harmful gap is between society's admiration for the armed forces and its understanding of them (Ch. 16).
 
-軍の中の信念も重要である。中核の職業価値（階層、規律、専門性）は変わらなくても、自分たちの政治的役割についての信念は変わる。指示に従い政治に関わらないとする「民主的職業主義」と、国益が危うい危機には介入する権利があるとする「条件付き服従」がある（第16章）。職業化が進んだ軍が、自分たちの方が政治家より有能で倫理的だと考えるようになり、介入の土台を作った例もある（ラテンアメリカ、第16章）。
+Beliefs inside the military also matter. Core professional values (hierarchy, discipline, expertise) can stay unchanged while role beliefs, the military's conception of its role in politics, change. Officers with a "democratic professionalist" mindset believe they should stay out of politics and fully comply with government orders; those who subscribe to "conditional subordination" maintain that in crises where national interests are imperiled, they have the right to intervene (Ch. 16). In Latin America, professionalization led some militaries to see governments as incompetent and corrupt and themselves as more capable and ethical, setting the stage for intervention (Ch. 16).
 
-当てはめ（類推）: セキュリティ部門の中に「危機なら経営の判断を待たずに動いてよい」という信念が育っていないかを見る。緊急時の権限は事前に明文化し、それ以外の場面では方針に従う文化を教育で再生産する。
+Application (by analogy): check whether a belief is growing inside the security function that "in a crisis we can act without waiting for executives." Write emergency authority down in advance, and in all other situations reproduce, through training, a culture of following policy.
 
-## 出力の形
+## Output
 
-事実、分析、結論、推奨アクションの順で書き、次を含める。
-- 対象の機能が持つ権限と、それが組織を傷つけうる経路
-- 現在の統制の型（客観的統制、監視と制裁、正統化、補償）と、監督の窓口の構成
-- 重大判断の前の評価の4要素（情報共有、戦略的調整、承認、構造的能力）の有無
-- 範囲の広がりの兆候とその要因（環境、利益、模倣）
-- 統制の強さと防御能力のトレードオフ
-- 本書の記述（章番号）と、実務への当てはめ（類推）の区別
+Write in the order facts, analysis, conclusion, recommended actions, and include:
+- the authority the function holds and the paths by which it could harm the organization
+- the current form of control (objective control, monitoring and sanctions, legitimization, compensation) and how the oversight contact point is staffed
+- whether the four components of pre-decision assessment (information sharing, strategic coordination, authorization, structural competence) are present
+- signs of scope expansion and their drivers (environment, interests, imitation)
+- the trade-off between strength of control and defensive capability
+- a clear separation between what the book says (with chapter numbers) and applications to practice (by analogy)
 
-## 出典
+## Source
 
-Sookermany, A. M. (ed.) Handbook of Military Sciences. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 （CC BY 4.0）
+Sookermany, A. M. (ed.) *Handbook of Military Sciences*. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 (CC BY 4.0)
 
-作成時に全文を読んだ章: 第15章（Dynamic Intersection of Military and Society）、第16章（Civil-Military Relations: What Is the State of the Field）、第22章（The Roles of Military and Civilian Forces in Domestic Security）、第33章（Sociology of the Military）、第41章（Economics, Logistics, and (Human Resources) Management in Military Sciences）。
+Chapters read in full for this skill: Ch. 15 (Dynamic Intersection of Military and Society), Ch. 16 (Civil-Military Relations: What Is the State of the Field), Ch. 22 (The Roles of Military and Civilian Forces in Domestic Security), Ch. 33 (Sociology of the Military), Ch. 41 (Economics, Logistics, and (Human Resources) Management in Military Sciences).

@@ -1,121 +1,123 @@
 ---
 name: wicked-problem-design
-description: 防御態勢の見直し、組織や事業の方向転換、技術戦略など、問題の定義そのものが定まらない厄介な問題を、ミリタリーデザインの方法で枠組みから組み直すときに使う。
+description: Use when a problem has no settled definition, such as rethinking a defensive posture, changing an organization's or business's direction, or setting technology strategy, and it needs to be reframed with the methods of military design.
 ---
 
-# 厄介な問題をデザインで組み直す
+# Reframing wicked problems with military design
 
-Handbook of Military Sciences（A. M. Sookermany 編、Springer、2026年、CC BY 4.0）の第47〜50章（ミリタリーデザイン）を全文で読み、手順としてまとめたものである。各手順には出典の章を添える。本書の事例をセキュリティや事業の場面に当てはめた部分は類推であり、応答ではそう明記する。
+This skill turns Chapters 47–50 of the *Handbook of Military Sciences* (A. M. Sookermany, ed., Springer, 2026, CC BY 4.0), the section on military design, into a working procedure. Each step cites the chapter it comes from. Where the book's cases are applied to security or business settings, the application is an analogy, and responses must say so.
 
-## 使う場面と使わない場面
+## When to use it and when not to
 
-使う場面:
-- 問題の定義が関係者ごとに違う、手を打つたびに問題が形を変える
-- 既存の計画手法やチェックリストを回しても状況が良くならない
-- 「何をすべきか」の前に「何が問題か」を決め直す必要がある
+Use it when:
+- different stakeholders define the problem differently, or the problem changes shape every time you act on it
+- running the existing planning methods and checklists does not improve the situation
+- you need to decide again what the problem is before deciding what to do
 
-使わない場面:
-- 因果関係が安定していてわかっている「込み入った（complicated）」問題。この場合はベストプラクティスやチェックリストに落とすのが正しい（第50章）。デザインを持ち出すとかえって遅くなる。
-- 期限が迫っていて既存の手順で対処できる兆候。第48章は、環境変化の兆候の多くは既存の考え方と能力で対処できると述べている。
+Do not use it when:
+- the problem is complicated rather than wicked: its many parts have known, stable causal relationships. Then it is useful and appropriate to codify best practices into doctrine or checklists (Ch. 50), and bringing in design only slows things down.
+- the deadline is close and existing procedures can handle the signals. Chapter 48 notes that in most cases, indicators of change in the environment can be addressed with existing organizational mindsets and capabilities.
 
-最初にどちらの型かを判定し、判定の理由を一行で書く。チェックリストは「昨日のやり方を一番うまくまとめたもの」であり、文脈が合わないときは手放す必要がある（第50章、Weick の「道具を手放す」）。
+Decide first which kind of problem this is, and state the reason in one line. Procedural knowledge is perishable in the face of complexity; when it does not match the context, designers have to take the difficult step of "dropping their tools," in Karl Weick's phrase (Ch. 50).
 
-## 計画との違いを押さえる
+## How design differs from planning
 
-第49章は、デザインと伝統的な軍事計画の違いを三つに整理している。
+Chapter 49 contrasts design with traditional military planning in three ways.
 
-| | 計画 | デザイン |
+| | Planning | Design |
 |---|---|---|
-| 問題の扱い | 問題を定義し、分析し、詳細化していく線形で収束的な過程。最初の問題定義が正しいことに頼る | 複数の問題設定を並べ、自分の価値観と前提にも目を向ける三重ループの学習を続ける |
-| 参加者 | 組織内の専門家を機能別に集める | 組織の外も含めた多様な視点を入れる |
-| 世界観 | 世界は知りうる、予測できる、管理できる | 複数の視点、創発、適応を前提にする |
+| Handling the problem | A linear, convergent process of defining, analyzing, and detailing the problem. It relies largely on getting the first problem definition and analysis "right" | A continuous triple-loop learning process that seeks multiple problem framings and many ways of dealing with the problem, with continuous attention to one's own values and assumptions |
+| Participants | Functional experts from inside the organization | Diverse perspectives, including people from outside the organization |
+| Worldview | The world is knowable, predictable, and controllable | Multiple perspectives, emergence, and adaptation |
 
-両者は二者択一ではない。英国防省の Emergent Concepts Team はデザインと計画を両方として扱い、デザインの成果を計画につなげた（第49章）。第49章は、デザインを計画の「味方」として位置づけ、建築家（全体像）、技術者（計画）、施工者（実行）の協働にたとえている。
+The two are not an either-or choice. The Emergent Concepts Team (ECT) in the UK Ministry of Defence did not treat design and planning as alternatives and fed its design work into planning (Ch. 49). Chapter 49 describes design as a "planning ally" and uses the metaphor of architects, engineers, and construction workers: architects build a holistic vision, engineers translate it into plans, and builders carry it out.
 
-## 手順
+## Procedure
 
-### 1. 依頼の奥にある必要を確かめる
+### 1. Find the need behind the request
 
-依頼者が最初に求めるものと、本当に必要としているものを分ける。Emergent Concepts Team は、適切な後援者を見つけ、その人が最初に求めるものではなく必要とするものを理解することを重視した（第49章）。
+Separate what the requester first asks for from what they actually need. The ECT found it important to find the right strategic sponsors and to understand what they required, as opposed to what they might initially be seeking (Ch. 49).
 
-あわせて次を書き出す。
-- 下されるべき決定は何か、誰がその決定と実行の責任を持つか
-- 成果物は何にするか（ブリーフ、問いのリスト、提言など）
+Also write down:
+- what decision has to be made, and who is responsible for making and carrying it out
+- what the output will be (a brief, a list of questions, recommendations, and so on)
 
-Emergent Concepts Team の弱点は、組織への根づきが緩く、提言を実行に移す権限がなかったことだった。実行の権限を持つ人を最初から関与させる。
+The ECT's weakness was its loose anchorage in the organization, which left it with little authority to implement or shepherd the changes it recommended (Ch. 49). Involve the people with authority to act from the start.
 
-### 2. 問題設定を複数並べる
+### 2. Lay out several problem framings
 
-問題の定義を一つに決めず、少なくとも三つの問題設定を並べる。Schön のいう「フレーミング」とは、境界を決め、注目する事物と関係を選び、次の手を導く一貫性を状況に与えることである（第50章）。
+Do not settle on one definition of the problem. Lay out at least three framings. Donald Schön described framing as the work to "set its boundaries, select particular things and relations for attention, and impose on the situation a coherence that guides subsequent moves" (Ch. 50).
 
-それぞれの問題設定について次を明記する。
-- 境界をどこに引いたか（何を範囲に入れ、何を外したか）
-- その設定だと誰の、何の問題に見えるか
-- その設定から自然に出てくる打ち手
+For each framing, state:
+- where the boundary is drawn (what is in scope and what is left out)
+- whose problem, and what problem, it looks like under that framing
+- the actions that follow naturally from it
 
-Emergent Concepts Team は、問題を複雑適応系の一部として見ること、自分たちがどう境界を引き何を含めたかに自覚的であること、人が省きがちな厄介なものに注意を払うことを方法の柱にした（第49章）。
+The ECT treated problems as parts of complex systems, stayed aware of how it set the boundaries of the system it was looking at, and paid attention to "the awkward things that people tend to leave out" (Ch. 49).
 
-### 3. 見えなくなっている問題を拾う
+### 3. Pick up problems that have dropped out of view
 
-デンマーク王立防衛大学のデザイン講座の評価（第49章）では、デザインの視点が三種類の問題を浮かび上がらせた。
-- 見えない問題: 既存の手順や解決策が最適だという思い込みのせいで見えなくなっている
-- 居場所のない問題: 組織の分担のせいで担当者がいない
-- 横断的な問題: 複数の部署にまたがる
+An evaluation of design teaching at the Royal Danish Defence College found that the "design gaze" brought three kinds of problems to the surface (Ch. 49):
+- invisible problems: hidden by the assumption that existing procedures and solutions are already the best ones
+- homeless problems: problems no one owns because of how the organization divides its work
+- transversal problems: problems that cut across several units
 
-この三つを洗い出すことを独立した工程にする。
+Make finding these three a step of its own.
 
-### 4. 自分たちの立ち位置を点検する
+### 4. Examine your own position
 
-イスラエルの体系的作戦デザイン（SOD）は、将官が抱える四つの逆説を挙げる（第48章）。分析する側も同じ問いを自分に向ける。
-1. 刻々と変わる現実をどう理解するか
-2. 誰も知らない未来をどう学ぶか
-3. 自分も含まれていて偏っている現実をどう理解するか
-4. 全体と部分を同時にどう理解するか（分析と総合の両立）
+Israel's Systemic Operational Design (SOD) holds that generals are preoccupied with four paradoxes (Ch. 48). Turn the same questions on whoever is doing the analysis:
+1. How can they understand a reality that changes from one moment to the next?
+2. How do they study a future that no one knows?
+3. How do they understand a reality of which they are themselves a part?
+4. How do they understand the whole and the parts at once (analysis and synthesis together)?
 
-三つ目の逆説に答える方法として、自組織そのものを分析の対象に入れる。SOD は、敵の策略だけでなく自組織の中の抵抗や摩擦の源も考えること（自己攪乱）を重視し、世界を変えるにはまず自分を変える必要があるとする（第48章）。SOD は、変化を四つの次元で捉える。考え方を考える層（メタ認知）、理解のしかた（認知）、組織の編成、そして実際の行動（物質）である。
+One answer to the third paradox is to include your own organization in the analysis. SOD treats a capacity for self-disruption as a key enabler: a general has to consider not only the adversary's moves but also the sources of resistance inside their own organization, and has to change themselves before they can change the world (Ch. 48). SOD describes the transformation it seeks in four dimensions: metacognition, cognition, organization, and matter (Ch. 48).
 
-自組織の分析では、本来は円滑につながるはずの機能の間の対立を探す。SOD は、戦力の開発、生成、運用のサイクルの各段階が状況を違うように見て、簡単には折り合わないことを指摘する（第48章）。セキュリティ組織でいえば、ツール導入、運用、インシデント対応の間の見方の違いに当たる（類推）。
+When analyzing your own organization, look for conflict between functions that are supposed to connect smoothly. SOD describes an idealized cycle that moves from force development to force generation to force application and back, in which a crisis in any one domain triggers organizational learning and harmonious adaptation. Chapter 48 points out that this idealization overlooks reality: the elements in these domains may be in tension and conflict, and are likely to perceive the situation in ways that cannot be easily reconciled (Ch. 48).
 
-### 5. 小さく試し、反応から学ぶ
+Application (by analogy): in a security organization, this corresponds to the differences in outlook between the people who buy and build tools, the people who operate them, and the people who respond to incidents.
 
-デザインは便宜的（expedient）である。最適ではなくても十分な解を、ヒューリスティクスを使って早く描き、反復しながら忠実度を上げていく（第50章）。科学は真理を待てるが、デザインの課題には、仮のものであっても応答が要る（第50章）。
+### 5. Try something small and learn from the response
 
-試し方の例:
-- デンマーク王立防衛大学では、受講者が自分の実案件で小さな介入、インタビュー、実験を行い、理論と行き来した（第49章）
-- École de Guerre は少人数の学生で実験し、うまくいったものを広げた（第49章）
+Design is expedient. It embraces intuitive shortcuts (heuristics) to imagine solutions that are not necessarily optimal but still sufficient, and raises their fidelity through iteration (Ch. 50). Science can wait for its truths, but a design challenge requires some response, even if speculative and temporary (Ch. 50).
 
-試したら、行動の理屈を見直す。SOD のいうドリフトとは、行動が環境を変えるため、行動の理屈が今も妥当かを確かめ続ける必要があるという考え方である（第48章）。
+Ways to try:
+- At the Royal Danish Defence College, participants ran small interventions, interviews, and experiments on their own real cases and moved back and forth between these and theory (Ch. 49).
+- The École de Guerre experimented with small groups of students and spread what worked (Ch. 49).
 
-### 6. 始めるタイミングを選ぶ
+After each trial, check the logic of action again. SOD uses the idea of "drift": action changes the environment, so you have to keep checking whether the logic behind your actions still holds (Ch. 48).
 
-SOD の成功条件の一つは、大きな転換に対処するより、新しい兆しに働きかけるタイミングで始めることである（第48章）。すでに大きく動いた状況を後追いするより、変化の初期に問いを立てる。
+### 6. Choose when to start
 
-### 7. 計画と実行につなぐ
+One of SOD's conditions for success is timing: an inquiry should aim to influence a new emergence rather than address a major shift (Ch. 48). Raise the question early in a change, instead of chasing a situation that has already moved.
 
-デザインの成果を、計画と実行の言葉に翻訳する。第49章は、軍が持つ即応性（少ない情報で高い危険のもとに動く力）や、地図、オーバーレイ、地形模型のような手で触れる思考の道具を、デザインに活かせる既存の能力として挙げている。組織が今持っている道具と習慣に接続する。
+### 7. Connect to planning and execution
 
-## 陥りやすい失敗
+Translate the results of design into the language of planning and execution. Chapter 49 names existing military capabilities that design can build on: readiness to act with sparse information and high risk, and the habit of thinking with tangible materials such as maps, overlays, and terrain tables. Connect to the tools and habits the organization already has.
 
-- 定型化による骨抜き: 米陸軍では、SOD を学んだ高等軍事研究院（SAMS）の約3000ページの資料が、ドクトリンでは13ページの表面的な構成概念にまとめられ、計画の冒頭工程に従属した。根本的な信念に挑む必要がなくなり、受講者のデザインは既存の道具的な問題解決を再生産した（第47章）。民間の Design Thinking も、線形で段階を区切った手順として導入されると漸進的な変化しか生まない（第50章）。
-- 純粋主義による孤立: 反対に、難解な理論をそのまま押しつけた「純粋派」は、100人の受講者のうち1〜2人を熱心な支持者にした一方で、能動的な抵抗も生んだ（第47章）。説明は相手の既知の概念につなげ、少しずつ足場を組む（第49章）。
-- 「デザイナー」の資格化: SOD の実践者は、デザイナーを認定すべき新しい職種にするべきではなく、指揮官自身がデザインを学ぶべきだとする（第48章）。
-- 普遍的な方法論の追求: SOD は文化に依存し、他の文脈に簡単には移せない。原則と良い実践は共有できても、方法論を一つに標準化しようとするのは誤りだとされる（第48章）。
-- 隔離された「デザイン・ラボ」: 一時的な安全地帯を作る「制度的括弧付け」は、自由に考えられる場を与える一方で、組織全体を揺さぶらないまま終わる危険がある（第49章）。
-- 知識を「誰かが持つ資産」とみなす組織文化: 結論を保留すること、問題を繰り返し捉え直すこと、協働して新しい解を作ることが妨げられる（第49章、作戦計画の行動方針ブレインストーミングの事例）。
+## Common failures
 
-## 出力の形
+- Hollowing out through codification: in the US Army, doctrine writers distilled 3,000 pages of SAMS design material into 13 pages of superficial constructs that never challenged the current paradigm, followed by a sequential, mechanical "Army Design Methodology." Because students were not required to challenge their fundamental beliefs, their design projects perpetuated the dominant instrumental approach to problem solving (Ch. 47). In the civilian world, Design Thinking introduced as a linear, staged procedure produces only incremental change (Ch. 50).
+- Isolation through purism: the "purists" who pressed difficult theory on students as it was were mostly ignored or derided by Army leaders. For every 100 students they converted one or two devoted followers, but generated active resistance to design in the process (Ch. 47). Link new ideas to concepts people already know and scaffold learning on existing competencies (Ch. 49).
+- Turning "designer" into a credential: SOD's practitioners hold that "designer" should not become another military profession to be certified; senior commanders should learn to design themselves (Ch. 48).
+- Searching for a universal method: SOD depends on culture and does not transfer easily to other contexts. Principles and good practices can be shared, but standardizing one methodology is a mistake (Ch. 48).
+- An isolated "design lab": "institutional bracketing," a temporary space where it is legitimate to think and act differently, gives people room to reframe problems but risks ending without unsettling the wider organization (Ch. 49).
+- An organizational culture that treats knowledge as "an asset that someone can have": it gets in the way of suspending conclusions, reframing problems again and again, and creating new solutions together (Ch. 49, from a case study of Course of Action brainstorming in operational planning).
 
-事実、分析、結論、推奨アクションの順で書き、次の要素を含める。
-- 問題の型の判定（込み入った問題か、厄介な問題か）とその理由
-- 依頼の奥にある必要、下されるべき決定と責任者
-- 並べた問題設定（各設定の境界、見え方、打ち手）
-- 見えない問題、居場所のない問題、横断的な問題
-- 自組織の抵抗と摩擦の源
-- 次に試す小さな介入と、その結果で何を見直すか
-- 本書の記述（章番号）と、実務への当てはめ（類推）の区別
+## Output
 
-## 出典
+Write in the order facts, analysis, conclusion, recommended actions, and include:
+- the judgment of problem type (complicated or wicked) and the reason
+- the need behind the request, the decision to be made, and who owns it
+- the framings laid out (boundary, how the problem looks, actions for each)
+- invisible, homeless, and transversal problems
+- sources of resistance and friction inside your own organization
+- the next small intervention to try, and what its result will make you revisit
+- a clear separation between what the book says (with chapter numbers) and applications to practice (by analogy)
 
-Sookermany, A. M. (ed.) Handbook of Military Sciences. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 （CC BY 4.0）
+## Source
 
-作成時に全文を読んだ章: 第47章（Evolution of Military Design）、第48章（Military Design Pioneers: The Israeli Case of Systemic Operational Design）、第49章（Military Design in European Defense Forces）、第50章（Roots of Military Design）。
+Sookermany, A. M. (ed.) *Handbook of Military Sciences*. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 (CC BY 4.0)
+
+Chapters read in full for this skill: Ch. 47 (Evolution of Military Design), Ch. 48 (Military Design Pioneers: The Israeli Case of Systemic Operational Design), Ch. 49 (Military Design in European Defense Forces: An Evolving Niche), Ch. 50 (Roots of Military Design).

@@ -1,109 +1,109 @@
 ---
 name: security-resource-economics
-description: セキュリティ予算の説明と比較、成果指標の設計、業界団体や共同防衛での費用負担とただ乗りの分析、委託先を含む資源と説明責任の管理を、軍事経済学と負担分担の研究に基づいて行うときに使う。
+description: Use when explaining and comparing security budgets, designing outcome metrics, analyzing cost sharing and free riding in shared defense through industry groups, or managing resources and accountability including at contractors, based on defense economics and research on burden sharing.
 ---
 
-# セキュリティの資源と負担の経済学
+# The economics of security resources and burdens
 
-Handbook of Military Sciences（A. M. Sookermany 編、Springer、2026年、CC BY 4.0）の第41章（経済・兵站・人事管理）、第42章（軍事支出と負担分担）、第43章（軍事兵站）を全文で読み、第25章（リベラリズム）の軍備管理の部分を加えて、手順にまとめたものである。
+This skill draws on Chapters 41 (economics, logistics, and human resources management), 42 (military spending and burden sharing), and 43 (military logistics) of the *Handbook of Military Sciences* (A. M. Sookermany, ed., Springer, 2026, CC BY 4.0), read in full, plus the arms control part of Chapter 25 (liberalism). It turns them into a procedure.
 
-国防の議論をセキュリティ投資や業界の協力に当てはめた部分は類推であり、応答ではそう明記する。
+Where defense arguments are applied to security investment or industry cooperation, the application is an analogy, and responses must say so.
 
-## 使う場面
+## When to use it
 
-- セキュリティ予算を経営に説明する、他社や業界平均と比べる
-- SOCや対策の成果を測る指標を決める
-- ISACや業界団体、グループ会社間で、情報共有や共同防衛の費用をどう分けるかを考える
-- 委託先やMSSPを含めた資源の管理と、契約の書き方を見直す
+- Explaining the security budget to executives, or comparing it with other companies or industry averages
+- Choosing metrics for the results of a SOC or a set of controls
+- Deciding how ISACs, industry groups, or companies in a group should share the cost of information sharing and shared defense
+- Reviewing how resources are managed, including at contractors and MSSPs, and how contracts are written
 
-## 1. 有効性と効率を分けて書く
+## 1. Write effectiveness and efficiency separately
 
-有効性は目標を達成したかどうか、効率は投入と産出の比である。作戦は非常に有効でも費用が高すぎて非効率でありうるし、安くて効率的でも目標を何も達成しないこともある（第41章）。
+Effectiveness is whether objectives were achieved; efficiency is the ratio of input to output. An operation can be highly effective but so expensive that it is inefficient, or cheap and efficient while achieving none of its objectives (Ch. 41).
 
-負担の大きさと成果も別物である。アフガニスタンでは米国の貢献が他の全加盟国の合計より大きかったが、人口とGDPに対する比では英国の方が大きく、人口当たりの死傷者は英国、デンマーク、カナダが米国を上回った。それでも、アフガニスタンがより安全で良い国になったかという本来の目標については、何も語っていない（第41章）。
+The size of a burden and the results are also different things. In Afghanistan, the US contribution exceeded that of all other members combined, but relative to population and GDP the UK's contribution was larger, and the relative casualties of the UK, Denmark, and Canada exceeded those of the United States. All this says nothing about whether the operation achieved its actual goal of a safer, better Afghanistan (Ch. 41).
 
-当てはめ（類推）: 予算の説明では、どれだけ使ったか（投入）、どれだけ動いたか（処理量）、何が良くなったか（成果）を分けて書く。
+Application (by analogy): when explaining the budget, separate how much was spent (input), how much activity there was (throughput), and what improved (outcome).
 
-## 2. 処理量の指標に頼りすぎない
+## 2. Do not lean too hard on throughput metrics
 
-軍の活動は、パトロールの回数、派遣した人数、攻撃した目標の数、演習の規模で語られることが多い。これらは軍の「生産過程」のスループットをよく示すが、実際に何を成し遂げたかはほとんど示さない。ただ、それしか示せる指標がないことも多い（第41章）。
+Military activity is often described by the number of patrols, the number of personnel deployed, the number of targets bombed, and the size of exercises. These indicators say a lot about the throughput of the military production process but not much about what has actually been accomplished. Yet they are often the best markers available (Ch. 41).
 
-ベールスとボーヘルスは、予算という投入が、展開可能な部隊数や発見した爆発物の数といった産出にどう変わるかの枠組みを示した。各国軍の成績の順位は、どの産出指標を選ぶか（展開能力か、装備への投資か）で大きく変わる（第42章）。
+Bogers and Beeres measured how monetary inputs translate into outputs such as deployable troops or explosives found, studying different countries' contributions to the Afghanistan mission. The ranking of national militaries changes considerably depending on which output measure is chosen, such as deployability or investment in equipment (Ch. 42).
 
-第43章は、指標をめぐる二つの立場を紹介する。合理的な立場は、望む状態に達したかを示す明確で一貫した指標と、投入でなく結果の測定を求める。政治的な立場は、指標の選び方そのものに価値判断や前提や偏見が入り込むことを警告する。進捗を示すこと自体が政治的な意味を持つ。目標が曖昧だと測定はできない（第43章）。アフガニスタンでは「現地の状況は流動的で測定が乏しく、確実に特徴づけるのはほぼ不可能」とされた（第43章）。
+Chapter 43 presents two approaches to metrics. The rational approach calls for clear and consistent metrics that show when desired conditions have been achieved, and for measuring outcomes rather than inputs. The political approach warns that the choice of metrics itself carries value judgments, assumptions, and biases, and that showing progress has political meaning. When strategic objectives remain vague, measurement becomes impossible (Ch. 43). In Afghanistan, "the current situation on the ground has proven so fluid and poorly measured as to be almost impossible to characterize with any degree of certainty" (Ch. 43).
 
-当てはめ（類推）:
-- 処理したアラート数、適用したパッチ数、実施した訓練の回数は、処理量として報告し、成果と混ぜない
-- 成果の指標を複数並べ、どれを選ぶかで評価が変わることを経営に示す
-- 指標を選んだ理由と前提を書き残す
-- 目標そのものが曖昧なら、先に目標を具体化する
+Application (by analogy):
+- Report alerts handled, patches applied, and training sessions run as throughput, and do not mix them with outcomes
+- Show executives several outcome metrics side by side, and that the evaluation changes depending on which one is chosen
+- Record why each metric was chosen and what it assumes
+- If the objective itself is vague, make it concrete first
 
-## 3. 比べるときは「同じもの」を比べる
+## 3. When comparing, compare like with like
 
-国防費の比較には四つの注意点がある（第42章）。
+Chapter 42 gives four cautions for comparing defense spending:
 
-1. 同じものを比べる: 支出はフローで、既にある装備のストックを含まない。ロシアは退役軍人の年金を社会政策費に計上し、他省庁の融資や保証で装備を賄い、民兵の費用は公式予算に入らない
-2. 配分の違い: サイバー防衛を軍に置く国と、内務省などの別機関に置く国がある。別予算なら、同じ効果があっても防衛負担の数字に出ない
-3. 指標の構成: GDP比は分母でも動く。GDPが落ちれば、支出を増やさなくても負担率が上がる（2020年のCOVIDなど）。NATOの装備投資20%目標の達成度は、ハンガリーの48%超からポルトガルの18%まで散らばる。人件費は平均44%で、年金が多い国は2%目標に貢献しても能力には貢献しない
-4. 購買力平価: ロシアの軍事支出はPPPで見ると市場レートの約2.5倍になり、2018年の米国比は10%でなく約25%になる。軍需品のインフレは一般のインフレを上回ることが多い
+1. Compare the same thing: spending is a flow and does not include the existing stock of equipment. Russia does not count military veterans' pensions as defense expenditure, and its official data leave out various security-related spending that SIPRI adds back, such as paramilitary forces and the border service
+2. Differences in allocation: some countries build cyber defense inside their armed forces (Sweden's 2023 military budget increase goes largely to its Cyber-Defence Unit), while others set up a separate cybersecurity center with support from other ministries such as Home Affairs. If the latter is funded outside the defense budget, it does not appear in the defense burden metric, even with the same effect
+3. How the metric is built: a share of GDP also moves with its denominator. A fall in GDP (as in the 2020 COVID pandemic) can raise a country's defense burden without any increase in its budget. Equipment spending varies widely: Hungary spends more than 48% of its defense budget on equipment, Portugal barely 18%. Personnel takes an average of 44%, and a country with heavy pension costs contributes to the 2% target without adding capability
+4. Purchasing power parity: expressed in PPP, Russian military expenditure was about 2.5 times higher than at market exchange rates, putting it at about 25% of US military expenditure in 2018 instead of only 10%. Inflation for military equipment usually surpasses general inflation (Ch. 42)
 
-当てはめ（類推）: 「売上比で何%」という比較は、セキュリティ費用をどの部門の予算に計上しているか（IT、総務、各事業部）、既存の資産や人員をどう扱うか、分母の売上の変動、内製と外注の単価差でいくらでも変わる。比較する前に定義をそろえる。
+Application (by analogy): a comparison such as "security spending as a share of revenue" can swing widely depending on which budget security costs are booked to (IT, general affairs, business units), how existing assets and staff are counted, movements in revenue (the denominator), and the cost difference between in-house and outsourced work. Align definitions before comparing.
 
-## 4. 共同防衛のただ乗りを構造で理解する
+## 4. Understand free riding in shared defense by its structure
 
-オルソンとゼックハウザーの公共財モデルでは、核抑止のように非排除的で非競合的な便益は、小国が大国の努力にただ乗りする誘因を生む。大国ほどGDP比の負担が大きくなる（搾取仮説）。各国は自国の支出が他国にもたらす効果を考えないので、同盟全体の支出は過少になる（第42章）。
+In Olson and Zeckhauser's public good model, benefits that are non-excludable and nonrival, such as nuclear deterrence, give small countries an incentive to free ride on the efforts of large ones. Larger countries carry a larger burden relative to GDP (the exploitation hypothesis). Because each country ignores the effect its spending has on others, total alliance spending is too low (Ch. 42).
 
-サンドラーの結合生産モデルは、防衛支出を公共的な抑止と私的な防護に分ける。防護は守る範囲が広がると効果が薄まる（競合的）。各国は集団の抑止を過少に供給し、自国の防護を優先する。私的便益の割合が高いほど、ただ乗りは減り、支出の効率も上がる（第42章）。
+Sandler's joint product model splits defense spending into public deterrence and private protection. Protection is diluted as the area defended grows (it is rival). Countries underprovide collective deterrence and favor their own protection. The higher the share of private benefits, the less free riding there is and the more efficient spending becomes (Ch. 42).
 
-サイバー攻撃や偽情報のようなハイブリッド脅威への支出は、主に私的な便益を生む。整ったサイバー防衛の便益は競合的で排除可能だからである（第42章が引くBalcaen et al. 2021）。2022年のNATOのデータでは、GDPと負担率の相関は0.506で有意だったが、米国を除くと有意な関係は消えた（第42章）。
+Spending in response to hybrid threats, such as cyberattacks and disinformation, largely creates private benefits, because "the benefits of a well-established cyber-defense are clearly rival and excludable" (Ch. 42, citing Balcaen et al. 2021). In 2022 NATO data, the correlation between real GDP and defense burden was 0.50582 and statistically significant, but the United States is a large outlier, and when it is removed the significant relationship disappears (Ch. 42).
 
-当てはめ（類推）:
-- 業界団体での脅威情報の共有は公共財に近く、ただ乗りが起きやすい。提供量に応じた見返り（先行共有、詳細情報へのアクセス）で私的便益を作ると、提供が増える可能性がある
-- 自社の防護は私的財で、各社が自分で負担する動機がある
-- 大手1社の数字が平均を引っ張っていないかを確かめる。外れ値を除くと傾向が消えることがある
-- 便益の側（守る資産の量、受けた攻撃の数）でも負担を評価する
+Application (by analogy):
+- Sharing threat intelligence in an industry group is close to a public good, and free riding comes easily. Creating private benefits tied to contribution (earlier sharing, access to detailed information) may increase what members contribute
+- Your own company's protection is a private good, which each company has its own motive to pay for
+- Check whether one large company's figures are driving the average. Removing an outlier can make a trend disappear
+- Also assess burdens from the benefit side (assets protected, attacks received)
 
-## 5. 相互主義による自制を利用する
+## 5. Use restraint that comes from reciprocity
 
-包括的核実験禁止条約は発効していないが、北朝鮮を除く全核保有国が実験を控えている。米国の最後の実験は1992年、ロシアは1990年、中国は1996年である。直接の証拠は乏しいが、一国が実験すれば他国も続き全員の安全が下がると各国の指導者が知っているから自制している、と第25章の著者は仮説を立てる。
+The Comprehensive Test Ban Treaty is not in force, yet every nuclear weapon state except North Korea follows it. The last US test was in 1992, Russia's in 1990, and China's in 1996. Direct evidence is hard to find, but the author of Chapter 25 hypothesizes that each major power holds back because its leaders know that as soon as one of them tests, the others will follow, leaving everyone less secure (Ch. 25).
 
-当てはめ（類推）: 法的な義務がなくても、相手も同じことをすれば全員が損をする領域（例えば、競合間での相手の脆弱性の公表、引き抜き）では、相互主義の恐れが自制を生む。業界の取り決めを作るときは、違反したら相手も同じことをする、と全員が予想できる構造かどうかを見る。
+Application (by analogy): even without a legal obligation, the fear of reciprocity can produce restraint in areas where everyone loses if others do the same (for example, publicizing a competitor's vulnerabilities, or poaching staff). When designing an industry agreement, check whether its structure lets everyone expect that a violation will be answered in kind.
 
-## 6. 統制は硬いものと柔らかいものを混ぜる
+## 6. Mix hard and soft controls
 
-管理統制は、硬い統制（原価計算、取引の官僚的・法的な統制）と、柔らかい統制（指導者や働き手が組織の目的に沿って動く傾向）の組み合わせである。柔らかい統制では、指揮官が組織にふさわしい具体的な行動を見せること、期待が明確で実行可能であること、何かがおかしいと思う人が異議を言えるよう組織が支えることが要る（第41章）。
+Management control mixes hard, legal controls (cost accounting and the bureaucratic and legal control of transactions) with soft, informal controls (the tendency of leaders and workers to act in line with the organization's purpose). Soft controls require commanders to model concrete behavior fitting the organization, expectations that are clear and achievable, and an organization that supports people who speak up when they think something is wrong (Ch. 41).
 
-当てはめ（類推）: 購買の承認フローやアクセス権の棚卸しのような硬い統制だけでは足りない。責任者が自ら規則を守る姿を見せ、異議を言った人が不利にならない仕組みを持つ。
+Application (by analogy): hard controls such as purchase approval workflows and access reviews are not enough. Leaders have to be seen following the rules themselves, and people who raise objections must not be penalized.
 
-## 7. 委託と契約の曖昧さに注意する
+## 7. Watch for vagueness in outsourcing and contracts
 
-民間軍事会社の利用は、必要なときだけ雇い、終われば費用を止められる柔軟性による。正規の人員は、仕事の前から費用がかかり、作戦の後も支出が続く（第41章）。一方で、民間軍事会社の活動は通常の指揮系統の統制を逃れ、軍の文化を弱めるとの批判がある。契約は一般的で曖昧に書かれがちで、それは意図的かもしれない。具体的な目標を書けば、何がなされたかを確かめる基準ができてしまい、政治家はそれを避けたがる（第41章）。
+Hiring personnel from private military companies is attractive because the expenditure is flexible: they can be hired when needed and the cost terminated afterward, while regular personnel cost money before the work starts and after the operation ends (Ch. 41). On the other hand, PMC activity can escape regular chains of command, and critics say it weakens military culture. Contracts are often general and vague, perhaps deliberately so, because specific goals create clear criteria for checking what has been done, which politicians may want to avoid (Ch. 41).
 
-撤収の教訓（第43章）: 官給品を扱う請負業者にも軍の財産管理システムを使わせ、部隊と同じ金銭的責任を負わせるべきだった。財産台帳を分けるのは重複で、避けるべきだった。説明責任は失ってから取り戻すより維持する方がはるかに容易である。
+Lessons from withdrawal (Ch. 43): contractors handling government property should have been required to use the military's property management systems and held to the same financial responsibility as units. Separate property records were duplication that should have been avoided. Accountability is far easier to maintain than to restore once lost.
 
-当てはめ（類推）: MSSPや開発委託の契約では、成果の基準、委託先が触る資産の台帳、権限の範囲、終了時の返却と消去の手順を具体的に書く。曖昧な契約は、柔軟に見えて検証を不可能にする。
+Application (by analogy): in MSSP and development contracts, spell out the criteria for results, the register of assets the contractor touches, the scope of their authority, and the procedure for returning and deleting data at the end. A vague contract looks flexible but makes verification impossible.
 
-## 8. 兵站の目的は即応性
+## 8. The purpose of logistics is readiness
 
-兵站の成功の尺度は利益でなく即応性である。平時は費用効率で動き、事が起きれば短時間で有効性を優先する態勢に移る。ビジネスの競争は二度目の機会を与えるが、軍事紛争にはそれがない（第43章）。
+The metric for military logistics success is readiness, not profit. Military logistics runs in a cost-efficient mode in peacetime, then, often at very short notice, must move to a posture in which effectiveness is paramount and cost secondary. Business competition tends to grant second chances; military conflict does not (Ch. 43).
 
-戦略的な整合も必要である。予測可能な需要には効率型、予測できない需要には有効性型のサプライチェーンが合う。軍の指揮官にとっては費用より可用性が重要な場合が多い（第43章）。
+Strategic alignment is also needed. Predictable demand suits efficiency-oriented supply chains; unpredictable demand calls for supply chains aimed at effectiveness. For military commanders, availability often matters more than cost (Ch. 43).
 
-計画はしばしば十分な資源のない理想状態を描く。自軍の能力を過大に、敵の能力を過小に見積もりやすい（第43章）。
+Plans often describe an ideal state without adequate resources, and it is easy to overestimate one's own capabilities and underestimate the opponent's (Ch. 43).
 
-当てはめ（類推）: インシデント対応の予備費、緊急時に増員できる契約、予備の機材は、平時の効率で削りすぎない。計画書の前提にある人員と予算が実際に確保されているかを確かめる。
+Application (by analogy): do not trim incident response reserves, contracts that allow surge staffing, or spare equipment too far for the sake of peacetime efficiency. Check that the staff and budget assumed in a plan are actually secured.
 
-## 出力の形
+## Output
 
-事実、分析、結論、推奨アクションの順で書き、次を含める。
-- 投入、処理量、成果の区別と、それぞれの指標
-- 比較に使う数字の定義の違い（計上先、ストックとフロー、分母、単価）
-- 共同の取り組みでの公共的便益と私的便益、ただ乗りの誘因
-- 硬い統制と柔らかい統制、委託先の説明責任
-- 本書の記述（章番号）と、実務への当てはめ（類推）の区別
+Write in the order facts, analysis, conclusion, recommended actions, and include:
+- the distinction between input, throughput, and outcome, with metrics for each
+- differences in the definitions behind any numbers being compared (where costs are booked, stock and flow, the denominator, unit costs)
+- the public and private benefits in any joint effort, and the incentives to free ride
+- hard and soft controls, and contractor accountability
+- a clear separation between what the book says (with chapter numbers) and applications to practice (by analogy)
 
-## 出典
+## Source
 
-Sookermany, A. M. (ed.) Handbook of Military Sciences. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 （CC BY 4.0）
+Sookermany, A. M. (ed.) *Handbook of Military Sciences*. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 (CC BY 4.0)
 
-作成時に全文を読んだ章: 第25章（Liberal International Relations Theory and the Military）、第41章（Economics, Logistics, and (Human Resources) Management in Military Sciences）、第42章（Military Spending and the Burden Sharing Debate）、第43章（Foundational Concepts of Military Logistics）。
+Chapters read in full for this skill: Ch. 25 (Liberal International Relations Theory and the Military), Ch. 41 (Economics, Logistics, and (Human Resources) Management in Military Sciences), Ch. 42 (Military Spending and the Burden Sharing Debate), Ch. 43 (Foundational Concepts of Military Logistics).

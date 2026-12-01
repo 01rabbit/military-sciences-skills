@@ -1,129 +1,128 @@
 ---
 name: scarce-capability-operations
-description: SOCやCSIRTなど人員と道具が限られたセキュリティチームの運用設計で、少ない能力の配分、集中と分散の指揮、計画的対応と即応の両立、提携先との連携、アラートや画面の設計を、軍の作戦・軍種研究に基づいて検討するときに使う。
+description: Use when designing operations for a SOC, CSIRT, or other security team with limited people and tools, covering how to allocate scarce capability, centralize or delegate command, run planned work and rapid response side by side, work with partners, and design alerts and screens, based on military research on operations and the services.
 ---
 
-# 限られた能力で作戦を回す
+# Running operations with scarce capability
 
-Handbook of Military Sciences（A. M. Sookermany 編、Springer、2026年、CC BY 4.0）のうち、第4章（シーパワー）、第5章（エアパワーと航空作戦の指揮）、第8章（統合作戦）、第10章（小規模軍と作戦術）を中心に、第29章（軍事心理学の人間工学）と第36章（環境ストレス）の一部を加えて全文で読み、運用設計の手順にしたものである。
+This skill draws mainly on Chapters 4 (sea power), 5 (air power and the command of air operations), 8 (joint warfare), and 10 (small militaries and operational art) of the *Handbook of Military Sciences* (A. M. Sookermany, ed., Springer, 2026, CC BY 4.0), with parts of Chapters 29 (human factors in military psychology), 36 (environmental stress), and 43 (logistics). All were read in full and turned into a procedure for designing operations.
 
-軍の知見をセキュリティ運用に当てはめた部分は類推であり、応答ではそう明記する。
+Where military findings are applied to security operations, the application is an analogy, and responses must say so.
 
-## 使う場面
+## When to use it
 
-- 少人数のSOCやCSIRTで、監視、調査、ハンティング、対応にどう人と時間を割り振るかを決める
-- 中央の運用チームと事業部門や拠点の担当者の間で、判断をどこまで任せるかを決める
-- 計画的な作業（定期の脆弱性対応、ハンティング計画）と、突発対応を両立させる
-- MSSP、親会社、業界団体など規模の大きい相手と組んで動く体制を作る
-- アラートの優先度表示や監視画面の配置を見直す
+- Deciding how a small SOC or CSIRT splits people and time across monitoring, investigation, hunting, and response
+- Deciding how much judgment the central operations team delegates to business units or site staff
+- Running planned work (regular vulnerability remediation, hunt plans) alongside unplanned response
+- Working with larger partners such as an MSSP, a parent company, or an industry group
+- Reviewing how alert priority is shown and how monitoring screens are laid out
 
-## 1. 作戦術は規模でなく機能で考える
+## 1. Think of operational art by function, not by size
 
-作戦術は、戦術行動をつなぎ順序立てて戦略目標に結びつける技である。もとは数十万人規模の軍を動かすために生まれた（第10章）。それでも、10万人に満たない軍や1個師団以下の陸軍を持つ国の多くが作戦術を取り入れた。NATO加盟30か国のうち20か国は陸上部隊が1個師団以下、21か国は総兵力10万人未満である（第10章）。
+Operational art is the art of sequencing and linking tactical actions toward strategic objectives. It was born to move armies of hundreds of thousands (Ch. 10). Yet many militaries with fewer than 100,000 personnel, or with land combat forces of one division or less, have adopted it. Among NATO's 30 members, 20 have land forces of one division or less and 21 have fewer than 100,000 personnel (Ch. 10).
 
-オーストラリア軍は2015年に「規模にかかわらず」戦略目標と戦術行動をつなぐという機能的な定義を採った。大隊でも、戦術行動を時間をかけて順序立て戦略目標に向けているなら作戦術を実践している（第10章）。
+In 2015 the Australian Defence Force adopted a functional definition: linking tactical actions to strategic objectives "regardless of scale." A battalion that sequences tactical actions over time toward a strategic objective is practicing operational art (Ch. 10).
 
-当てはめ（類推）: 数人のチームでも、個々のアラート処理やパッチ適用を「何の目標に向けて、どの順序で積み上げるか」で設計できる。日々の作業を戦略目標につなぐ層が抜けていないかを最初に点検する。
+Application (by analogy): even a team of a few people can design its alert handling and patching around the question "toward which objective, and in what order, are these actions building?" Start by checking that the layer linking daily work to strategic objectives is not missing.
 
-カナダ軍の批判も参考になる。作戦術の新しい用語を既存の戦術に貼り付けただけの「戦術化（tactification）」が起きた（第10章）。新しいフレームワークを導入するときは、言葉だけが変わって実際の行動が変わっていない状態を疑う。
+The Canadian experience is a warning. New operational-art terminology was applied to describe preexisting tactical actions, a "tactification" of operational art (Ch. 10). When you adopt a new framework, suspect the state in which only the words have changed and the actual behavior has not.
 
-## 2. 大きな相手と組むときの得失を書き出す
+## 2. Write down what you gain and lose by working with larger partners
 
-小規模軍が作戦術を採った理由は二つあった（第10章）。
+Small militaries adopted operational art for two reasons (Ch. 10):
+- Interoperability: they often operate in coalitions and depend on allies for logistics and strategic lift. Working in coalitions lets them "place a flag on the map" in the larger ally's headquarters, which can bring information sharing and influence.
+- Cultural affinity: they see themselves as members of the same professional community as larger militaries. The Canadian Armed Forces accepted debates already settled in the United States with little domestic examination.
 
-- 相互運用性: 連合で動くことが多く、兵站や輸送を同盟国に頼る。司令部の「地図に旗を立てる」ことで情報共有や発言力が得られる
-- 文化的な親和性: 自分たちを大国と同じ専門職の共同体の一員と見なす。カナダ軍は、米国で済んだ議論を国内でほとんど検討せずに受け入れた
+The price of interoperability is giving up part of one's decision-making sovereignty, along with the cost. A small military optimized for interoperability is poorly suited to pursue its own national interest when its interests diverge from its allies' (Ch. 10). As one source quoted in the chapter puts it, "interoperability is primarily an issue for the lesser powers" (Ch. 10).
 
-相互運用性の代償は、意思決定の主権の一部を手放すことと費用である。同盟国と利害が分かれたとき、相互運用性に最適化した小規模軍は独自の国益を追うのに向かない（第10章）。「相互運用性は主に小国の問題」という指摘もある（第10章）。
+Application (by analogy): when aligning with a large vendor's framework or an MSSP's procedures, list what you gain (information sharing, support, influence) and what you lose (accepting decisions that do not fit you, switching costs). Distinguish whether you are aligning for practical benefit or out of affinity ("it's the industry standard").
 
-当てはめ（類推）: 大手ベンダーの枠組みやMSSPの手順に合わせるときは、得られるもの（情報共有、支援、影響力）と失うもの（自社に合わない判断を飲む、乗り換えの費用）を並べる。合わせる理由が実利か、「業界標準だから」という親和性かを区別する。
+Size also has limits. The Nordic and Baltic militaries are unsure how far operational art will help if a large power invades them head-on, and consider shifting to irregular resistance. There is likely a threshold of relative size beyond which more effective application of operational art no longer matters (Ch. 10).
 
-規模の差には限界もある。北欧・バルト諸国の軍は、大国に正面から攻め込まれたとき作戦術をどこまで使えるかわからず、非正規の抵抗に移る可能性を考えている。相対的な規模に閾値があり、それを超えると作戦術の巧拙は意味を失う（第10章）。
+## 3. Control scarce capability centrally, and delegate execution as the situation allows
 
-## 3. 少ない能力は中央で統制し、実行は状況に応じて任せる
+Air power is always in short supply relative to demand. Ground forces want reconnaissance and close support; air commanders want to gain air superiority and strike strategic targets. Competing demands therefore have to be prioritized and apportioned, "hence the requirement for centralized control." In the British air doctrine the book cites, this prevents aircraft from being inappropriately tasked by uncoordinated users or split up so they cannot be concentrated (Ch. 5).
 
-航空戦力は、需要に対して常に不足する。地上部隊は偵察や近接支援を求め、航空司令官は航空優勢を取り、戦略目標を攻撃したい。そのため、本書が引く英空軍のドクトリンは中央統制を求める。調整されていない利用者が非現実的な目標に割り当てたり、小分けにして集中できなくしたりするのを防ぐためである（第5章）。
+In North Africa in the Second World War, one reason the US Army struggled was that it parceled out air power piecemeal. The problem was solved by adopting the British arrangement, in which air and ground commanders fully shared plans, capabilities, requests, and priorities (Ch. 5). During the Cold War, NATO avoided the scarcity problem by separating dedicated air defense forces from tactical air forces that planned together with each army group (Ch. 5).
 
-第二次大戦の北アフリカで米陸軍が苦戦した原因の一つは航空戦力の小出しだった。空と陸の指揮官が計画、能力、要求、優先度を完全に共有する英国式の体制に改めて解決した（第5章）。冷戦期のNATOは、防空専任の部隊と、各軍集団が計画を共にする戦術空軍に分けて、希少性の問題を回避した（第5章）。
+In the Gulf War, a single air component commander controlled all air power and gathered liaison officers from every service. A board reviewed and apportioned the targets nominated by ground commanders, so that every service could feel its interests were considered. The supported commander changed with the phase of the operation (Ch. 5).
 
-湾岸戦争では、単一の航空司令官が全航空戦力を統制し、各軍種の連絡将校を集めた。地上指揮官が推薦する目標を審査して配分する委員会を設け、どの軍種も自分の利益が考慮されていると感じられるようにした。作戦の段階によって、主に支援される指揮官を入れ替えた（第5章）。
+Chapter 5 distinguishes three forms of command:
 
-指揮の形は三つに分けられている（第5章）。
-
-| 様式 | 向く場面 | 弱み |
+| Form | Suited to | Weakness |
 |---|---|---|
-| 中央統制・中央実行 | 利害が極めて大きい、最も貴重な資産を使う、戦略的な影響がある | 柔軟性と現場への応答が落ちる |
-| 中央統制・分散実行 | 同時に多くが動き、一つの主体が全体を把握できない。通信が劣化しうる | 権限委譲の設計が要る |
-| 分散統制・分散実行 | 期間を区切って下位に任せ、応答を速める | 全体の整合が崩れやすい |
+| Centralized control, centralized execution | Very high stakes, the most valuable assets, strategic effects | Less tactical flexibility, less responsive to local conditions |
+| Centralized control, decentralized execution | Many activities at once, across one or more theaters, where no single entity can see everything; communications may degrade | Requires deliberate design of delegated authority |
+| Decentralized control, decentralized execution | Handing control to lower levels for a set period to speed up response | Overall coherence breaks down easily |
 
-当てはめ（類推）: インシデントの封じ込めや外部公表のような影響の大きい判断は中央で、検知後の初動や定型の隔離は現場に任せる、という切り分けができる。チームの外から来る調査依頼は、委員会のような受付と優先順位づけの場を通し、依頼者に自分の要求が検討されたと見えるようにする。
+Application (by analogy): high-impact decisions such as containment or public disclosure stay central, while first response after detection and routine isolation are delegated to the field. Requests for investigation from outside the team go through an intake and prioritization step, like the targeting board, so requesters can see that their request was considered.
 
-## 4. 計画的な対応と即応を並行させる
+## 4. Run planned work and rapid response side by side
 
-湾岸戦争の航空作戦は、指揮官の目的と指針から始まり、目標の選定と優先順位、能力分析、戦力の割当、任務計画と実行、戦果評価という6段階のサイクルで回った。72時間の作戦指令、24時間の任務命令（多い日は700ページ）に落とし込み、戦果評価の結果を次のサイクルと段階移行の判断に戻した（第5章）。
+The Gulf War air campaign ran on a six-stage cycle: commander's objectives and guidance, target development and prioritization, capability analysis, force allocation, mission planning and execution, and assessment. It was turned into a 72-hour air operations directive and a 24-hour air tasking order, which could run to 700 pages on busy days. Assessment results fed back into the next cycle and into decisions on moving to the next phase (Ch. 5).
 
-小さく動き回る標的には、この計画サイクルが間に合わなかった。1991年、イラクのスカッドミサイルは、探知から操縦士に情報が届くまで最大14時間かかった。コソボではセルビア軍が地対空ミサイルを数時間ごとに移動させ、NATOは攻撃の波ごとに30%を防空制圧に割かれた（第5章）。
+The planning cycle could not keep up with small, mobile targets. In 1991, it took up to 14 hours for information on an Iraqi Scud launcher to reach a pilot. In Kosovo, Serbian forces moved their surface-to-air missiles every few hours, forcing NATO to apportion 30% of every wave of attackers to suppressing air defenses (Ch. 5).
 
-その後、司令部、センサー、攻撃機をデータリンクでつなぎ、探知から攻撃までの連鎖を短くした。アフガニスタンでは途中から出撃の80%が目標を決めずに飛び立ち、地上の特殊部隊や偵察機が見つけた目標に平均20分で対応した（第5章）。動的な目標処理（Find、Fix、Track、Target、Execute、Assess）は、計画的なサイクルと並行し、その内側で動く。航空作戦センターの中に専任のセルを置き、実行中の任務命令に割り込んで機体を振り向けた（第5章）。
+Data links later joined headquarters, sensors, and strike aircraft and shortened the chain from detection to attack. Midway through the Afghanistan campaign, 80% of sorties took off without an assigned target; special forces and airborne reconnaissance spotted targets, and response times averaged 20 minutes (Ch. 5). Dynamic targeting (Find, Fix, Track, Target, Execute, Assess: F2T2EA) runs alongside and inside the planned cycle. A dedicated cell in the air operations center could break into the running tasking order and redirect aircraft (Ch. 5).
 
-当てはめ（類推）:
-- 定期の作業（パッチ、ハンティング、レビュー）は計画サイクルで回し、評価結果を次のサイクルに戻す
-- 突発事案には、計画サイクルに割り込める専任の役割と権限を置く
-- 検知から対応までの所要時間を測り、どこで情報が止まっているかを見る
-- 一部の人員を担当未定のまま待機させ、発生した事案に振り向ける運用を検討する
+Application (by analogy):
+- Run regular work (patching, hunting, reviews) on a planning cycle, and feed assessments back into the next cycle
+- For unplanned events, create a dedicated role with the authority to break into the planning cycle
+- Measure the time from detection to response and find where information stalls
+- Consider keeping part of the team on standby without assigned work, to be pointed at events as they arise
 
-## 5. 優勢は局所的で一時的なものとして扱う
+## 5. Treat superiority as local and temporary
 
-コルベットは、海で最もよくある状態は「どちらも支配していない」状態だと述べた。一方が支配を失っても、他方に自動的に移るわけではない。支配には全般と局地、恒久と一時の別があり、局地の支配は常に一時的である。どれほど優勢でも、決死の覚悟で来る通商破壊を完全には防げない（第4章）。航空優勢も同じで、特定の時と場所で妨害なく作戦できる程度の局所的・一時的な優勢として定義される（第5章）。
+Corbett observed that the most common situation at sea is that neither side has command. When one side loses command, it does not automatically pass to the other. Command can be general or local, permanent or temporary, and local command is always temporary. However superior a navy is, it cannot completely stop determined raids on commerce (Ch. 4). Air superiority is defined the same way: a local and temporary degree of dominance that allows operations at a given time and place without prohibitive interference (Ch. 5).
 
-コルベットは、決戦を求めることが常に第一ではないとも述べた。局地の支配で足りる作戦が急ぐなら、完全な決着を待たない（第4章）。マハンの解釈者は艦隊の集中と決戦を教条にし、マハン自身が有効と認めていた船団護衛を長く無視した（第4章）。
+Corbett also held that seeking decisive battle is not always the first priority. If an operation needs only local command and time is short, it should not wait for a complete decision (Ch. 4). Mahan's interpreters turned fleet concentration and decisive battle into dogma, and for a long time ignored convoy, which Mahan himself had recognized as an effective way to protect shipping (Ch. 4).
 
-当てはめ（類推）: 「ネットワークを完全に守る」ではなく、どの資産をどの期間守り切るかを決める。完全な制圧を待たずに、局所的な守りで事業を進める判断がありうる。攻撃者を全面的に排除する前提の計画は、現実の状態（どちらも支配していない）と合わない。
+Application (by analogy): instead of "fully protect the network," decide which assets must be held, and for how long. It can be right to move the business forward under local protection without waiting for complete control. A plan that assumes the attacker will be driven out entirely does not match the real state of affairs, in which neither side has command.
 
-## 6. 機能のチェックリストは「あること」と「やっていること」を分ける
+## 6. A checklist of functions separates "having" from "doing"
 
-統合部隊は、複数の軍種を含めば形の上では統合である。しかし、実際に力を組み合わせて成果を出しているときにだけ、統合を「やっている」と言える（第8章）。統合機能（米はインテリジェンス、移動と機動、火力、情報、防護、維持、指揮統制の7つ、NATOは民軍協力を加えた8つ）は、その潜在力を実現しているかを確かめるチェックリストである。幕僚部の区分と混同してはならず、実務では専門家を混ぜたセルや作業部会で動く（第8章）。
+A joint force "is" joint when it includes elements from more than one service. It only "does" jointness when it actively combines instruments of power in some productive way (Ch. 8). The joint functions (seven in US doctrine: intelligence, movement and maneuver, fires, information, protection, sustainment, and command and control; NATO adds civil-military cooperation for eight) are a checklist for checking whether that potential is being realized. They should not be confused with the divisions of a staff; in practice they are carried out by cells and working groups that mix specialists (Ch. 8).
 
-米陸軍の教範は、組み合わせるべき要素を足し続けて10項目まで増やし、1962年に4項目へ戻した。要素を並べるだけで、どう釣り合わせるかは長く書かなかった。1968年に「要素の列挙」から「満たすべき必要」へ切り替えたことが転機だった（第8章）。
+US Army doctrine kept adding elements to combine until the list reached ten, and the 1962 edition cut it back to the original four. For a long time the manuals listed elements without saying how to balance them. The turning point came in the 1968 revision of FM 100–5, which switched from a list of functional elements to the needs those elements must meet (Ch. 8).
 
-当てはめ（類推）: セキュリティのフレームワークで機能を網羅したかどうかではなく、機能同士が実際につながって成果を出しているかを見る。項目が増えすぎたら、満たすべき必要に立ち戻って整理する。
+Application (by analogy): do not judge a security framework by whether it covers every function; check whether the functions actually connect and produce results. When the list grows too long, go back to the needs it has to meet and reorganize.
 
-統合の障害は軍種の壁だけではない。1942年の北アフリカ上陸作戦では、米英の国家間の壁と、各国の軍種間の壁が同じくらい高かった。アイゼンハワーは軍種間・同盟間の不一致の解決だけを担う職を新設した（第8章）。部門をまたぐ対応では、調整だけを仕事にする役を置くことを検討する（類推）。
+The obstacles to jointness are not only between services. In the 1942 Allied landings in North Africa, the barriers between the American and British forces were as high as those between each nation's services. Eisenhower created a post whose only job was to resolve disagreements between services and between allies (Ch. 8). For cross-department response, consider a role whose only job is coordination (by analogy).
 
-湾岸戦争は統合の成功例とされたが、圧倒的な優位があったので非効率でも各軍種の好みに合わせられた、という批判がある（第8章）。成功した対応のレビューで、余裕があったから隠れた問題を見落としていないかを確かめる（類推）。
+The Gulf War is held up as a success of jointness, but critics argue that overwhelming superiority allowed each service's preferences to be accommodated even when inefficient (Ch. 8). When reviewing a successful response, check whether slack in the situation hid problems you missed (by analogy).
 
-## 7. 兵站と説明責任を最初から計画に入れる
+## 7. Build logistics and accountability into the plan from the start
 
-兵站計画のない展開は失敗が確定する、と本書が引く国防省の文書（MoD 2019）は書く。兵站は計画の最初から含める（第43章）。兵站の目的は利益ではなく即応性であり、平時は費用効率で、事が起きれば費用より有効性を優先する（第43章）。
+Any deployment without a logistics plan is doomed to failure, says the Ministry of Defence document the book cites (MoD 2019). Logistics belongs in planning from the very beginning (Ch. 43). The objective of military logistics is to enable and sustain readiness at the lowest possible overall cost, not profit; in peacetime cost efficiency matters, but when something happens, effectiveness comes before cost (Ch. 43).
 
-撤収の教訓は運用の切り替えやベンダー移行にも通じる（類推）。コソボ、イラク、アフガニスタンからの撤収では、長期の作戦の後に財産の説明責任と在庫管理を取り戻すのが最大の課題になった。官給品を扱う請負業者にも軍の財産管理システムを使わせ、部隊と同じ金銭的責任を負わせるべきだった。説明責任は、失ってから取り戻すより維持する方がはるかに容易である（第43章）。
+The lessons of withdrawal also apply to operational handovers and vendor transitions (by analogy). In the withdrawals from Kosovo, Iraq, and Afghanistan, the biggest challenge after long operations was restoring accountability for property and inventory. Contractors handling government property should have been required to use the military's property management systems and held to the same financial responsibility as units. Accountability is far easier to maintain than to restore once lost (Ch. 43).
 
-当てはめ（類推）: 資産台帳、アカウント、鍵、ログの保管先は、委託先を含めて一つの台帳で管理し続ける。台帳を分けると、移行や解約のときに回復が難しくなる。
+Application (by analogy): keep asset inventories, accounts, keys, and log storage locations in a single register, including those held by contractors. Splitting the register makes recovery hard when you migrate or end a contract.
 
-## 8. 監視の画面と勤務を人の限界に合わせる
+## 8. Fit screens and shifts to human limits
 
-人間工学の基本は、装備を作ってから人を合わせるのでなく、開発の初期に装備を使い手に合わせることである（第29章）。航空機の計器では、姿勢、高度、速度のような最重要の情報を中央に置き、機種が変わっても同じ配置にして、習慣的に見回せるようにする。変化の遅い項目は周辺に置き、範囲を外れたら警告で注意を引き、関連する計器へ自然に目が移るように配置する（第29章）。
+The basic principle of human factors is to fit equipment to its users early in development, rather than building equipment first and making people adapt (Ch. 29). In aircraft instruments, the most important information (attitude, altitude, airspeed) sits in the center of the pilot's view, often in the same spatial relationship across aircraft types, so pilots can develop a habitual cross-check. Slower-changing items sit on the periphery, warnings draw attention when values go out of range, and related instruments are arranged so the eye moves naturally between them (Ch. 29).
 
-暑熱の下では、警戒（vigilance）の課題が最も影響を受け、退屈と感じる課題は特に弱い。記憶、解釈、推論を要する複雑な課題も落ちる。単純な反応はあまり落ちない（第36章）。高度15,000フィートを超える低酸素では、本人が自分の能力低下に気づかない。症状は人によって違うが、同じ人には毎回同じように出るので、管理された環境で自分の症状を一度体験しておくと、実際の事態でよく対処できる（第36章）。
+Under heat, mental tasks requiring vigilance are the most affected, especially those perceived as boring. Complex tasks involving memory, interpretation, and reasoning also suffer, while simple reaction is less affected (Ch. 36). Above 15,000 feet, hypoxia leaves aircrew unaware of their own performance decline. Symptoms vary between people but appear the same way each time in the same person, so experiencing one's own symptoms once in a controlled environment helps in a real event (Ch. 36).
 
-当てはめ（類推）:
-- 監視画面は、最優先の指標を中央に固定し、画面を替えても同じ位置に置く
-- 長時間の単調な監視は、交代や作業の切り替えを前提に組む
-- 疲労や過負荷の下では本人の自己評価に頼らず、二人確認や交代の基準を外から決める
-- 訓練で過負荷の状態を体験させ、自分の崩れ方を知っておいてもらう
+Application (by analogy):
+- Fix the highest-priority indicators in the center of monitoring screens, in the same position across screens
+- Build long, monotonous monitoring around rotation and task switching
+- Under fatigue or overload, do not rely on people's own assessment of themselves; set two-person checks and handover criteria from outside
+- Let people experience overload in training so they know how they personally break down
 
-## 出力の形
+## Output
 
-事実、分析、結論、推奨アクションの順で書き、次を含める。
-- 能力（人、道具、時間）と需要の見積もり、どこが不足しているか
-- 中央で決めることと任せることの切り分け
-- 計画サイクルと即応の仕組み、検知から対応までの所要時間
-- 提携先と組む得失
-- 台帳と説明責任の管理、画面と勤務の設計
-- 本書の記述（章番号）と、実務への当てはめ（類推）の区別
+Write in the order facts, analysis, conclusion, recommended actions, and include:
+- an estimate of capability (people, tools, time) against demand, and where the shortfall is
+- what is decided centrally and what is delegated
+- the planning cycle, the rapid-response mechanism, and the time from detection to response
+- what is gained and lost by working with partners
+- register and accountability management, and screen and shift design
+- a clear separation between what the book says (with chapter numbers) and applications to practice (by analogy)
 
-## 出典
+## Source
 
-Sookermany, A. M. (ed.) Handbook of Military Sciences. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 （CC BY 4.0）
+Sookermany, A. M. (ed.) *Handbook of Military Sciences*. Springer Nature Switzerland, 2026. https://doi.org/10.1007/978-3-030-27279-1 (CC BY 4.0)
 
-作成時に全文を読んだ章: 第4章（Concept of Sea Power）、第5章（Postmodern Air Power and the Western Way of War）、第8章（Evolution of Joint Warfare）、第10章（Small Militaries and Operational Art）、第29章（History and Development of Military Psychology）、第36章（Environmental Stress in Military Settings）、第43章（Foundational Concepts of Military Logistics）。
+Chapters read in full for this skill: Ch. 4 (Concept of Sea Power), Ch. 5 (Postmodern Air Power and the Western Way of War), Ch. 8 (Evolution of Joint Warfare), Ch. 10 (Small Militaries and Operational Art: A Strange but Beneficial Pairing), Ch. 29 (History and Development of Military Psychology), Ch. 36 (Environmental Stress in Military Settings), Ch. 43 (Foundational Concepts of Military Logistics).

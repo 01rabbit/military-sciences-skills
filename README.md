@@ -1,5 +1,7 @@
 # military-sciences-skills
 
+![50 chapters of military science, 9 skills for security operations](docs/banner.png)
+
 English | [日本語](README.ja.md)
 
 A set of Claude skills that turns research from the military sciences into working procedures for security teams.

@@ -1,5 +1,7 @@
 # military-sciences-skills
 
+![軍事科学の50章を、セキュリティ運用の9つのスキルに](docs/banner.png)
+
 [English](README.md) | 日本語
 
 軍事科学の研究成果を、セキュリティの実務で使える手順に組み直した Claude 用のスキル集です。

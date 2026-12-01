@@ -24,7 +24,7 @@ The source is the *Handbook of Military Sciences* (edited by Anders McD Sookerma
 
 ## How the skills are written
 
-Each skill keeps two things apart: what the book says, and how that applies to security work. Claims and figures from the book carry their chapter number. Applications to security practice are marked 「（推測です）」, meaning "this is an inference." Findings from military research do not automatically hold for a corporate security team, so the skills also tell Claude to keep this distinction in its answers.
+Each skill keeps two things apart: what the book says, and how that applies to security work. Claims and figures from the book carry their chapter number. Applications to security practice are marked 「（類推）」, meaning "by analogy." Findings from military research do not automatically hold for a corporate security team, so the skills also tell Claude to keep this distinction in its answers.
 
 Figures and research results were checked against the book's text before they were included. If you find an error, please open an issue.
 

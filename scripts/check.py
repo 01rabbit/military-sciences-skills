@@ -43,12 +43,12 @@ def parse_frontmatter(text):
     return fields
 
 
-def validate_skill(skill_dir):
+def validate_skill(skill_dir, chapter_numbers):
     """Collect the problems in one skill folder so that all of them are reported in a single run."""
     problems = []
     skill_file = skill_dir / "SKILL.md"
     if not skill_file.is_file():
-        return [f"{skill_dir.name}: SKILL.md がありません"]
+        return [f"{skill_file.relative_to(ROOT)} がありません"]
 
     text = skill_file.read_text(encoding="utf-8")
     fields = parse_frontmatter(text)
@@ -67,8 +67,13 @@ def validate_skill(skill_dir):
         problems.append(f"{skill_dir.name}: description が{MAX_DESCRIPTION_LENGTH}文字を超えています")
     if "<" in description or ">" in description:
         problems.append(f"{skill_dir.name}: description に山括弧は使えません")
-    if not find_chapters(text):
+    cited = find_chapters(text)
+    if not cited:
         problems.append(f"{skill_dir.name}: 出典の章番号がひとつもありません")
+    unknown = cited - chapter_numbers
+    if unknown:
+        numbers = ", ".join(map(str, sorted(unknown)))
+        problems.append(f"{skill_file.relative_to(ROOT)}: 未登録の章番号: {numbers}")
     return problems
 
 
@@ -148,19 +153,25 @@ def main():
     skill_dirs = sorted(path for path in SKILLS_DIR.iterdir() if path.is_dir())
     ja_dirs = sorted(path for path in SKILLS_JA_DIR.iterdir() if path.is_dir())
     chapters = json.loads(CHAPTERS_FILE.read_text(encoding="utf-8"))
+    chapter_numbers = {int(number) for number in chapters}
 
-    problems = [problem for skill_dir in skill_dirs + ja_dirs for problem in validate_skill(skill_dir)]
-    problems += compare_languages(skill_dirs, ja_dirs)
+    problems = [
+        problem
+        for skill_dir in skill_dirs + ja_dirs
+        for problem in validate_skill(skill_dir, chapter_numbers)
+    ]
+    if not problems:
+        problems = compare_languages(skill_dirs, ja_dirs)
+    for problem in problems:
+        print(f"NG  {problem}")
+    if problems:
+        return 1
 
     coverage = render_coverage(skill_dirs, chapters)
     if write:
         COVERAGE_FILE.write_text(coverage, encoding="utf-8")
     elif not COVERAGE_FILE.exists() or COVERAGE_FILE.read_text(encoding="utf-8") != coverage:
-        problems.append("docs/coverage.md が古くなっています。scripts/check.py --write を実行してください")
-
-    for problem in problems:
-        print(f"NG  {problem}")
-    if problems:
+        print("NG  docs/coverage.md が古くなっています。scripts/check.py --write を実行してください")
         return 1
     print(f"OK  {len(skill_dirs)} スキル（英語版と日本語版）を確認しました")
     return 0
